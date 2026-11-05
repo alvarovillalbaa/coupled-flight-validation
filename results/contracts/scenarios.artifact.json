@@ -1,0 +1,32 @@
+{
+  "artifact_id": "ae06-scenarios",
+  "artifact_type": "coupled-validation-scenarios",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Authored synthetic system; verified/cross-compared but not physically validated",
+    "Finite vertical ENU toy domain only; no flight, design, safety or certification acceptance",
+    "Two-node conductance uncalibrated; no independent observation campaign"
+  ],
+  "payload_path": "scenario_library/main.json",
+  "payload_schema": "urn:ae06:scenarios:v1",
+  "payload_sha256": "da584a57f9ec880c0256fe0c9acc7d715b093441ecca70314c12462cbfee2666",
+  "producer_version": "0.1.0",
+  "project_id": "AE-06",
+  "provenance": {
+    "created_at": "2026-11-05T13:27:05.569377+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "986067cec822f5752bcf5880af7149e0bd52e86b",
+    "source_refs": [
+      "docs/sources/AE-06-coupled-flight-validation.md",
+      "model_cards/electric-vertical-v1.json"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "altitude_m": "m",
+    "charge_C": "C",
+    "energy_J": "J",
+    "temperature_K": "K",
+    "time_s": "s"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "analysis": "per-family full discrepancy distributions and world ranges; inclusive overlap is indeterminate; no multiple-testing significance claims",
+  "arms": [
+    "loose",
+    "coupled",
+    "two_node"
+  ],
+  "budget": {
+    "max_wall_time_s": 120,
+    "provider_calls": 0,
+    "spend_EUR": 0
+  },
+  "calibration_campaigns": [],
+  "claim_thresholds": {
+    "energy_J": 500,
+    "temperature_K": 2,
+    "tracking_m": 5
+  },
+  "evidence_class": "synthetic_fixture",
+  "factorial": {
+    "heat_delta_K": 12,
+    "resistance_delta": 0.6
+  },
+  "failure_policy": "retain every scheduled attempt including stops and exceptions; no retry, exclusions or replacement",
+  "families": [
+    "level",
+    "climb",
+    "climb_descent",
+    "hot_resistive",
+    "cold_degraded",
+    "gust_localization",
+    "delay_derating"
+  ],
+  "hypotheses": {
+    "H1": "joint heat/resistance has a non-additive energy effect in the finite toy system",
+    "H2": "two-node refinement is not uniformly closer to the common one-node numerical reference",
+    "H3": "claim domains reject unsupported physical extrapolation; no reviewer effectiveness study"
+  },
+  "independent_unit": "synthetic world block; families and factorial cells paired within world",
+  "minimum_effect_J": 100,
+  "no_independent_validation_evidence": true,
+  "numerical_gates": {
+    "analytic_relative": 0.001,
+    "cross_code_energy_relative": 0.001,
+    "primary_refinement_relative": 0.01
+  },
+  "primary_contrast": "energy interaction E11-E10-E01+E00, coupled arm, by scenario family",
+  "primary_endpoint": "chemical energy J over the scheduled 120 s; stops remain in counts",
+  "protocol_id": "ae06-main-v1",
+  "reference": {
+    "physical_truth": false,
+    "solver": "independent Heun",
+    "step_s": 0.125
+  },
+  "sample_size": "pilot has one world for numerical/resource screening; main enumerates 8 prespecified synthetic world blocks, 7 families, 4 cells. Finite-grid description, no population power/reliability claim",
+  "split_policy": "pilot world 0 and main worlds 1..8 disjoint; no fitted physical parameters; observation importer prohibits calibration/evaluation campaign overlap",
+  "stage": "main",
+  "steps_s": [
+    0.5,
+    0.25
+  ],
+  "stopping": "execute all frozen slots once; no outcome-based early stopping",
+  "uncertainty": {
+    "dependency": "hot/resistance factorial paired; same jitter and world draw; no independence of timestamps",
+    "measurement": "unavailable",
+    "model_discrepancy": "paired differences to synthetic one-node Heun reference; never sensor error",
+    "parameter": "two-node conductance x0.5/x2 sensitivity, uncalibrated",
+    "solver": "absolute paired .5/.25 endpoint difference",
+    "stochastic": "world range, descriptive, no confidence level"
+  },
+  "validation_campaigns": [],
+  "worlds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ]
+}

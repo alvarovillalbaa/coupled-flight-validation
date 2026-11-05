@@ -1,0 +1,9 @@
+{
+  "RC_exact_relative": 1.8803472454075184e-15,
+  "electrical_balance_relative": 4.7369515717340015e-17,
+  "frame_roundtrip": "PASS",
+  "mass_balance": "fixed mass, no mass flow",
+  "maximum_relative_error": 1.8803472454075184e-15,
+  "motion_exact_relative": 1.5925957870484953e-15,
+  "threshold": 0.001
+}
