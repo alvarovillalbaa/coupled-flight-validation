@@ -1,0 +1,6 @@
+{
+  "runtime": "Python >=3.11 standard library only",
+  "external_dependencies": [],
+  "reference_execution_python": "3.12.14",
+  "external_service_calls": 0
+}

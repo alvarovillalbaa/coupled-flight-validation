@@ -1,0 +1,14 @@
+{
+  "schema":"ae06-observation-v1",
+  "unit":"m", "frame":"ENU", "clock":"measurement",
+  "evidence_class":"synthetic_fixture",
+  "campaign_id":"authored-evaluation", "alignment_campaign_id":"authored-sync",
+  "measurement_system":"authored linear timing fixture; no instrument",
+  "label_provenance":"explicit expected values, independent of simulation outcomes",
+  "rights_basis":"authored private fixture",
+  "timestamp_uncertainty_s":0.05, "calibration_uncertainty_m":0.1,
+  "maximum_rate_m_s":1,
+  "offset_candidates_s":[0.5,1,1.5],
+  "alignment_samples":[{"time_s":2,"value":1},{"time_s":4,"value":3}],
+  "samples":[{"time_s":6,"value":5},{"time_s":8,"value":7}]
+}

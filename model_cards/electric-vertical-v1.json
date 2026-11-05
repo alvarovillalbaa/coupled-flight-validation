@@ -1,0 +1,25 @@
+{
+  "schema": "ae06-model-v1",
+  "model_id": "electric-vertical-v1",
+  "evidence_class": "synthetic_fixture",
+  "equations_ref": "docs/references/model.md",
+  "implementation_ref": "src/coupled_flight/model.py",
+  "calibration_evidence": [],
+  "validation_evidence": [],
+  "no_independent_validation_evidence": true,
+  "intended_use": "Software coupling error screening and numerical comparison only",
+  "domain": {"ambient_K": [240,330], "resistance_scale": [0.5,3], "duration_s": [0,120], "mass_kg": 20, "frame": "ENU up, local altitude above fictional origin", "clock": "simulation seconds"},
+  "unsupported_effects": ["lateral dynamics", "aerodynamics outside a vertical power proxy", "cell chemistry", "certified limits", "real motor or aircraft behavior", "catastrophic faults"],
+  "variants": {
+    "loose": "Frozen 300 K resistance, uncoupled demanded-power motion and no thermal derating",
+    "coupled": "One-node electrothermal feedback, delivered-power motion, explicit Euler",
+    "two_node": "Core/surface thermal states, same power/motion law, RK4; conductance has no calibration data"
+  },
+  "parameters": {
+    "mass_kg": 20, "gravity_m_s2": 9.80665, "base_shaft_W": 2400,
+    "motor_efficiency": 0.9, "voltage_V": 96, "resistance_ohm": 0.14,
+    "maximum_power_W": 4200, "capacity_C": 7200, "motion_tau_s": 2,
+    "heat_capacity_J_K": 1800, "cooling_W_K": 5,
+    "core_surface_W_K": 12, "motor_heat_fraction": 0.2
+  }
+}
