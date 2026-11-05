@@ -45,7 +45,8 @@ At a control tick only history at/before `tick-delay-abs(jitter)` is read.
 The estimator holds the last observation (including bias) and the controller
 clips `0.12*(target-estimate)` to [-1,3] m/s. Age above 2 s invokes the fixed
 zero-climb fallback. Supply-shortfall detection uses the previous completed
-step. Missing/stale/fallback counts are separate. Fault detection latency is
+step. Stale/fallback counts are separate; the dropout schedule preserves
+missingness. Fault detection latency is
 only a synthetic monitor diagnostic; absence is null, never zero. Each run
 resets all state, clocks, history, fault indices and ledgers. Solver errors
 raise, while the study retains exceptions as failures; no hidden retries.
