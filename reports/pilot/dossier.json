@@ -1,0 +1,3885 @@
+{
+  "counts": {
+    "attempted": 84,
+    "failed": 0,
+    "scheduled": 84,
+    "unattempted": 0,
+    "valid": 84
+  },
+  "cross_code_gate": true,
+  "dossiers": [
+    {
+      "acceptance_boundary": 500,
+      "arm": "loose",
+      "claim_id": "loose-level-energy_J",
+      "discrepancy_distribution": [
+        -196.79993152164388,
+        617.4751175225247,
+        2049.769823518931,
+        4401.05096060998
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-level-h0r0",
+          "pilot-w0-level-h0r1",
+          "pilot-w0-level-h1r0",
+          "pilot-w0-level-h1r1"
+        ]
+      },
+      "error_interval": [
+        194.92409405315993,
+        4404.609863661521
+      ],
+      "family": "level",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 1717.873992532448,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          1.875837468483951,
+          3.5589030515402555,
+          1.875837468483951,
+          3.5589030515402555
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "loose",
+      "claim_id": "loose-level-tracking_m",
+      "discrepancy_distribution": [
+        0.01269903984809223,
+        0.01269903984809223,
+        0.01269903984809223,
+        0.01269903984809223
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-level-h0r0",
+          "pilot-w0-level-h0r1",
+          "pilot-w0-level-h1r0",
+          "pilot-w0-level-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.004774604073558786,
+        0.020623475622625675
+      ],
+      "family": "level",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 0.01269903984809223,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.007924435774533445,
+          0.007924435774533445,
+          0.007924435774533445,
+          0.007924435774533445
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "loose",
+      "claim_id": "loose-level-temperature_K",
+      "discrepancy_distribution": [
+        -0.05833721006661108,
+        0.3756887488764278,
+        0.9997275190808637,
+        2.1509410140813543
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-level-h0r0",
+          "pilot-w0-level-h0r1",
+          "pilot-w0-level-h1r0",
+          "pilot-w0-level-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.05621510739626956,
+        2.1537704969323954
+      ],
+      "family": "level",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 0.8670050179930087,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.002122102670341519,
+          0.0028294828510411207,
+          0.002122102670341519,
+          0.0028294828510411207
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "loose",
+      "claim_id": "loose-climb-energy_J",
+      "discrepancy_distribution": [
+        -142.17575084476266,
+        895.9426512164646,
+        2313.317016966641,
+        5039.788242806855
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb-h0r0",
+          "pilot-w0-climb-h0r1",
+          "pilot-w0-climb-h1r0",
+          "pilot-w0-climb-h1r1"
+        ]
+      },
+      "error_interval": [
+        141.46375695680035,
+        5041.037850869412
+      ],
+      "family": "climb",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 2026.7180400362995,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.7119938879623078,
+          1.2496080625569448,
+          0.7119938879623078,
+          1.2496080625569448
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "loose",
+      "claim_id": "loose-climb-tracking_m",
+      "discrepancy_distribution": [
+        -0.15475788789658473,
+        -0.15475788789658473,
+        -0.15475788789658473,
+        -0.15475788789658473
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb-h0r0",
+          "pilot-w0-climb-h0r1",
+          "pilot-w0-climb-h1r0",
+          "pilot-w0-climb-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.04566128150070803,
+        0.26385449429246144
+      ],
+      "family": "climb",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -0.15475788789658473,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.1090966063958767,
+          0.1090966063958767,
+          0.1090966063958767,
+          0.1090966063958767
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "loose",
+      "claim_id": "loose-climb-temperature_K",
+      "discrepancy_distribution": [
+        -0.016482992206647396,
+        0.5328755161468166,
+        1.1243762141419325,
+        2.447769026215724
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb-h0r0",
+          "pilot-w0-climb-h0r1",
+          "pilot-w0-climb-h1r0",
+          "pilot-w0-climb-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.013868528363218502,
+        2.4515805211318593
+      ],
+      "family": "climb",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 1.0221344410744564,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.0026144638434288936,
+          0.003811494916135416,
+          0.0026144638434288936,
+          0.003811494916135416
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "loose",
+      "claim_id": "loose-climb_descent-energy_J",
+      "discrepancy_distribution": [
+        -231.09401105029974,
+        601.4472705435473,
+        2078.379391202645,
+        4507.049976239912
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb_descent-h0r0",
+          "pilot-w0-climb_descent-h0r1",
+          "pilot-w0-climb_descent-h1r0",
+          "pilot-w0-climb_descent-h1r1"
+        ]
+      },
+      "error_interval": [
+        215.73622915614396,
+        4523.6806193366065
+      ],
+      "family": "climb_descent",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 1738.9456567339512,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          15.357781894155778,
+          16.630643096694257,
+          15.357781894155778,
+          16.630643096694257
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "loose",
+      "claim_id": "loose-climb_descent-tracking_m",
+      "discrepancy_distribution": [
+        -0.16803415699290625,
+        -0.16803415699290625,
+        -0.16803415699290625,
+        -0.16803415699290625
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb_descent-h0r0",
+          "pilot-w0-climb_descent-h0r1",
+          "pilot-w0-climb_descent-h1r0",
+          "pilot-w0-climb_descent-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.05103038312656594,
+        0.28503793085924656
+      ],
+      "family": "climb_descent",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -0.16803415699290625,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.11700377386634031,
+          0.11700377386634031,
+          0.11700377386634031,
+          0.11700377386634031
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "loose",
+      "claim_id": "loose-climb_descent-temperature_K",
+      "discrepancy_distribution": [
+        -0.012146661411577497,
+        0.45083953533645627,
+        1.0508300061601403,
+        2.238567062265531
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb_descent-h0r0",
+          "pilot-w0-climb_descent-h0r1",
+          "pilot-w0-climb_descent-h1r0",
+          "pilot-w0-climb_descent-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.010426847288897534,
+        2.2409659898711425
+      ],
+      "family": "climb_descent",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 0.9320224855876376,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.0017198141226799635,
+          0.002398927605611334,
+          0.0017198141226799635,
+          0.002398927605611334
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "loose",
+      "claim_id": "loose-hot_resistive-energy_J",
+      "discrepancy_distribution": [
+        2867.1642273886246,
+        13892.355293444532,
+        61762.76794449298,
+        82886.80745710578
+      ],
+      "disposition": "failed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-hot_resistive-h0r0",
+          "pilot-w0-hot_resistive-h0r1",
+          "pilot-w0-hot_resistive-h1r0",
+          "pilot-w0-hot_resistive-h1r1"
+        ]
+      },
+      "error_interval": [
+        2866.4522335006623,
+        82888.05706516834
+      ],
+      "family": "hot_resistive",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 40352.27373060798,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.7119938879623078,
+          1.2496080625569448,
+          0.7119938879623078,
+          1.2496080625569448
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "loose",
+      "claim_id": "loose-hot_resistive-tracking_m",
+      "discrepancy_distribution": [
+        -0.15475788789658473,
+        -2.10791375540164,
+        -97.08663124449475,
+        -127.64188009630985
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-hot_resistive-h0r0",
+          "pilot-w0-hot_resistive-h0r1",
+          "pilot-w0-hot_resistive-h1r0",
+          "pilot-w0-hot_resistive-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.04566128150070803,
+        127.75097670270573
+      ],
+      "family": "hot_resistive",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -56.74779574602571,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.1090966063958767,
+          0.1090966063958767,
+          0.1090966063958767,
+          0.1090966063958767
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "loose",
+      "claim_id": "loose-hot_resistive-temperature_K",
+      "discrepancy_distribution": [
+        1.3818902575462175,
+        3.468257326573621,
+        4.606676334896179,
+        8.526437783217318
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-hot_resistive-h0r0",
+          "pilot-w0-hot_resistive-h0r1",
+          "pilot-w0-hot_resistive-h1r0",
+          "pilot-w0-hot_resistive-h1r1"
+        ]
+      },
+      "error_interval": [
+        1.3792757937027886,
+        8.530249278133454
+      ],
+      "family": "hot_resistive",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 4.495815425558334,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.0026144638434288936,
+          0.003811494916135416,
+          0.0026144638434288936,
+          0.003811494916135416
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "loose",
+      "claim_id": "loose-cold_degraded-energy_J",
+      "discrepancy_distribution": [
+        -12692.06058525882,
+        -17766.163976486016,
+        -7047.659841497894,
+        -9052.644722806988
+      ],
+      "disposition": "failed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-cold_degraded-h0r0",
+          "pilot-w0-cold_degraded-h0r1",
+          "pilot-w0-cold_degraded-h1r0",
+          "pilot-w0-cold_degraded-h1r1"
+        ]
+      },
+      "error_interval": [
+        7046.598401432217,
+        17767.810359328927
+      ],
+      "family": "cold_degraded",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -11639.63228151243,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          1.0614400656777434,
+          1.6463828429114074,
+          1.0614400656777434,
+          1.6463828429114074
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "loose",
+      "claim_id": "loose-cold_degraded-tracking_m",
+      "discrepancy_distribution": [
+        -0.15475788789658473,
+        -0.15475788789658473,
+        -0.15475788789658473,
+        -0.15475788789658473
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-cold_degraded-h0r0",
+          "pilot-w0-cold_degraded-h0r1",
+          "pilot-w0-cold_degraded-h1r0",
+          "pilot-w0-cold_degraded-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.04566128150070803,
+        0.26385449429246144
+      ],
+      "family": "cold_degraded",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -0.15475788789658473,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.1090966063958767,
+          0.1090966063958767,
+          0.1090966063958767,
+          0.1090966063958767
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "loose",
+      "claim_id": "loose-cold_degraded-temperature_K",
+      "discrepancy_distribution": [
+        -5.755527178628995,
+        -7.891012721136519,
+        -3.1613189475123136,
+        -3.9387918101853074
+      ],
+      "disposition": "failed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-cold_degraded-h0r0",
+          "pilot-w0-cold_degraded-h0r1",
+          "pilot-w0-cold_degraded-h1r0",
+          "pilot-w0-cold_degraded-h1r1"
+        ]
+      },
+      "error_interval": [
+        3.1579229247402054,
+        7.895716315485117
+      ],
+      "family": "cold_degraded",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -5.186662664365784,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.0033960227721081537,
+          0.004703594348598017,
+          0.0033960227721081537,
+          0.004703594348598017
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "loose",
+      "claim_id": "loose-gust_localization-energy_J",
+      "discrepancy_distribution": [
+        -118.53371104854159,
+        1000.9921729573398,
+        2395.7820564305293,
+        5241.996694130066
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-gust_localization-h0r0",
+          "pilot-w0-gust_localization-h0r1",
+          "pilot-w0-gust_localization-h1r0",
+          "pilot-w0-gust_localization-h1r1"
+        ]
+      },
+      "error_interval": [
+        116.55495403590612,
+        5244.488247271278
+      ],
+      "family": "gust_localization",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 2130.0593031173485,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          1.9787570126354694,
+          2.491553141211625,
+          1.9787570126354694,
+          2.491553141211625
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "loose",
+      "claim_id": "loose-gust_localization-tracking_m",
+      "discrepancy_distribution": [
+        0.00629274732806806,
+        0.00629274732806806,
+        0.00629274732806806,
+        0.00629274732806806
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-gust_localization-h0r0",
+          "pilot-w0-gust_localization-h0r1",
+          "pilot-w0-gust_localization-h1r0",
+          "pilot-w0-gust_localization-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.00495250829647631,
+        0.00763298635965981
+      ],
+      "family": "gust_localization",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 0.00629274732806806,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.00134023903159175,
+          0.00134023903159175,
+          0.00134023903159175,
+          0.00134023903159175
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "loose",
+      "claim_id": "loose-gust_localization-temperature_K",
+      "discrepancy_distribution": [
+        0.039802013040628026,
+        0.6498304243487496,
+        1.2034653801947002,
+        2.601851920319291
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-gust_localization-h0r0",
+          "pilot-w0-gust_localization-h0r1",
+          "pilot-w0-gust_localization-h1r0",
+          "pilot-w0-gust_localization-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.037011353570790106,
+        2.60597474223772
+      ],
+      "family": "gust_localization",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 1.1237374344758422,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.0027906594698379195,
+          0.004122821918429054,
+          0.0027906594698379195,
+          0.004122821918429054
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "loose",
+      "claim_id": "loose-delay_derating-energy_J",
+      "discrepancy_distribution": [
+        -143.67028357996605,
+        701.0160381083842,
+        14354.914867351821,
+        30455.489097900863
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-delay_derating-h0r0",
+          "pilot-w0-delay_derating-h0r1",
+          "pilot-w0-delay_derating-h1r0",
+          "pilot-w0-delay_derating-h1r1"
+        ]
+      },
+      "error_interval": [
+        98.21577112504747,
+        30503.920788240037
+      ],
+      "family": "delay_derating",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 11341.937429945276,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          45.454512454918586,
+          48.431690339173656,
+          45.454512454918586,
+          48.431690339173656
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "loose",
+      "claim_id": "loose-delay_derating-tracking_m",
+      "discrepancy_distribution": [
+        -10.010846704679807,
+        -10.010846704679807,
+        -25.55434936987438,
+        -46.652894750511464
+      ],
+      "disposition": "failed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-delay_derating-h0r0",
+          "pilot-w0-delay_derating-h0r1",
+          "pilot-w0-delay_derating-h1r0",
+          "pilot-w0-delay_derating-h1r1"
+        ]
+      },
+      "error_interval": [
+        9.898182015694022,
+        46.76555943949725
+      ],
+      "family": "delay_derating",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -23.057234382436363,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.11266468898578452,
+          0.11266468898578452,
+          0.11266468898578452,
+          0.11266468898578452
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "loose",
+      "claim_id": "loose-delay_derating-temperature_K",
+      "discrepancy_distribution": [
+        -0.010291741619823824,
+        0.4567294826941293,
+        1.6560851125259433,
+        3.9959916157413318
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-delay_derating-h0r0",
+          "pilot-w0-delay_derating-h0r1",
+          "pilot-w0-delay_derating-h1r0",
+          "pilot-w0-delay_derating-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.005519433145252606,
+        4.003399030041351
+      ],
+      "family": "delay_derating",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 1.5246286173353951,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.0047723084745712185,
+          0.0074074143000189,
+          0.0047723084745712185,
+          0.0074074143000189
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "coupled",
+      "claim_id": "coupled-level-energy_J",
+      "discrepancy_distribution": [
+        0.06467719783540815,
+        2.733794270840008,
+        -0.24205576837994158,
+        1.470967018743977
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-level-h0r0",
+          "pilot-w0-level-h0r1",
+          "pilot-w0-level-h1r0",
+          "pilot-w0-level-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.029686526919249445,
+        4.106469158374239
+      ],
+      "family": "level",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 1.0068456797598628,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.034990670916158706,
+          1.372674887534231,
+          0.11889790173154324,
+          0.7399097505840473
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "coupled",
+      "claim_id": "coupled-level-tracking_m",
+      "discrepancy_distribution": [
+        0.01269903984809223,
+        0.01269903984809223,
+        0.01269903984809223,
+        0.01269903984809223
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-level-h0r0",
+          "pilot-w0-level-h0r1",
+          "pilot-w0-level-h1r0",
+          "pilot-w0-level-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.004774604073558786,
+        0.020623475622625675
+      ],
+      "family": "level",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 0.01269903984809223,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.007924435774533445,
+          0.007924435774533445,
+          0.007924435774533445,
+          0.007924435774533445
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "coupled",
+      "claim_id": "coupled-level-temperature_K",
+      "discrepancy_distribution": [
+        0.006029705427181398,
+        0.009940752129750763,
+        0.005279318253371912,
+        0.008353419334468981
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-level-h0r0",
+          "pilot-w0-level-h0r1",
+          "pilot-w0-level-h1r0",
+          "pilot-w0-level-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.00263823833972765,
+        0.014914599201858891
+      ],
+      "family": "level",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 0.007400798786193263,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.0030165744791474935,
+          0.0049738470721081285,
+          0.002641079913644262,
+          0.0041794355915385495
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "coupled",
+      "claim_id": "coupled-climb-energy_J",
+      "discrepancy_distribution": [
+        2.497753439936787,
+        8.032400726457126,
+        1.7068546398659237,
+        5.537441133521497
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb-h0r0",
+          "pilot-w0-climb-h0r1",
+          "pilot-w0-climb-h1r0",
+          "pilot-w0-climb-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.5203373478725553,
+        12.800275097659323
+      ],
+      "family": "climb",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 4.443612484945334,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          1.6495050455559976,
+          4.767874371202197,
+          1.1865172919933684,
+          3.377294846752193
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "coupled",
+      "claim_id": "coupled-climb-tracking_m",
+      "discrepancy_distribution": [
+        -0.15475788789658473,
+        -0.15475788789658473,
+        -0.15475788789658473,
+        -0.15475788789658473
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb-h0r0",
+          "pilot-w0-climb-h0r1",
+          "pilot-w0-climb-h1r0",
+          "pilot-w0-climb-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.04566128150070803,
+        0.26385449429246144
+      ],
+      "family": "climb",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -0.15475788789658473,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.1090966063958767,
+          0.1090966063958767,
+          0.1090966063958767,
+          0.1090966063958767
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "coupled",
+      "claim_id": "coupled-climb-temperature_K",
+      "discrepancy_distribution": [
+        0.007298593158509448,
+        0.012447689544842433,
+        0.006326539412270904,
+        0.010340120623652638
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb-h0r0",
+          "pilot-w0-climb-h0r1",
+          "pilot-w0-climb-h1r0",
+          "pilot-w0-climb-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.003058085178906822,
+        0.018917386530461044
+      ],
+      "family": "climb",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 0.009103235684818856,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.0037770109085499826,
+          0.0064696969856186115,
+          0.003268454233364082,
+          0.005367571543615668
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "coupled",
+      "claim_id": "coupled-climb_descent-energy_J",
+      "discrepancy_distribution": [
+        -18.1003069813014,
+        -13.812541339662857,
+        -18.62707820732612,
+        -15.825843670230825
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb_descent-h0r0",
+          "pilot-w0-climb_descent-h0r1",
+          "pilot-w0-climb_descent-h1r0",
+          "pilot-w0-climb_descent-h1r1"
+        ]
+      },
+      "error_interval": [
+        2.9465120745589957,
+        32.04548898694338
+      ],
+      "family": "climb_descent",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -16.5914425496303,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          13.138931005436461,
+          10.866029265103862,
+          13.418410779617261,
+          11.933450966374949
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "coupled",
+      "claim_id": "coupled-climb_descent-tracking_m",
+      "discrepancy_distribution": [
+        -0.16803415699290625,
+        -0.16803415699290625,
+        -0.16803415699290625,
+        -0.16803415699290625
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb_descent-h0r0",
+          "pilot-w0-climb_descent-h0r1",
+          "pilot-w0-climb_descent-h1r0",
+          "pilot-w0-climb_descent-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.05103038312656594,
+        0.28503793085924656
+      ],
+      "family": "climb_descent",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -0.16803415699290625,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.11700377386634031,
+          0.11700377386634031,
+          0.11700377386634031,
+          0.11700377386634031
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "coupled",
+      "claim_id": "coupled-climb_descent-temperature_K",
+      "discrepancy_distribution": [
+        0.0057581745565471465,
+        0.010007410446348786,
+        0.004980167374810662,
+        0.0082450805189751
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb_descent-h0r0",
+          "pilot-w0-climb_descent-h0r1",
+          "pilot-w0-climb_descent-h1r0",
+          "pilot-w0-climb_descent-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.0026127822041530635,
+        0.014871977771690581
+      ],
+      "family": "climb_descent",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 0.007247708224170424,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.002749458178413988,
+          0.004864567325341795,
+          0.002367385170657599,
+          0.00398250572050074
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "coupled",
+      "claim_id": "coupled-hot_resistive-energy_J",
+      "discrepancy_distribution": [
+        1.5497745134634897,
+        41.42620499251643,
+        97.84921800764278,
+        105.69730765884742
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-hot_resistive-h0r0",
+          "pilot-w0-hot_resistive-h0r1",
+          "pilot-w0-hot_resistive-h1r0",
+          "pilot-w0-hot_resistive-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.4565368157927878,
+        158.57823949790327
+      ],
+      "family": "hot_resistive",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 61.63062629311753,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          1.093237697670702,
+          20.522442291025072,
+          49.04110393882729,
+          52.88093183905585
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "coupled",
+      "claim_id": "coupled-hot_resistive-tracking_m",
+      "discrepancy_distribution": [
+        -0.15475788789658473,
+        -0.12726135452840026,
+        0.06375402080274739,
+        0.11881775170769515
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-hot_resistive-h0r0",
+          "pilot-w0-hot_resistive-h0r1",
+          "pilot-w0-hot_resistive-h1r0",
+          "pilot-w0-hot_resistive-h1r1"
+        ]
+      },
+      "error_interval": [
+        0,
+        0.26385449429246144
+      ],
+      "family": "hot_resistive",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -0.024861867478635613,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.1090966063958767,
+          0.08490894300081209,
+          0.09334552605388069,
+          0.13717410701553945
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "coupled",
+      "claim_id": "coupled-hot_resistive-temperature_K",
+      "discrepancy_distribution": [
+        0.006116069899007925,
+        0.012080195470048238,
+        0.007061571752274176,
+        0.01023902534222998
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-hot_resistive-h0r0",
+          "pilot-w0-hot_resistive-h0r1",
+          "pilot-w0-hot_resistive-h1r0",
+          "pilot-w0-hot_resistive-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.002957756821331259,
+        0.018254077139147284
+      ],
+      "family": "hot_resistive",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 0.00887421561589008,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.0031583130776766666,
+          0.006173881669099046,
+          0.0035249650447894965,
+          0.005124611675341839
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "coupled",
+      "claim_id": "coupled-cold_degraded-energy_J",
+      "discrepancy_distribution": [
+        15.705137563170865,
+        40.843586677801795,
+        10.743129822832998,
+        26.96653079922544
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-cold_degraded-h0r0",
+          "pilot-w0-cold_degraded-h0r1",
+          "pilot-w0-cold_degraded-h1r0",
+          "pilot-w0-cold_degraded-h1r1"
+        ]
+      },
+      "error_interval": [
+        4.478013502608519,
+        63.453658644401
+      ],
+      "family": "cold_degraded",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 23.564596215757774,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          8.985172807704657,
+          22.610071966599207,
+          6.265116320224479,
+          15.109283603262156
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "coupled",
+      "claim_id": "coupled-cold_degraded-tracking_m",
+      "discrepancy_distribution": [
+        -0.15475788789658473,
+        -0.15475788789658473,
+        -0.15475788789658473,
+        -0.15475788789658473
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-cold_degraded-h0r0",
+          "pilot-w0-cold_degraded-h0r1",
+          "pilot-w0-cold_degraded-h1r0",
+          "pilot-w0-cold_degraded-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.04566128150070803,
+        0.26385449429246144
+      ],
+      "family": "cold_degraded",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -0.15475788789658473,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.1090966063958767,
+          0.1090966063958767,
+          0.1090966063958767,
+          0.1090966063958767
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "coupled",
+      "claim_id": "coupled-cold_degraded-temperature_K",
+      "discrepancy_distribution": [
+        0.018006131238621492,
+        0.032596427543637674,
+        0.014531429936198492,
+        0.02497531370818251
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-cold_degraded-h0r0",
+          "pilot-w0-cold_degraded-h0r1",
+          "pilot-w0-cold_degraded-h1r0",
+          "pilot-w0-cold_degraded-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.006971732930026064,
+        0.04963360382322435
+      ],
+      "family": "cold_degraded",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 0.022527325606660042,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.009378516644005686,
+          0.017037176279586674,
+          0.007559697006172428,
+          0.013032391742001437
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "coupled",
+      "claim_id": "coupled-gust_localization-energy_J",
+      "discrepancy_distribution": [
+        0.8887415853096172,
+        6.702940381248482,
+        0.05364914832171053,
+        4.087187392404303
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-gust_localization-h0r0",
+          "pilot-w0-gust_localization-h0r1",
+          "pilot-w0-gust_localization-h1r0",
+          "pilot-w0-gust_localization-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.0426211433368735,
+        10.457366779155564
+      ],
+      "family": "gust_localization",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 2.933129626821028,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.4771906345849857,
+          3.754426397907082,
+          0.011028004984837025,
+          2.295288127148524
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "coupled",
+      "claim_id": "coupled-gust_localization-tracking_m",
+      "discrepancy_distribution": [
+        0.00629274732806806,
+        0.00629274732806806,
+        0.00629274732806806,
+        0.00629274732806806
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-gust_localization-h0r0",
+          "pilot-w0-gust_localization-h0r1",
+          "pilot-w0-gust_localization-h1r0",
+          "pilot-w0-gust_localization-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.00495250829647631,
+        0.00763298635965981
+      ],
+      "family": "gust_localization",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 0.00629274732806806,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.00134023903159175,
+          0.00134023903159175,
+          0.00134023903159175,
+          0.00134023903159175
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "coupled",
+      "claim_id": "coupled-gust_localization-temperature_K",
+      "discrepancy_distribution": [
+        0.007443056309966778,
+        0.012757224595020489,
+        0.006439770912720633,
+        0.010582861016700917
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-gust_localization-h0r0",
+          "pilot-w0-gust_localization-h0r1",
+          "pilot-w0-gust_localization-h1r0",
+          "pilot-w0-gust_localization-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.003125437621861238,
+        0.01937501536082209
+      ],
+      "family": "gust_localization",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 0.009305728208602204,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.0038389158073073304,
+          0.006617790765801601,
+          0.0033143332908593948,
+          0.005480570375539173
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "coupled",
+      "claim_id": "coupled-delay_derating-energy_J",
+      "discrepancy_distribution": [
+        66.24920000578277,
+        75.15596131363418,
+        86.49821760790655,
+        80.62420214310987
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-delay_derating-h0r0",
+          "pilot-w0-delay_derating-h0r1",
+          "pilot-w0-delay_derating-h1r0",
+          "pilot-w0-delay_derating-h1r1"
+        ]
+      },
+      "error_interval": [
+        18.84620495449053,
+        140.6823704035487
+      ],
+      "family": "delay_derating",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 77.13189526760834,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          47.40299505129224,
+          53.000842954206746,
+          54.18415279564215,
+          50.42289745906601
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "coupled",
+      "claim_id": "coupled-delay_derating-tracking_m",
+      "discrepancy_distribution": [
+        -0.16911802586303537,
+        -0.16911802586303537,
+        -0.08910008652985368,
+        0.041379504363952435
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-delay_derating-h0r0",
+          "pilot-w0-delay_derating-h0r1",
+          "pilot-w0-delay_derating-h1r0",
+          "pilot-w0-delay_derating-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.009756153299470327,
+        0.29245887028736917
+      ],
+      "family": "delay_derating",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -0.096489158472993,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.1233408444243338,
+          0.1233408444243338,
+          0.05609755437202324,
+          0.03162335106448211
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "coupled",
+      "claim_id": "coupled-delay_derating-temperature_K",
+      "discrepancy_distribution": [
+        0.00981155618910634,
+        0.016142977448112106,
+        0.009202417271637842,
+        0.013013258046953524
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-delay_derating-h0r0",
+          "pilot-w0-delay_derating-h0r1",
+          "pilot-w0-delay_derating-h1r0",
+          "pilot-w0-delay_derating-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.004087587758533573,
+        0.0254195112099751
+      ],
+      "family": "delay_derating",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 0.012042552238952453,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.0056624603296882015,
+          0.009276533761862993,
+          0.005114829513104269,
+          0.007238117489578144
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "two_node",
+      "claim_id": "two_node-level-energy_J",
+      "discrepancy_distribution": [
+        -439.7395592001849,
+        -1066.4995802888297,
+        -336.40004669781774,
+        -797.7236007368192
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-level-h0r0",
+          "pilot-w0-level-h0r1",
+          "pilot-w0-level-h1r0",
+          "pilot-w0-level-h1r1"
+        ]
+      },
+      "error_interval": [
+        212.28582072048448,
+        1450.388804561284
+      ],
+      "family": "level",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -660.0906967309129,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          161.4518104585004,
+          383.8774948613718,
+          124.10954255191609,
+          412.3919078517938
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.005740656750276685,
+          0.011729411082342267,
+          0.0046834254171699286,
+          0.009191269404254854
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "two_node",
+      "claim_id": "two_node-level-tracking_m",
+      "discrepancy_distribution": [
+        0.007057298202306439,
+        0.007057298202306439,
+        0.007057298202306439,
+        0.007057298202306439
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-level-h0r0",
+          "pilot-w0-level-h0r1",
+          "pilot-w0-level-h1r0",
+          "pilot-w0-level-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.0016623160883845745,
+        0.012452280316228304
+      ],
+      "family": "level",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 0.007057298202306439,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0006552101194536863
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.004739771994468178,
+          0.004739771994468178,
+          0.004739771994468178,
+          0.004739771994468178
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "two_node",
+      "claim_id": "two_node-level-temperature_K",
+      "discrepancy_distribution": [
+        3.3321787386499864,
+        4.540452564660825,
+        3.033072825778106,
+        4.1079022579000934
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-level-h0r0",
+          "pilot-w0-level-h0r1",
+          "pilot-w0-level-h1r0",
+          "pilot-w0-level-h1r1"
+        ]
+      },
+      "error_interval": [
+        1.4464776589717303,
+        6.941445382241
+      ],
+      "family": "level",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 3.7534015967472527,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          1.7455472149487719,
+          2.400986169144005,
+          1.5865921471603315,
+          2.148518094798817
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          3.602628964927135e-06,
+          6.648436169598426e-06,
+          3.019646044322144e-06,
+          5.402230272011366e-06
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "two_node",
+      "claim_id": "two_node-climb-energy_J",
+      "discrepancy_distribution": [
+        -505.01152818236733,
+        -1233.8105293343542,
+        -385.30208051926456,
+        -920.8538631584379
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb-h0r0",
+          "pilot-w0-climb-h0r1",
+          "pilot-w0-climb-h1r0",
+          "pilot-w0-climb-h1r1"
+        ]
+      },
+      "error_interval": [
+        0,
+        2667.5742653277703
+      ],
+      "family": "climb",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -761.244500298606,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          186.641932095401,
+          444.3856883434928,
+          143.195127259125,
+          1744.4233398301294
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          1.5444375050719827,
+          2.7969850706285797,
+          1.2930431761196814,
+          2.2970623392029665
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "two_node",
+      "claim_id": "two_node-climb-tracking_m",
+      "discrepancy_distribution": [
+        -0.19488609812041702,
+        -0.19488609812041702,
+        -0.19488609812041702,
+        -0.19488609812041702
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb-h0r0",
+          "pilot-w0-climb-h0r1",
+          "pilot-w0-climb-h1r0",
+          "pilot-w0-climb-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.050183929624370904,
+        0.33958826661646313
+      ],
+      "family": "climb",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -0.19488609812041702,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.014813822103675989
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.12988834639237012,
+          0.12988834639237012,
+          0.12988834639237012,
+          0.12988834639237012
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "two_node",
+      "claim_id": "two_node-climb-temperature_K",
+      "discrepancy_distribution": [
+        3.470614294407085,
+        4.711418845322555,
+        3.1601459133106573,
+        4.270000057294908
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb-h0r0",
+          "pilot-w0-climb-h0r1",
+          "pilot-w0-climb-h1r0",
+          "pilot-w0-climb-h1r1"
+        ]
+      },
+      "error_interval": [
+        1.448787455471745,
+        7.3090115749255915
+      ],
+      "family": "climb",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 3.9030447775838013,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          1.8842551630768298,
+          2.596575339806577,
+          1.7109139677617122,
+          2.1766049187326075
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.0005397608179009694,
+          0.001017389796459156,
+          0.00044449007720004374,
+          0.0008262558990850266
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "two_node",
+      "claim_id": "two_node-climb_descent-energy_J",
+      "discrepancy_distribution": [
+        -477.69200567307416,
+        -1131.3737191762193,
+        -370.6047320946818,
+        -850.2568009541719
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb_descent-h0r0",
+          "pilot-w0-climb_descent-h0r1",
+          "pilot-w0-climb_descent-h1r0",
+          "pilot-w0-climb_descent-h1r1"
+        ]
+      },
+      "error_interval": [
+        226.74896136007737,
+        1542.6186195458868
+      ],
+      "family": "climb_descent",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -707.4818144745368,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          165.45302867307328,
+          394.7881040017819,
+          126.90895486605586,
+          389.14991267805453
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          16.890870228467975,
+          16.456796367885545,
+          16.946815868548583,
+          16.65788651339244
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "two_node",
+      "claim_id": "two_node-climb_descent-tracking_m",
+      "discrepancy_distribution": [
+        -0.20117463452219297,
+        -0.20117463452219297,
+        -0.20117463452219297,
+        -0.20117463452219297
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb_descent-h0r0",
+          "pilot-w0-climb_descent-h0r1",
+          "pilot-w0-climb_descent-h1r0",
+          "pilot-w0-climb_descent-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.06695721145395339,
+        0.33539205759043256
+      ],
+      "family": "climb_descent",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -0.20117463452219297,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          1.2418030145511239e-05
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.13420500503809407,
+          0.13420500503809407,
+          0.13420500503809407,
+          0.13420500503809407
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "two_node",
+      "claim_id": "two_node-climb_descent-temperature_K",
+      "discrepancy_distribution": [
+        3.293027587810627,
+        4.477870293473018,
+        2.998953898500531,
+        4.05437948554146
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-climb_descent-h0r0",
+          "pilot-w0-climb_descent-h0r1",
+          "pilot-w0-climb_descent-h1r0",
+          "pilot-w0-climb_descent-h1r1"
+        ]
+      },
+      "error_interval": [
+        1.3565800714951592,
+        6.976574092732278
+      ],
+      "family": "climb_descent",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 3.706057816331409,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          1.8082042470270494,
+          2.4977628303735173,
+          1.6416241911766747,
+          2.2361490155097954
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.0008018907494147243,
+          0.000940968885743132,
+          0.0007496358286971372,
+          0.0009071238658293623
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "two_node",
+      "claim_id": "two_node-hot_resistive-energy_J",
+      "discrepancy_distribution": [
+        -5278.526867575827,
+        -16455.765130356944,
+        -13954.701359123574,
+        -16933.17905131454
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-hot_resistive-h0r0",
+          "pilot-w0-hot_resistive-h0r1",
+          "pilot-w0-hot_resistive-h1r0",
+          "pilot-w0-hot_resistive-h1r1"
+        ]
+      },
+      "error_interval": [
+        349.9456248433562,
+        25035.090940841532
+      ],
+      "family": "hot_resistive",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -13155.54310209272,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          4928.571922259696,
+          8579.003948081867,
+          5412.134998616297,
+          6676.632161816844
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.009320472774561495,
+          0.32186240272130817,
+          2.859695814549923e-05,
+          6.874432438053191e-05
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "two_node",
+      "claim_id": "two_node-hot_resistive-tracking_m",
+      "discrepancy_distribution": [
+        0.5381484055894763,
+        18.929256361673247,
+        31.681839995827033,
+        38.45201227529762
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-hot_resistive-h0r0",
+          "pilot-w0-hot_resistive-h0r1",
+          "pilot-w0-hot_resistive-h1r0",
+          "pilot-w0-hot_resistive-h1r1"
+        ]
+      },
+      "error_interval": [
+        0,
+        52.07315210337032
+      ],
+      "family": "hot_resistive",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 22.400314259596843,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          2.9217085001976706,
+          13.215566042334665,
+          10.818949264927852,
+          13.24211691106629
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.11223858782535245,
+          0.0681335279881452,
+          0.3079370001025268,
+          0.37902291700640944
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "two_node",
+      "claim_id": "two_node-hot_resistive-temperature_K",
+      "discrepancy_distribution": [
+        2.7272281086615635,
+        2.5999349367814943,
+        1.504196924884468,
+        1.613394368991294
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-hot_resistive-h0r0",
+          "pilot-w0-hot_resistive-h0r1",
+          "pilot-w0-hot_resistive-h1r0",
+          "pilot-w0-hot_resistive-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.6078242080339464,
+        4.04370281325555
+      ],
+      "family": "hot_resistive",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 2.111188584829705,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          1.3161360811903364,
+          1.4180150908528617,
+          0.8889717418883833,
+          1.0055701526472944
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.0003386234036497626,
+          0.0005733860544410163,
+          3.999844011559617e-09,
+          8.310053090099245e-09
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "two_node",
+      "claim_id": "two_node-cold_degraded-energy_J",
+      "discrepancy_distribution": [
+        -2110.6165919117047,
+        -4483.229576902522,
+        -1555.927169538918,
+        -3249.507821759151
+      ],
+      "disposition": "failed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-cold_degraded-h0r0",
+          "pilot-w0-cold_degraded-h0r1",
+          "pilot-w0-cold_degraded-h1r0",
+          "pilot-w0-cold_degraded-h1r1"
+        ]
+      },
+      "error_interval": [
+        997.3591698110104,
+        6024.1693074282375
+      ],
+      "family": "cold_degraded",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -2849.820290028074,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          743.7768027279526,
+          1533.8242103812518,
+          555.2891919817775,
+          1128.2871008374495
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          4.060900693468284,
+          7.115520144463517,
+          3.278807746130042,
+          5.565233423316386
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "two_node",
+      "claim_id": "two_node-cold_degraded-tracking_m",
+      "discrepancy_distribution": [
+        -0.19488609812041702,
+        -0.19488609812041702,
+        -0.19488609812041702,
+        -0.19488609812041702
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-cold_degraded-h0r0",
+          "pilot-w0-cold_degraded-h0r1",
+          "pilot-w0-cold_degraded-h1r0",
+          "pilot-w0-cold_degraded-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.06499775172804689,
+        0.32477444451278714
+      ],
+      "family": "cold_degraded",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -0.19488609812041702,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.12988834639237012,
+          0.12988834639237012,
+          0.12988834639237012,
+          0.12988834639237012
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "two_node",
+      "claim_id": "two_node-cold_degraded-temperature_K",
+      "discrepancy_distribution": [
+        5.58871366344016,
+        6.827064154445168,
+        5.0818645179329,
+        6.315766390189083
+      ],
+      "disposition": "failed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-cold_degraded-h0r0",
+          "pilot-w0-cold_degraded-h0r1",
+          "pilot-w0-cold_degraded-h1r0",
+          "pilot-w0-cold_degraded-h1r1"
+        ]
+      },
+      "error_interval": [
+        2.262433061155548,
+        10.83539336114302
+      ],
+      "family": "cold_degraded",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 5.9533521815018275,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          3.1322383378673067,
+          4.005647453134031,
+          2.8182293702126344,
+          3.617411304622067
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.001502670321201549,
+          0.002681753563820166,
+          0.0012020865647173196,
+          0.0020826848872843584
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "two_node",
+      "claim_id": "two_node-gust_localization-energy_J",
+      "discrepancy_distribution": [
+        -533.9861524595763,
+        -1300.2002028922434,
+        -408.04286321491236,
+        -971.3111014075112
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-gust_localization-h0r0",
+          "pilot-w0-gust_localization-h0r1",
+          "pilot-w0-gust_localization-h1r0",
+          "pilot-w0-gust_localization-h1r1"
+        ]
+      },
+      "error_interval": [
+        0,
+        3454.8031858280883
+      ],
+      "family": "gust_localization",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -803.3850799935608,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          194.91688804869773,
+          463.86223026784137,
+          149.53517233987805,
+          2483.037089861755
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.29780030448455364,
+          0.956837429665029,
+          0.5481572182034142,
+          0.4549945588223636
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "two_node",
+      "claim_id": "two_node-gust_localization-tracking_m",
+      "discrepancy_distribution": [
+        -0.013380613085480775,
+        -0.013380613085480775,
+        -0.013380613085480775,
+        -0.013380613085480775
+      ],
+      "disposition": "passed",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-gust_localization-h0r0",
+          "pilot-w0-gust_localization-h0r1",
+          "pilot-w0-gust_localization-h1r0",
+          "pilot-w0-gust_localization-h1r1"
+        ]
+      },
+      "error_interval": [
+        0,
+        0.6419752279431563
+      ],
+      "family": "gust_localization",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -0.013380613085480775,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.6197131434840983
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.008881471373577199,
+          0.008881471373577199,
+          0.008881471373577199,
+          0.008881471373577199
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "two_node",
+      "claim_id": "two_node-gust_localization-temperature_K",
+      "discrepancy_distribution": [
+        3.5514524709444117,
+        4.8168427568356265,
+        3.2338964819738294,
+        4.367447135823227
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-gust_localization-h0r0",
+          "pilot-w0-gust_localization-h0r1",
+          "pilot-w0-gust_localization-h1r0",
+          "pilot-w0-gust_localization-h1r1"
+        ]
+      },
+      "error_interval": [
+        1.4789089552040195,
+        7.481446684732191
+      ],
+      "family": "gust_localization",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 3.9924097113942736,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          1.932577069684612,
+          2.663392512731093,
+          1.754447205840222,
+          2.157138591768728
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.0006532093676696604,
+          0.0012114151654714078,
+          0.0005403209295877787,
+          0.0009895983429828448
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 500,
+      "arm": "two_node",
+      "claim_id": "two_node-delay_derating-energy_J",
+      "discrepancy_distribution": [
+        -367.58992451248923,
+        -4216.382380940951,
+        -10340.419576746819,
+        -13577.565733451513
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-delay_derating-h0r0",
+          "pilot-w0-delay_derating-h0r1",
+          "pilot-w0-delay_derating-h1r0",
+          "pilot-w0-delay_derating-h1r1"
+        ]
+      },
+      "error_interval": [
+        0,
+        20167.498623399355
+      ],
+      "family": "delay_derating",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": -7125.489403912943,
+      "metric": "energy_J",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          166.1358261379064,
+          5491.342116645828,
+          4843.22804686334,
+          6552.038903249195
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          58.3647987258737,
+          50.93260326300515,
+          42.24109967070399,
+          37.893986698647495
+        ]
+      },
+      "unit": "J",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 5,
+      "arm": "two_node",
+      "claim_id": "two_node-delay_derating-tracking_m",
+      "discrepancy_distribution": [
+        -0.23931480657876136,
+        1.3626766061202957,
+        17.213616955554677,
+        22.889754579681437
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-delay_derating-h0r0",
+          "pilot-w0-delay_derating-h0r1",
+          "pilot-w0-delay_derating-h1r0",
+          "pilot-w0-delay_derating-h1r1"
+        ]
+      },
+      "error_interval": [
+        0,
+        33.66046346374833
+      ],
+      "family": "delay_derating",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 10.306683333694412,
+      "metric": "tracking_m",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          0.0,
+          4.996791030722484,
+          7.828527804435126,
+          10.6546419914187
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.1605426492129851,
+          0.12744921174552104,
+          0.01645682074608601,
+          0.11606689264819181
+        ]
+      },
+      "unit": "m",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    },
+    {
+      "acceptance_boundary": 2,
+      "arm": "two_node",
+      "claim_id": "two_node-delay_derating-temperature_K",
+      "discrepancy_distribution": [
+        3.2953405257163126,
+        4.104245265245083,
+        2.2006384538701695,
+        2.5326146168613377
+      ],
+      "disposition": "indeterminate",
+      "domain": {
+        "duration_s": 120,
+        "frame": "vertical ENU",
+        "scenario_ids": [
+          "pilot-w0-delay_derating-h0r0",
+          "pilot-w0-delay_derating-h0r1",
+          "pilot-w0-delay_derating-h1r0",
+          "pilot-w0-delay_derating-h1r1"
+        ]
+      },
+      "error_interval": [
+        0.9548908918299617,
+        6.047533495378161
+      ],
+      "family": "delay_derating",
+      "intended_use": "agreement with a frozen common one-node synthetic solver in this finite scenario grid",
+      "interval_semantics": "finite-grid envelope, no population confidence coverage",
+      "mean_signed_discrepancy": 3.033209715423226,
+      "metric": "temperature_K",
+      "physical_validation": false,
+      "uncertainty_budget": {
+        "dependence": "shared world and jitter; components summed conservatively, no independent Gaussian assumptions",
+        "measurement": null,
+        "parameter_absolute": [
+          1.817207777176634,
+          1.9388602302512368,
+          1.243332695218271,
+          1.5072560650172022
+        ],
+        "physical_model_discrepancy": "unbounded; no observations",
+        "random_world_variability": "full paired world range, descriptive",
+        "solver_absolute": [
+          0.003717481211708673,
+          0.00442799988184106,
+          0.002414866821936812,
+          0.0033492462936237644
+        ]
+      },
+      "unit": "K",
+      "validation_comparison": "cross-code only; not physically validated",
+      "verification_evidence": [
+        "verification/analytic.json",
+        "results/pilot/study.json.gz"
+      ]
+    }
+  ],
+  "higher_fidelity_closer_to_synthetic_reference": {
+    "count": 0,
+    "paired_scenarios": 28,
+    "physical_prediction_comparison": false
+  },
+  "independent_world_blocks": 1,
+  "interactions": [
+    {
+      "arm": "loose",
+      "family": "level",
+      "mean_J": 0.0,
+      "minimum_effect_J": 100,
+      "range_J": [
+        0.0,
+        0.0
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        0.0
+      ]
+    },
+    {
+      "arm": "loose",
+      "family": "climb",
+      "mean_J": 0.0,
+      "minimum_effect_J": 100,
+      "range_J": [
+        0.0,
+        0.0
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        0.0
+      ]
+    },
+    {
+      "arm": "loose",
+      "family": "climb_descent",
+      "mean_J": 0.0,
+      "minimum_effect_J": 100,
+      "range_J": [
+        0.0,
+        0.0
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        0.0
+      ]
+    },
+    {
+      "arm": "loose",
+      "family": "hot_resistive",
+      "mean_J": 0.0,
+      "minimum_effect_J": 100,
+      "range_J": [
+        0.0,
+        0.0
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        0.0
+      ]
+    },
+    {
+      "arm": "loose",
+      "family": "cold_degraded",
+      "mean_J": 0.0,
+      "minimum_effect_J": 100,
+      "range_J": [
+        0.0,
+        0.0
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        0.0
+      ]
+    },
+    {
+      "arm": "loose",
+      "family": "gust_localization",
+      "mean_J": 0.0,
+      "minimum_effect_J": 100,
+      "range_J": [
+        0.0,
+        0.0
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        0.0
+      ]
+    },
+    {
+      "arm": "loose",
+      "family": "delay_derating",
+      "mean_J": 0.0,
+      "minimum_effect_J": 100,
+      "range_J": [
+        0.0,
+        0.0
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        0.0
+      ]
+    },
+    {
+      "arm": "coupled",
+      "family": "level",
+      "mean_J": -1537.9621823327616,
+      "minimum_effect_J": 100,
+      "range_J": [
+        -1537.9621823327616,
+        -1537.9621823327616
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        -1537.9621823327616
+      ]
+    },
+    {
+      "arm": "coupled",
+      "family": "climb",
+      "mean_J": -1690.0568845718517,
+      "minimum_effect_J": 100,
+      "range_J": [
+        -1690.0568845718517,
+        -1690.0568845718517
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        -1690.0568845718517
+      ]
+    },
+    {
+      "arm": "coupled",
+      "family": "climb_descent",
+      "mean_J": -1597.6158345479635,
+      "minimum_effect_J": 100,
+      "range_J": [
+        -1597.6158345479635,
+        -1597.6158345479635
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        -1597.6158345479635
+      ]
+    },
+    {
+      "arm": "coupled",
+      "family": "hot_resistive",
+      "mean_J": -10130.87678738474,
+      "minimum_effect_J": 100,
+      "range_J": [
+        -10130.87678738474,
+        -10130.87678738474
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        -10130.87678738474
+      ]
+    },
+    {
+      "arm": "coupled",
+      "family": "cold_degraded",
+      "mean_J": -3078.0335580563406,
+      "minimum_effect_J": 100,
+      "range_J": [
+        -3078.0335580563406,
+        -3078.0335580563406
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        -3078.0335580563406
+      ]
+    },
+    {
+      "arm": "coupled",
+      "family": "gust_localization",
+      "mean_J": -1728.4694142455119,
+      "minimum_effect_J": 100,
+      "range_J": [
+        -1728.4694142455119,
+        -1728.4694142455119
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        -1728.4694142455119
+      ]
+    },
+    {
+      "arm": "coupled",
+      "family": "delay_derating",
+      "mean_J": -15270.66868563334,
+      "minimum_effect_J": 100,
+      "range_J": [
+        -15270.66868563334,
+        -15270.66868563334
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        -15270.66868563334
+      ]
+    },
+    {
+      "arm": "two_node",
+      "family": "level",
+      "mean_J": -1371.5696209972375,
+      "minimum_effect_J": 100,
+      "range_J": [
+        -1371.5696209972375,
+        -1371.5696209972375
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        -1371.5696209972375
+      ]
+    },
+    {
+      "arm": "two_node",
+      "family": "climb",
+      "mean_J": -1495.1056052661734,
+      "minimum_effect_J": 100,
+      "range_J": [
+        -1495.1056052661734,
+        -1495.1056052661734
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        -1495.1056052661734
+      ]
+    },
+    {
+      "arm": "two_node",
+      "family": "climb_descent",
+      "mean_J": -1422.0996587997652,
+      "minimum_effect_J": 100,
+      "range_J": [
+        -1422.0996587997652,
+        -1422.0996587997652
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        -1422.0996587997652
+      ]
+    },
+    {
+      "arm": "two_node",
+      "family": "hot_resistive",
+      "mean_J": -1900.0878759667394,
+      "minimum_effect_J": 100,
+      "range_J": [
+        -1900.0878759667394,
+        -1900.0878759667394
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        -1900.0878759667394
+      ]
+    },
+    {
+      "arm": "two_node",
+      "family": "cold_degraded",
+      "mean_J": -2390.0861771475174,
+      "minimum_effect_J": 100,
+      "range_J": [
+        -2390.0861771475174,
+        -2390.0861771475174
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        -2390.0861771475174
+      ]
+    },
+    {
+      "arm": "two_node",
+      "family": "gust_localization",
+      "mean_J": -1523.7429414535873,
+      "minimum_effect_J": 100,
+      "range_J": [
+        -1523.7429414535873,
+        -1523.7429414535873
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        -1523.7429414535873
+      ]
+    },
+    {
+      "arm": "two_node",
+      "family": "delay_derating",
+      "mean_J": -14644.241609136923,
+      "minimum_effect_J": 100,
+      "range_J": [
+        -14644.241609136923,
+        -14644.241609136923
+      ],
+      "scope": "finite synthetic grid; timestamps/families are not independent trials",
+      "world_count": 1,
+      "world_interactions_J": [
+        -14644.241609136923
+      ]
+    }
+  ],
+  "maximum_cross_code_energy_relative": 3.115129131345828e-07,
+  "maximum_primary_refinement_relative": 0.00018953313624291862,
+  "physical_validation": {
+    "disposition": "indeterminate",
+    "measurement_uncertainty": null,
+    "observation_campaigns": [],
+    "reason": "no independent validation evidence"
+  },
+  "primary_refinement_gate": true,
+  "protocol_id": "ae06-pilot-v1",
+  "supported_uses": [
+    "software verification",
+    "coupling sensitivity exploration",
+    "finite-grid cross-code comparison"
+  ],
+  "unsupported_uses": [
+    "aircraft design acceptance",
+    "flight operations",
+    "certification",
+    "physical prediction accuracy",
+    "human reviewer effectiveness"
+  ]
+}
