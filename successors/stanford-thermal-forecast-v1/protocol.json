@@ -1,0 +1,14 @@
+{
+  "study": "ae06/stanford-thermal-forecast/1.0.0",
+  "modal_receipt_sha256": "236120b8df8d4dc6c00f37baff07727b66ebefce514d5c0bac7402fab4c705db",
+  "evidence_class": "retrospective specimen-level cross-validation inside one published campaign",
+  "roster": "Use all 108 EN-02 surface grids linked by the frozen AE-06 modes study. For each trace, use the five other specimens of the same commercial model, chamber setting and labelled discharge rate as donors. The target specimen is absent from every donor role used for its forecast.",
+  "issue_times_s": [0, 30, 60, 90],
+  "target_times_s": [120, 150, 180, 210, 240],
+  "selection": "For each family, try every candidate retention from the frozen modes study. Allow one finite retention or the linear no-loss limit for one mode and every distinct pair of finite retentions for two signed modes. Fit opening level and signed amplitudes separately to each donor's four issue readings by exact uniform-error minimization. Choose the candidate minimizing summed absolute error over the donors' 25 later readings. Resolve ties by the increasing tuples of retention values.",
+  "execution": "Freeze the donor-selected candidate before fitting each target's four issue readings. Forecast the five target readings without updating. Compare to persistence at the last issue reading and a line fitted to the same issue prefix with the retained minimax rule.",
+  "primary": "At 240 seconds compare mean absolute error of two modes versus one mode across all 108 traces and all 18 model/chamber/rate groups. A consistent benefit requires strict improvement both pooled and in every group.",
+  "secondary": "Report mean absolute error at each scoring time, maximum at 240 seconds, per-trace improvements and pooled and group comparisons. Retain the subgroup of 18 traces excluded by the previous one-state full-grid fit at 0.25 K. This label is for scoring only.",
+  "audit": "Reconstruct fixed-rate predictions independently using a different basis, solve the active prefix constraints and rebuild all donor minima, selections and scores. Verify whole-specimen exclusion and that perturbing the target future readings cannot affect its selected rates or predictions.",
+  "limits": "Earlier and later grid values are linearly interpolated from archive samples. The four issue readings are treated as available in this retrospective exercise. No independent lots, physical sensor latency, core temperature, physical calibration, online control or generalization to novel discharge regimes."
+}

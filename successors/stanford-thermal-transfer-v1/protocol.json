@@ -1,0 +1,15 @@
+{
+  "study": "ae06/stanford-thermal-transfer/1.0.0",
+  "blend_verification_sha256": "b92fd0f481144f0fd1fe3df597ed343c8246c81c36afa1b58d597e8ee9ea61a0",
+  "expected_cells": 18,
+  "expected_traces": 108,
+  "late_underprediction_threshold_K": "1/4",
+  "donor_strata_counts": {
+    "matched": 1,
+    "new_chamber": 1,
+    "new_rate": 2,
+    "new_chamber_and_rate": 2,
+    "other_conditions_mean": 5,
+    "other_conditions_minimax": 5
+  }
+}

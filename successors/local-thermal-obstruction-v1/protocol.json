@@ -1,0 +1,23 @@
+{
+  "version": "ae06/local-thermal-obstruction/1.0.0",
+  "source_cards": 1328,
+  "directions": ["Cc", "h"],
+  "heat_W": "1/1000",
+  "times_s": [0, 1, 2, 3, 4, 5, 6],
+  "scale": "10101/10000",
+  "relative_diameter": "1/100",
+  "error_budgets_K": ["1/10000000", "1/10000"],
+  "primary_outcome": "Count certified common observations at each budget for each positive single-coordinate change and in union with the inherited common-scale status.",
+  "failure_policy": "Keep every role. A bound above the budget leaves the role unrefuted by this witness. An invalid source or certificate stops the phase and is recorded.",
+  "limits": [
+    "Synthetic three-node, positive constant-parameter chain with prescribed heat, measurement gain, observation times and zero initial rise.",
+    "Each alternative holds the other five coordinates fixed. The union also includes the distinct unrestricted common-scale family.",
+    "A witness concerns the existence of an admissible common observation under a uniform deterministic absolute error budget.",
+    "Conservative upper bounds on witness error leave exact thresholds, other perturbations and identification for unrefuted cards open.",
+    "Exposed source cohort and previously reported common-scale outcomes. Local freeze before complete single-coordinate calculation.",
+    "Physical performance, sensor specifications, forecasts and operating authority are outside scope."
+  ],
+  "new_measurements": 0,
+  "physical_validation": false,
+  "operating_authority": "none"
+}

@@ -1,0 +1,17 @@
+{
+  "before_first_complete_positive_noise_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "d6557aca732e7e2656b039a0c0c0f2c5d79ab1271415394e0fffde7046bf65b1",
+    "inverse.py": "cc4f7ad22c4296ce3e5cbe4e2b8b939bbd93025f7d97987b7ba97b224050e0a8",
+    "protocol.json": "9f2955852780926180edaecca84345dc0b331765f2430336508a496a718e694f",
+    "record.py": "64a65ad658274cf5ccfcadaeb424104502942a69735ba4427098d369bd8ca832",
+    "reference.md": "5e8f0472ab2dfd505770c018cc2fb98bd1ab3b9ef2ac9d3cfe1ba94b97d8c36d",
+    "source-binding.json": "c1adfc52c9f762a5e25fb6e09cfc441be1fa2f573cf6f6085703e7ef6bf8cdf2",
+    "study.py": "50f1a484f371d45f8c96f08a2c1a1d0ee7dd15f32f011ad0edba442b6233019f",
+    "tests/unit/test_noise_radius.py": "291569af5e01d7c68f9f29f9f2cb03bd06f4c048e5623e6a94aec35ae91e4081"
+  },
+  "old_source_boxes_and_outcomes_exposed": true,
+  "recorded_at": "2026-11-21T17:50:31.555780+00:00",
+  "version": "ae06/noise-radius/1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "ramp_durations_reference_units": ["1/4","1","2"],
+  "sample_ticks": [1,2,4,8,16],
+  "primary_step_reference_units": "1/8",
+  "primary_polynomial_degree": 32,
+  "primary_decimal_precision": 60,
+  "audit_step_reference_units": "1/16",
+  "audit_polynomial_degree": 40,
+  "audit_decimal_precision": 100,
+  "absolute_readout_error_K": ["0","1/100000000","1/1000000","1/10000"],
+  "output_lattice_denominator": 1152921504606846976,
+  "maximum_sample_difference_width_K": "1/1000000000000",
+  "source_cases": 576,
+  "parent_slots": 2304,
+  "ramp_slots": 6912,
+  "interpretation": "Candidate-set-dependent authored clock,finite linear h ramps and exact sample times;not independently calibrated cooling,noise,timing or sensor bandwidth. Each parent direction/heat scenario starts from its own pre-ramp steady state."
+}

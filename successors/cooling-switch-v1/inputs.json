@@ -1,0 +1,8 @@
+{
+  "parent_study_sha256": "f1da7e07e8d1d44fcc6cdaf939322e27b4a2cbd55319062901ba5c2b736b8da3",
+  "parent_audit_sha256": "1aba323064db75a3c150b9be0f520c675bd022cc167ce21194d8e34a7ad363b7",
+  "step_directions": ["forward", "reverse"],
+  "constant_heat_W": ["0", "1"],
+  "maximum_output_derivative_order": 6,
+  "interpretation": "All576exposed parent constant-cooling cases,not new samples. Each direction/heat slot is separately initialized at its own exact pre-switch steady state. Reverse is not a continuation of forward. An ideal known h-step and zero/one-watt prescribed heat are authored mathematical interventions,not equipment commands or measured tests."
+}

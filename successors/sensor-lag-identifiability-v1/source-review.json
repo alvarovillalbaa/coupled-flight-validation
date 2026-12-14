@@ -1,0 +1,13 @@
+{
+  "reviewed_at": "2026-11-19",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6566318/",
+  "title": "Temperature Dependence of the Dynamic Parameters of Contact Thermometers",
+  "authors": "Silke Augustin and Thomas Froehlich",
+  "year": 2019,
+  "doi": "10.3390/s19102299",
+  "inspected_scope": "Abstract and sections1..3,including first-order sensing-element approximation and installation/medium/temperature dependence.",
+  "use": "Context for explicitly conditional sensor response; no experimental table,parameter,time constant or observation is imported.",
+  "distinction": "The new nonloading constant first-order readout is an authored observation assumption,not a calibrated thermometer model or a general theorem claimed from the paper.",
+  "other_attempt": {"url": "https://www.jp.omega.com/techref/themointro.html", "outcome": "Web fetch returned410Gone;not treated as read source."},
+  "copied_source_bytes": 0
+}

@@ -1,0 +1,12 @@
+{
+  "version": "ae06/thermal-polynomial-drift/1.0.0",
+  "affine_receipt_sha256": "bfb011be62f2756f0cc71f4fabcb9818e701fee088adf58a54240448b081763e",
+  "polynomial_degrees": [2, 3],
+  "maximum_wait_power_of_two": 20,
+  "deadline_s": [1200, 2400, 4800, 9600, 19200, 38400],
+  "three_read_curvature_K_per_s2": ["0", "1/1000000000000000000", "1/100000000000000000", "1/10000000000000000", "1/1000000000000000", "1/100000000000000", "1/10000000000000"],
+  "primary": "Classify discrimination under a separate arbitrary quadratic or cubic additive sensor drift in each hypothesis. Use respectively four or five copies of the inherited signed balanced waveform, read at each block end, and cancel the polynomial with equally spaced finite-difference weights. Verify the signed power and zero net heat through every read.",
+  "timing": "For each degree test zero wait and the powers of two up to the registered limit with a common wait between blocks. Compare fixed alternating polarities to checking every polarity pattern up to global reversal. Keep the first attained time for each and every intervening probe until both obtain a strict certificate or the budget is exhausted. A retained time is a feasible upper bound within this waveform family.",
+  "control": "For each archived affine-drift witness bound the critical magnitude of the sensor bias second derivative, separately for both hypotheses, with arbitrary affine terms. Score the unchanged triplet at the registered constant bounds on this derivative. Equality permits overlap.",
+  "scope": "The same authored 1328 three-node pairs, sensor port, signed power at 1 mW, reading errors, and isolated core-capacity change. Deterministic waveform and metrology sensitivity."
+}

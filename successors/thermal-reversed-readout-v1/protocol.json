@@ -1,0 +1,11 @@
+{
+  "version": "ae06/thermal-reversed-readout/1.0.0",
+  "parent_receipt_sha256": "e26180f337b63dfb6776559f9cbaa9215fd5a2f441583b89d5649cedb83654bb",
+  "ticks_per_K": 1000000000000000,
+  "expected_nominal_pairs": 775,
+  "reset_gaps_in_run_lengths": [0, 1],
+  "bias_models": ["common_clock", "common_clock_with_step"],
+  "design": "Keep the frozen degree-two and degree-three pulse catalogues, signed 1 mW peak, equilibrium temperature and the 775 admitted core-capacity pairs. For each schedule use two equilibrium-reset runs of opposite polarity. Use a single polynomial on absolute elapsed time in both runs, with and without a free readout offset jump at the second run. Reset spacings of zero and one run duration are modeled clock delays. Recorded temperatures each receive the original bounded error.",
+  "primary": "Give a directed error-radius enclosure for every pair and schedule, and find the best catalogue entry for coverage at 100 nK and separately for the minimum radius across the pair bank. Use the same-schedule independent-polynomial radius as a control and the prior best two independent schedules as context.",
+  "controls": "Reconstruct zero-net-heat histories independently and verify the complete set of minimally supported bias-annihilating contrasts with independent linear elimination. Check the inherited independent-bias radii and nominal/high-error exclusions. Report physical applicability conditional on the authored thermal model and stipulated equilibrium resets."
+}
