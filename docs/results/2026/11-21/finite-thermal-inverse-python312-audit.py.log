@@ -1,0 +1,14 @@
+{"independently_audited": 100}
+{"independently_audited": 200}
+{"independently_audited": 300}
+{"independently_audited": 400}
+{"independently_audited": 500}
+{"independently_audited": 600}
+{"independently_audited": 700}
+{"independently_audited": 800}
+{"independently_audited": 900}
+{"independently_audited": 1000}
+{"independently_audited": 1100}
+{"independently_audited": 1200}
+{"independently_audited": 1300}
+{"status": "PASS", "audit_sha256": "b1fb177090a3cc7433451644c629a13795051082f9866ccf22a731cd18e912c3", "summary": [{"error_halfwidth_K": "0", "status": "CERTIFIED_CONDITIONAL_ENCLOSURE", "reason": "", "count": 1328}, {"error_halfwidth_K": "1/10000", "status": "NUMERICALLY_UNRESOLVED", "reason": "HANKEL_POSITIVITY_UNRESOLVED", "count": 1328}, {"error_halfwidth_K": "1/10000000", "status": "NUMERICALLY_UNRESOLVED", "reason": "HANKEL_POSITIVITY_UNRESOLVED", "count": 1328}]}

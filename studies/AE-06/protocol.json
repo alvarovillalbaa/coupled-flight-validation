@@ -1,0 +1,50 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-14",
+  "evidence": "Independent numerical cross-check of existing synthetic AE-03 and AE-10 exports. No new observations. Intervention results are sensitivity tests, never evidence of calibration or certification.",
+  "runtime": "Python 3.12 standard library. No network, provider calls, random sampling or spend.",
+  "retention": "No substitutions. Record all scheduled cases including infeasible and unsupported outcomes. Abort on invariant breach. First capture is exclusive. Change a frozen method only in a successor.",
+  "study": "AE-06",
+  "portable_sha256": "bf5743c79549c67e2f73a072eb536e0965584e7229eb3c60f7b475ebda8a5190",
+  "hypothesis": "The absence of a rescue from raising available volume by 50% in matched AE-03 hydrogen combustion missions transfers to commercial AE-10 hydrogen jets. Test the identical relative relaxation separately on each model. A single rescued commercial screen refutes the proposed transfer.",
+  "producers": {
+    "AE-03-E": {
+      "repo": "propulsion-architectures",
+      "version": "1.0.0",
+      "sha256": "7c429c3bda5bbd68526a0ff99c2f4fc518155df636acc3c78dd7a000c95449e9",
+      "labels": [
+        "kerosene",
+        "250Wh-1x",
+        "250Wh-2x",
+        "500Wh-1x"
+      ]
+    },
+    "AE-03-H2": {
+      "repo": "propulsion-architectures",
+      "version": "1.0.0",
+      "sha256": "41578637d9c765562a2867c469a6ee1648a84cd4a9eeee974bcfd9a580952d60",
+      "labels": [
+        "kerosene",
+        "hydrogen_combustion/nominal",
+        "hydrogen_combustion/more_space",
+        "hydrogen_fc/nominal"
+      ]
+    },
+    "AE-10": {
+      "repo": "commercial-airframes",
+      "version": "1.0.0",
+      "sha256": "801214b2b5b4597f9b1e8dbf271a53d86521196b503bec1502f1d3467390b834"
+    }
+  },
+  "stage": "Use both original pilot cohorts before all corresponding main profiles. Retain all selected arms, even unmapped and non-closable cases. Paired baselines across AE-03-E and AE-03-H2 are duplicates, not additional missions.",
+  "shaft": "Solve affine closure with bounds on rounded prescribed-system mass and reference mass. Reject unsupported cases outside the positive denominator or 5 MW envelope. Require modeled installed mass within rounding enclosure plus 0.0002 kg. Reclassify mass and volume against archived limits. Volume tests use producer space ledgers. Reconcile specified battery and drive comparisons.",
+  "commercial": "Use implicit midpoint mass loss in distance and direct algebraic departure closure instead of the producer exponential and fixed-point iteration. Refine 1024 to 4096 steps. Require <0.003 kg absolute departure difference, <0.000002 m3 volume difference, <0.000001 MJ per passenger-km difference and identical screens. Recalculate unit energy costs and energy comparisons.",
+  "scenario": "Relax total volume envelope by 50% on every hydrogen combustion and hydrogen jet arm. Keep mass and infrastructure gates fixed. Compare kerosene airframes at the original 5% energy hurdle and after a hypothetical incremental installed powertrain/service mass equal to 3% of final departure mass on novel concepts only. Solve that mass recursively. Reject direct shaft map transfer to jets and preserve missing pairs.",
+  "volume_multiplier": 1.5,
+  "display_convention": "Measure discrepancies against the interval represented by a rounded producer value. Halfwidths 0.0005 kg and 0.00005 m3 for AE-10, 0.00005 kg for AE-03. Numerical tolerances apply beyond display width. Report absolute differences as well. Printed cost rounded to cents has EUR 0.005 halfwidth and EUR 0.0001 numerical allowance.",
+  "incremental_mass_fraction": 0.03,
+  "steps": [
+    1024,
+    4096
+  ]
+}
