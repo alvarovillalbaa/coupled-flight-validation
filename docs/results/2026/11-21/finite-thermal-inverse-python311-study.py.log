@@ -1,0 +1,14 @@
+{"synthesized_and_inverted": 100}
+{"synthesized_and_inverted": 200}
+{"synthesized_and_inverted": 300}
+{"synthesized_and_inverted": 400}
+{"synthesized_and_inverted": 500}
+{"synthesized_and_inverted": 600}
+{"synthesized_and_inverted": 700}
+{"synthesized_and_inverted": 800}
+{"synthesized_and_inverted": 900}
+{"synthesized_and_inverted": 1000}
+{"synthesized_and_inverted": 1100}
+{"synthesized_and_inverted": 1200}
+{"synthesized_and_inverted": 1300}
+{"status": "PASS", "study_sha256": "4583a033a2d696b3cfc79cdb1e21cc719b02029c4ea0d86a94c3a2eeda82b5ba", "inverse_summary": [{"error_halfwidth_K": "0", "status": "CERTIFIED_CONDITIONAL_ENCLOSURE", "reason": "", "count": 1328}, {"error_halfwidth_K": "1/10000", "status": "NUMERICALLY_UNRESOLVED", "reason": "HANKEL_POSITIVITY_UNRESOLVED", "count": 1328}, {"error_halfwidth_K": "1/10000000", "status": "NUMERICALLY_UNRESOLVED", "reason": "HANKEL_POSITIVITY_UNRESOLVED", "count": 1328}], "pair_groups": [{"error_halfwidth_K": "0", "identity_controls": false, "OVERLAPPING_BOXES": 0, "DISJOINT_BOXES": 1224, "ARITHMETIC_UNRESOLVED": 0}, {"error_halfwidth_K": "0", "identity_controls": true, "OVERLAPPING_BOXES": 720, "DISJOINT_BOXES": 0, "ARITHMETIC_UNRESOLVED": 0}, {"error_halfwidth_K": "1/10000000", "identity_controls": false, "OVERLAPPING_BOXES": 156, "DISJOINT_BOXES": 1068, "ARITHMETIC_UNRESOLVED": 0}, {"error_halfwidth_K": "1/10000000", "identity_controls": true, "OVERLAPPING_BOXES": 720, "DISJOINT_BOXES": 0, "ARITHMETIC_UNRESOLVED": 0}, {"error_halfwidth_K": "1/10000", "identity_controls": false, "OVERLAPPING_BOXES": 792, "DISJOINT_BOXES": 432, "ARITHMETIC_UNRESOLVED": 0}, {"error_halfwidth_K": "1/10000", "identity_controls": true, "OVERLAPPING_BOXES": 720, "DISJOINT_BOXES": 0, "ARITHMETIC_UNRESOLVED": 0}]}
