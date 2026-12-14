@@ -1,0 +1,14 @@
+{
+  "study": "ae06/stanford-thermal-rate/1.0.0",
+  "prefix_receipt_sha256": "7f09b6d52521ffeb774de6131981744c3037ea23349ab1a3948e615d84397ee3",
+  "preserved_modal_forecasts": ["one_mode", "two_modes", "half_weight"],
+  "training_radii_K": ["0", "1/20"],
+  "stress_radii_K": ["0", "1/100", "1/20", "1/4"],
+  "temperature_slope_bases": {
+    "last_two": ["0", "0", "-1", "1"],
+    "four_read_ols": ["-3/10", "-1/10", "1/10", "3/10"]
+  },
+  "published_mean_resolution_units_per_K": 1000000000,
+  "primary_time_s": 240,
+  "primary_radius_K": "1/20"
+}

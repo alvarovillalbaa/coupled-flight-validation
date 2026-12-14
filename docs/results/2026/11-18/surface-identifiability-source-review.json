@@ -1,0 +1,12 @@
+{
+  "authors": [
+    "Robert R. Richardson",
+    "David A. Howey"
+  ],
+  "governing_source": "Locally frozen AE-06 equations; the pair map and checks are derived for that topology, with no general novelty or physical-validation claim.",
+  "inspected": "arXiv abstract and submission metadata only; no full-paper, source-data or authenticated local PDF inspection.",
+  "title": "Sensorless Battery Internal Temperature Estimation using a Kalman Filter with Impedance Measurement",
+  "url": "https://arxiv.org/abs/1501.06160v1",
+  "used_for": "Context that core/surface estimation and independent thermocouple validation are different evidence channels. No experimental parameters or estimator imported.",
+  "version": "arXiv:1501.06160v1"
+}

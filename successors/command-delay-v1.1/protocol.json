@@ -1,0 +1,10 @@
+{
+  "study": "ae06/command-delay/1.1.0",
+  "parent_receipt_sha256": "3f83a3af151fb8bfc581c712bc2b1c90c7a34599f38604865b1976cae7172cf2",
+  "transport_delay_s": [0, 2, 3, 5, 6, 7],
+  "joined_transport_delay_s": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+  "tracking_increment_threshold_m": 5,
+  "decision": "Classify each positive increment against its matched zero-delay control at both RK4 steps and with Heun at 0.125 s. Record first unanimous exceedance for each case and retain all failures and mixed decisions.",
+  "motion_balance_tolerance_m": 1e-8,
+  "scope": "Follow-up on the same 224 synthetic cases and native controller. Descriptive over the registered integer grid."
+}

@@ -1,0 +1,21 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "ae4ef01f89bf3444c27b878769b9e21c8c17cfc8906d3792a21cae404d0a38fd",
+    "audit.py": "828e96875e2abaeaf321a60a2b194bd1662232b66b14c0b3557917667e4fb176",
+    "deviation.md": "740382de18a2ed1cbbdf2663e9447ea7a900c1a0ec25aa6366a803569e679f03",
+    "inputs.json": "2ea220396d61ea0f63ccef530bf24391c764e07bdd691d4a711b23c4d9b0d6cb",
+    "model.py": "b75fb7a7320c0b3dd09973b5b46fd7c4ef956dd5f56b98fbbc4e83bbff18e7af",
+    "numeric.py": "d6482d6af75e4c93647e90c62efbdfb53b060c058f6aeca18e6eb845ccca4d00",
+    "protocol.json": "5be72c1a4b6fd97272a526912cdab6fc75700d497822bffde83096bbf3d1f1fd",
+    "record.py": "2dae21a51cc0d55480f1c47f84d8ccb28985821bba5581eac3f0ada7a2a30b05",
+    "reference.md": "607ccbbd9e1aff94a372d4ba8ddc0c9682bd6936b727d2a7b39e804ae2aeebd8",
+    "source-binding.json": "63dffc6fcd0cbfefaf898bec47710546b7ecc5198e74d2662e848b6de4d5eb4b",
+    "study.py": "1c80c87c3df637ffc5de9c9e69a0c47e9ba9601b28a9468884f73affb9f3b2a0",
+    "tests/unit/test_finite_heat.py": "4e845d8fb7a606b69cc4b33040b230036ec7634b1474617402b46290d12c1ddd"
+  },
+  "recorded_at": "2026-11-20T15:37:41.637412+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae06/finite-sensor-heat/1.0.0"
+}

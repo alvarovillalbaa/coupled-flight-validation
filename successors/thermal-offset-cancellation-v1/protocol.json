@@ -1,0 +1,16 @@
+{
+  "version": "ae06/thermal-offset-cancellation/1.0.0",
+  "timing_receipt_sha256": "0c1f120e1b796f16542f2f1a3a775b33031bd10edb1cd39f90bae80316d4bdef",
+  "source_cards": 1328,
+  "reference_peak_W": "1/1000",
+  "epsilon_K": "1/10000000",
+  "high_error_control_K": "1/10000",
+  "report_deadlines_s": [300, 600, 1200, 2400, 4800, 9600, 19200, 38400],
+  "maximum_initial_reference_horizon_power_of_two": 20,
+  "maximum_wait_power_of_two": 20,
+  "measurement": "Each hypothesis may have its own unknown unbounded additive calibration offset. It is constant across the two reads. Independent-in-constraint additive errors lie in the same deterministic bound at each read. Both models start at the same equilibrium, with common port input and no intervening state reset.",
+  "primary": "Classify all-horizon separability using a read at equilibrium followed by one optimally balanced heat experiment. At low error certify first-time brackets using the inherited global optimizer at the doubled separation threshold. Retain any ambiguous time decision.",
+  "secondary": "For every previously separable pair, reuse its first balanced attaining waveform, read at its end, wait 0 or a registered power of two seconds, then run its sign reversal and read again. Use the same continuous state and require zero net heat through each read. Retain the first certified wait in this roster. Compare global all-horizon feasibility with the original calibrated terminal baseline.",
+  "audit": "Recompute peak classifications, both optimal-reference time endpoints and every chosen pair waveform using independent signed propagation. Preserve earlier probes and any unresolved bracket.",
+  "scope": "Authored three-node two-model comparison at fixed thermal parameters except for the 1.01 percent core capacity change. Offsets and errors model reading uncertainty. They neither estimate physical noise nor represent independent measurements."
+}

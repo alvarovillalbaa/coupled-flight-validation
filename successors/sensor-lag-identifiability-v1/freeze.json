@@ -1,0 +1,18 @@
+{
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "2834c76c4204a58d3cef9be88d84853d0b2a07e377757cba4b7d04760006c96a",
+    "audit.py": "2232f4d7b2eefb024111a5f502ce04c1bbd6e08dc95c4a0c8ad1d5fcdb1981da",
+    "common.py": "a76d35d91359ab1f738a2608c7caf428efd301658fbe4c5c6d0923f2881b27cb",
+    "model.py": "c7bcdac4db8d33489218b1ac5eebc2325df6e7536954e370af44d92f3d67c56e",
+    "protocol.json": "a5c2a896b0fdee71858443aa36d830508dd232a960a6346545268499abcf7ed4",
+    "reference.md": "e1cc3c784af4bd4f47d909afaf536cb2a3cdf15255c760414b8d2703081a19d6",
+    "source-binding.json": "0f85e9d7c2956f5f577ef9f17fab55ac4610a0666ab381f9c9d99a40318f486b",
+    "source-review.json": "5db5a29679265bec24981bd61b43f183404b8b57996c41f58d6522547b285357",
+    "study.py": "339eddd2407277f9733c4d80826f7b10fbb530dee0c8fa6f222d5b26474f6a94",
+    "tests/test_sensor.py": "7705303f9696c8cc93913a648d3d91e059600f12ab1ad07cbd00f896ccd53704"
+  },
+  "local_freeze_before_first_capture": true,
+  "recorded_at": "2026-11-18T23:15:14.783990+00:00",
+  "version": "ae06/sensor-lag-identifiability/1.0.0"
+}

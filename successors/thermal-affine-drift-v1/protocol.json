@@ -1,0 +1,11 @@
+{
+  "version": "ae06/thermal-affine-drift/1.0.0",
+  "offset_receipt_sha256": "f31c5d576a5ee7e3426b48cd04cfb96d9f7d1d2824f010d976253e93767b49e1",
+  "maximum_wait_power_of_two": 20,
+  "deadline_s": [600, 1200, 2400, 4800, 9600, 19200, 38400],
+  "two_read_drift_rate_K_per_s": ["0", "1/100000000000000", "1/10000000000000", "1/1000000000000", "1/100000000000", "1/10000000000"],
+  "primary": "Classify finite discrimination under an unbounded additive affine sensor drift per hypothesis on all inherited pairs and both reading error budgets. At low error, repeat the calibrated terminal witness, its sign reversal, and the original witness with equal intervening zero-power waits. Read at all three block ends and keep the full thermal history. Verify cancellation of the affine drift and zero input energy through each read.",
+  "timing": "Evaluate zero wait followed by the powers of two through the stated limit. Record each probe until the first strict three-read witness or the budget limit. Report constructive completion times at all registered deadlines and compare with the inherited two-read witnesses under a constant offset.",
+  "control": "Retest each published two-read witness with an arbitrary offset and bounded affine drift per hypothesis. Report the exact interval for its critical slope and the separated, overlapping or unresolved counts on the drift-rate grid.",
+  "scope": "Authored three-node comparison at the inherited sensor port and 1 mW signed limit. The compared models differ only in core heat capacity. Reuse all source cards for deterministic sensitivity. Drift rates and reading-error bounds do not represent measured instrumentation or flight evidence."
+}

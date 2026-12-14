@@ -1,0 +1,80 @@
+{
+  "checks": [
+    {
+      "control": "wrong_tau",
+      "error_type": "AssertionError",
+      "reason": "complete role/branch identity",
+      "rejected": true
+    },
+    {
+      "control": "conductance",
+      "error_type": "AssertionError",
+      "reason": "thermal coefficient a",
+      "rejected": true
+    },
+    {
+      "control": "fake_sqrt",
+      "error_type": "AssertionError",
+      "reason": "sqrt enclosure",
+      "rejected": true
+    },
+    {
+      "control": "omitted_slot",
+      "error_type": "AssertionError",
+      "reason": "six scheduled inverse slots",
+      "rejected": true
+    },
+    {
+      "control": "negative_parameters",
+      "error_type": "AssertionError",
+      "reason": "negative discriminant retained",
+      "rejected": true
+    },
+    {
+      "control": "duplicate",
+      "error_type": "AssertionError",
+      "reason": "duplicate triple disposition",
+      "rejected": true
+    },
+    {
+      "control": "readout",
+      "error_type": "AssertionError",
+      "reason": "refinement gate",
+      "rejected": true
+    },
+    {
+      "control": "core",
+      "error_type": "AssertionError",
+      "reason": "stored heat trace/ledger parity",
+      "rejected": true
+    },
+    {
+      "control": "input_energy",
+      "error_type": "AssertionError",
+      "reason": "heat input",
+      "rejected": true
+    },
+    {
+      "control": "ledger",
+      "error_type": "AssertionError",
+      "reason": "rejected heat trace/ledger parity",
+      "rejected": true
+    },
+    {
+      "control": "omitted_run",
+      "error_type": "AssertionError",
+      "reason": "complete run order",
+      "rejected": true
+    },
+    {
+      "control": "summary",
+      "error_type": "AssertionError",
+      "reason": "capture numerical readback: maximum_equal_transfer_fine_sample_K",
+      "rejected": true
+    }
+  ],
+  "complete_report_tamper_rejections": 12,
+  "control_source_sha256": "63a8a78cb6fcc891269c49508482ccb1f6d53cc97a457eba91bb3d6c85a8f049",
+  "primary_modules_imported": false,
+  "status": "PASS"
+}

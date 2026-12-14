@@ -1,0 +1,27 @@
+{
+  "version": "ae06/long-horizon-thermal/1.0.0",
+  "question": "Can a longer sensor-only experiment distinguish either of the original one-coordinate alternatives at the same peak power?",
+  "registration": "Exploratory successor frozen after exposure to prior short-horizon obstructions and before any complete new matrix.",
+  "source_files_sha256": {
+    "successors/excitation-obstruction-v1/freeze.json": "236f78211d9f37e31caae255d490780b6e8d0761421ff5b0a2bf3dcb44f598e5",
+    "successors/excitation-obstruction-v1/protocol.json": "16bec476319d7c875b12d1f1114334bd19b4c4c4b9f035c9172d49ee2269acc3",
+    "successors/excitation-obstruction-v1/results/study.json": "82a002754d4e9b2eafca19ba9edf8651670d8ed90b1fe29b178af55f5c21c074",
+    "successors/excitation-obstruction-v1/results/audit.json": "4d049b49c827b6b23fdbcebcfa28ff50df873df3498f54b2e40a0b8b5d818626",
+    "successors/finite-sensor-heat-v1/audit.py": "828e96875e2abaeaf321a60a2b194bd1662232b66b14c0b3557917667e4fb176"
+  },
+  "source_cards": 1328,
+  "directions": ["Cc", "h"],
+  "scale": "10101/10000",
+  "relative_diameter": "1/100",
+  "error_budgets_K": ["1/10000000", "1/10000"],
+  "reference_peak_W": "1/1000",
+  "reference_horizon_s": 6,
+  "largest_doubling_horizon_s": 1048576,
+  "uniformization_bits": 80,
+  "uniformization_degree": 16,
+  "independent_taylor_bits": 96,
+  "independent_taylor_degree": 16,
+  "exp_one_lower_degree": 16,
+  "scope": "Same timed sensor heat port, zero initial rise, known gains and positive constant coefficients. Signed heat, bounded peak, any finite nonadaptive or adaptive observation schedule, with no cumulative heat budget imposed in this successor. Deterministic pointwise bounded reading error.",
+  "inference_boundary": "Pair discrimination and necessary exclusions for the two named alternatives. No global diameter guarantee, physical calibration, aircraft qualification or operating authority."
+}

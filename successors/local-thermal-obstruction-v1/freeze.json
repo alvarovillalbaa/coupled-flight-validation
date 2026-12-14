@@ -1,0 +1,16 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "70e718f28786104901882d7abfba5d0cc0aba7cb5cf46e98f1b3bb946fd12c8c",
+    "protocol.json": "5eca60d3d28dbf721a7ae401aebc839c48669479da02737b277d51cf7d3df17e",
+    "record.py": "25cb90c33467022e7c46207c84d96875a274b2a6061d96e4ff450706af3e10e3",
+    "reference.md": "0f2c14890049e08d66a8f749377fd4665ba662c311b7ede46980c954fa3b231d",
+    "source-binding.json": "038b29f3a186cc48b012f0a4ad66e2d1065d4a173819cf4cf8925912cb315d8f",
+    "study.py": "3a79a0a9634e60db0a57a27062be6f490f868c3345716c6f447ce31724e1f5b8",
+    "tests/unit/test_certificates.py": "9483ce30634dae4f91b64d78485739907fb882bfcca657a11841a2e296c17e43"
+  },
+  "recorded_at": "2026-11-24T17:44:52.718524+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae06/local-thermal-obstruction/1.0.0"
+}

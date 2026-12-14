@@ -1,0 +1,8 @@
+{
+  "reviewed_on": "2026-11-19",
+  "mathematical_source": {"url":"https://dlmf.nist.gov/1.9#iii","inspected":"Cauchy integral and derivative formulas1.9.30/31","use":"Standard coefficient-bound context;the affine-network complex-growth/Taylor-tail bound is derived locally,no novelty claim."},
+  "physical_context": {"url":"https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-91.pdf","inspected":"Section1.4.1,thermal response and installation-dependent composite dynamics","use":"Context only. No cryogenic time,uncertainty or calibration parameter is imported into the authored network/clock/error budgets."},
+  "source_data": "All576existing authored cases and2304parent switch slots are reused without treating them as independent samples. No empirical source body or new observation is acquired.",
+  "physical_noise_or_actuator_bandwidth_identified": false,
+  "physical_validation": false
+}

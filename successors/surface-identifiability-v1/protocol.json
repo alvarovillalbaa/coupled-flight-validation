@@ -1,0 +1,21 @@
+{
+  "version": "ae06/surface-identifiability/1.0.0",
+  "question": "Under known prescribed heat and constant known convection, can the native 60/40 core/surface topology identify total heat capacity and internal conductance from surface temperature alone, and what information breaks a parameter pair?",
+  "stage": "prospective mathematical/numerical sensitivity study of an exposed hypothetical model, not an empirical calibration",
+  "parameters": {"total_capacity_J_K": "1800", "core_fraction": "3/5", "convection_W_K": ["5", "28/5"], "normalized_conductance_ratios": ["1/4", "1/2", "999/1000", "1", "1001/1000", "2", "4", "8"], "additional_original_conductances_at_28_over_5": ["6", "12", "24"]},
+  "scheduled_parameter_cards": 19,
+  "pair_rule": "At the first cooling hold, C_partner=alpha*C*h/k and k_partner=k*(C_partner/C)^2. At the second hold use the SAME paired C/k, not a newly remapped pair.",
+  "initial_condition": "Both thermal rises exactly zero at constant known ambient; all heat enters core. No hidden initial-state fit.",
+  "probes": ["100 W step for 120 s", "300 W pulse for 60 s then zero for 60 s", "linear 0 to 200 W over 60 s then 200 W for 60 s"],
+  "second_known_convection": "Use 28/5 when first is 5, otherwise 5. Distinct known coefficients, not a claim that physical airflow identifies h.",
+  "steps_s": [0.5, 0.25, 0.125],
+  "readback_times_s": [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120],
+  "scheduled_trajectory_solves": 684,
+  "measurement_sensitivity": {"relative_error_budgets": ["0", "1/10000", "1/1000", "1/100"], "core_probe": "Initial core slope for a known nonzero 100 W step; no slope information is claimed at the zero-heat start of the ramp", "second_cooling_probe": "Second-h transfer coefficient B; first-h exact equality is retained", "coefficient_boxes": "Independent authored relative bounds on A and B with h exact; sensitivity rectangles, not metrology coverage", "two_h_capacity_interval": "Propagate independent relative B1/B2 bounds with both h values exact; retain nonpositive lower endpoints explicitly"},
+  "gates": {"thermal_balance_relative": 1e-11, "first_h_surface_pair_absolute_K": 1e-9, "RK4_coarse_fine_sample_absolute_K": 1e-6, "Decimal80_fine_sample_absolute_K": 1e-7, "Decimal80_fine_rejected_energy_relative": 1e-10, "Decimal80_fine_stored_energy_relative": 1e-10, "native_RHS_absolute_K_s": 1e-12},
+  "independent_audit": "Eliminated surface second-order ODE, Decimal80 closed-form exponential response to each affine heat segment, separate direct rational transfer/inverse/sensitivity reconstruction and native thermal-RHS probes; audit does not import new primary model or study.",
+  "preservation": "All original source, cards, protocols, outcomes and observation comparison v2 remain immutable. New source/tests live outside original freeze discovery. Preserve first outcomes and use a successor version for scientific corrections.",
+  "stopping": "All 19 cards, 3 heat probes, 2 cooling conditions, 2 parameter members and 3 step sizes, with 120 s phase budget, zero network/runtime providers and no outcome-based exclusion or retry.",
+  "resources": "Existing standard-library runtimes; new evidence below 8 MiB. Source export and fresh install not attempted while Storage Guard fails.",
+  "inference": "Conditional structural identification for this isolated constant-coefficient subsystem. No full electrothermal/motion equivalence, noisy-data parameter fit, calibrated physical values, sensor accuracy/bandwidth, new measurement, untouched holdout, operational authority or physical validation."
+}

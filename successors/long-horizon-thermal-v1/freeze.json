@@ -1,0 +1,23 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "d936f034c14cfe205e36955994952036f9015a96ee74d164e1d92779ba18d0fe",
+    "check_long_horizon.py": "71f102cd89399ba34d110e963d5071bc68da1d9ac1212f48e6f60d1db8a1fd34",
+    "inputs.py": "0b07bb5aedcab3cbd6b0c25a4251b61ce0d446555f46d6bd0e2c232593cf88cb",
+    "positive_step.py": "7bab53b4ef744f715bc1ce0aad76f0f59c601b6c9876579ae6bb18bbd314fb4a",
+    "protocol.json": "7f86c028cbbc43edac08cfd31b9409b2aac3b1aee2b9ba6e68d5f23e92812505",
+    "run.py": "d8d5e75632f62a3061d9b56bcaa9e879171225fa41adba6afb4073bba8854e59",
+    "study.py": "4dbb17e064f9f4195fb979a4e19799f1dd7a0b869f5243665fa8224115748f01",
+    "tests/test_long_horizon.py": "41c5d625df7bcdcbaa463ef9afc34bce8f2dc40b78bcad5a9e5b813224d264af"
+  },
+  "recorded_at": "2026-11-24T23:52:43.269650+00:00",
+  "source_and_parent_exposed": true,
+  "source_files_sha256": {
+    "successors/excitation-obstruction-v1/freeze.json": "236f78211d9f37e31caae255d490780b6e8d0761421ff5b0a2bf3dcb44f598e5",
+    "successors/excitation-obstruction-v1/protocol.json": "16bec476319d7c875b12d1f1114334bd19b4c4c4b9f035c9172d49ee2269acc3",
+    "successors/excitation-obstruction-v1/results/audit.json": "4d049b49c827b6b23fdbcebcfa28ff50df873df3498f54b2e40a0b8b5d818626",
+    "successors/excitation-obstruction-v1/results/study.json": "82a002754d4e9b2eafca19ba9edf8651670d8ed90b1fe29b178af55f5c21c074",
+    "successors/finite-sensor-heat-v1/audit.py": "828e96875e2abaeaf321a60a2b194bd1662232b66b14c0b3557917667e4fb176"
+  },
+  "version": "ae06/long-horizon-thermal/1.0.0"
+}

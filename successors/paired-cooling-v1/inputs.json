@@ -1,0 +1,19 @@
+{
+  "total_capacity_J_K_exact": "1800",
+  "base_convection_W_K_exact": "28/5",
+  "core_fractions_exact": ["1/4", "1/2", "3/5", "3/4"],
+  "conductance_tau_anchors": [
+    {"id": "g6-t10", "conductance_W_K_exact": "6", "tau_s_exact": "10"},
+    {"id": "g12-t100", "conductance_W_K_exact": "12", "tau_s_exact": "100"},
+    {"id": "g24-t1000", "conductance_W_K_exact": "24", "tau_s_exact": "1000"}
+  ],
+  "collision_controls": [
+    {"id": "double-Q", "core_fraction_exact": "3/5", "conductance_W_K_exact": "12", "collision": "Q_double_factor"},
+    {"id": "double-R", "core_fraction_exact": "3/5", "conductance_W_K_exact": "12", "collision": "R_double_factor"}
+  ],
+  "second_cooling_ratios_exact": ["1/2", "2", "101/100", "1"],
+  "relative_cubic_perturbations_exact": ["1/1000000", "1/1000"],
+  "evidence_class": "authored_exact_transfer_and_coefficient_sensitivity",
+  "interpretation": "C=1800,h=28/5 andg6/12/24 reuse source thermal-card levels;taus10/100/1000 reuse exposed sensor candidate levels. Their new combinations,capacity splits,cooling ratios and perturbations are authored,not measurements. Both capacities are unknown to the inverse;the source split is never an inverse input.",
+  "known_h_means": "Independently established coefficients or equivalent calibrated DC information under this exact unit-gain,prescribed-heat model;airflow-command labels alone do not establish h."
+}

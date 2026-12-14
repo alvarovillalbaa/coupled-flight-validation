@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "6a3de7b85676c2299e8a8fd24e8183c50f202596a1454c887a40f833021be119",
+    "audit.py": "5d6014706395d6e6b87c88ab1e27700bbd255e4b45d25e9b5ade10403eb6fc22",
+    "protocol.json": "16bec476319d7c875b12d1f1114334bd19b4c4c4b9f035c9172d49ee2269acc3",
+    "record.py": "2054a21483e55f1781c25318c847c9f95ff20e53a37cebbc1972686159c55c02",
+    "reference.md": "d9c9a3b04a8263b2664dce142219805e8b4948523bdcb342e6e8551e3b0d198f",
+    "run.py": "6d92847f1e53d79d8d4962588f98a1527a582ba50fbb813612a442fdd5a0cd59",
+    "source-binding.json": "467a81a33eafc7bec3a1954450a6d4cd1f4016c586971443c8db50a5e3e7f57c",
+    "study.py": "365b3b124aa97c875a5cab67c9628e321f9d9a51f4e2fac20ac744551c1616db",
+    "tests/unit/test_excitation.py": "a71776becbcaf9d868a2b87a7af5af69a1c0b2811cfb63d6c960fbaf89311def"
+  },
+  "parent_outcomes_and_scalar_pilot_exposed": true,
+  "recorded_at": "2026-11-24T20:27:02.506147+00:00",
+  "version": "ae06/excitation-obstruction/1.0.0"
+}

@@ -1,0 +1,150 @@
+{
+  "CSV": {
+    "sensor-lag-candidates.csv": {
+      "rows": 18,
+      "sha256": "afc091808e84712020e5daa245d31c1d38cf5e219b312774f1491bf9769b6be6"
+    },
+    "sensor-lag-step-example.csv": {
+      "rows": 6,
+      "sha256": "b0ac6729ae28ff3fb9e368b280216f8b97a0567e400b0635aa8e971f566b307c"
+    }
+  },
+  "audit": {
+    "cases": [
+      {
+        "distinct_parameter_triples": 6,
+        "duplicate_slots": 0,
+        "id": "separated",
+        "known_tau_counts": {
+          "10": 2,
+          "100": 2,
+          "1000": 2
+        },
+        "negative_slots": 0
+      },
+      {
+        "distinct_parameter_triples": 4,
+        "duplicate_slots": 0,
+        "id": "partly_close",
+        "known_tau_counts": {
+          "1000": 2,
+          "500": 2
+        },
+        "negative_slots": 2
+      },
+      {
+        "distinct_parameter_triples": 2,
+        "duplicate_slots": 2,
+        "id": "repeated",
+        "known_tau_counts": {
+          "1000": 2
+        },
+        "negative_slots": 2
+      }
+    ],
+    "counts": {
+      "Decimal100_energy_comparisons": 216,
+      "Decimal100_temperature_comparisons": 4212,
+      "compatible_slots": 14,
+      "distinct_parameter_triples": 12,
+      "duplicate_slots": 2,
+      "exact_forward_or_inverse_identity_groups": 42,
+      "inverse_slots": 18,
+      "negative_slots": 4,
+      "sqrt_enclosure_predicates": 42,
+      "trajectory_solves": 108
+    },
+    "freeze_sha256": "82099a516a7a664d9e92373da534c53becbb35dff5c45ddf0868ddb86b940dcc",
+    "maximum_all_step_temperature_error_K": "1.33142433166232016965906689024866325590903486240364909125735587717983892045119247906766566180E-7",
+    "maximum_fine_energy_relative_error": "5.767448617325204729233329570965412483072486380135232651722165509509118386037027524195427777777777778E-14",
+    "maximum_fine_temperature_error_K": "5.04071982963800629178615368307335112387861240364909125735587717983892045119247906766566180E-10",
+    "new_measurements": 0,
+    "operating_authority": "none",
+    "physical_validation": false,
+    "primary_modules_imported": false,
+    "shared_written_topology": true,
+    "status": "PASS",
+    "study_sha256": "9965a7b5743ab89b65501ec9d3216424966c7e58deed1ec99f06110c08f201c5",
+    "version": "ae06/sensor-lag-identifiability/1.0.0"
+  },
+  "full_coupled_equivalence": false,
+  "new_measurements": 0,
+  "new_untouched_holdout": false,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "pins": {
+    "freeze.json": "82099a516a7a664d9e92373da534c53becbb35dff5c45ddf0868ddb86b940dcc",
+    "results/audit.json": "a3a6fb48f16af34ca8631aa7297df34ad464fe381d65656165be61aad0b17dd0",
+    "results/study.json": "9965a7b5743ab89b65501ec9d3216424966c7e58deed1ec99f06110c08f201c5"
+  },
+  "rounded_values_are_descriptive_not_metrology_intervals": true,
+  "status": "PASS",
+  "step_example": [
+    {
+      "candidate": "role-0-root--1",
+      "capacity_J_K_rounded6": "160.435608",
+      "conductance_W_K_rounded6": "1.235500",
+      "core_rise_K_rounded6": "70.635233",
+      "readout_rise_K_rounded6": "0.835262",
+      "surface_rise_K_rounded6": "13.306809",
+      "tau_s": 1000
+    },
+    {
+      "candidate": "role-0-root-+1",
+      "capacity_J_K_rounded6": "389.564392",
+      "conductance_W_K_rounded6": "7.284500",
+      "core_rise_K_rounded6": "23.872197",
+      "readout_rise_K_rounded6": "0.835262",
+      "surface_rise_K_rounded6": "13.306809",
+      "tau_s": 1000
+    },
+    {
+      "candidate": "role-1-root--1",
+      "capacity_J_K_rounded6": "126.953920",
+      "conductance_W_K_rounded6": "0.077363",
+      "core_rise_K_rounded6": "148.430874",
+      "readout_rise_K_rounded6": "0.835262",
+      "surface_rise_K_rounded6": "2.082417",
+      "tau_s": 100
+    },
+    {
+      "candidate": "role-1-root-+1",
+      "capacity_J_K_rounded6": "4923.046080",
+      "conductance_W_K_rounded6": "116.334637",
+      "core_rise_K_rounded6": "2.475210",
+      "readout_rise_K_rounded6": "0.835262",
+      "surface_rise_K_rounded6": "2.082417",
+      "tau_s": 100
+    },
+    {
+      "candidate": "role-2-root--1",
+      "capacity_J_K_rounded6": "1604.356076",
+      "conductance_W_K_rounded6": "1.235500",
+      "core_rise_K_rounded6": "11.605785",
+      "readout_rise_K_rounded6": "0.835262",
+      "surface_rise_K_rounded6": "0.959977",
+      "tau_s": 10
+    },
+    {
+      "candidate": "role-2-root-+1",
+      "capacity_J_K_rounded6": "3895.643924",
+      "conductance_W_K_rounded6": "7.284500",
+      "core_rise_K_rounded6": "4.403231",
+      "readout_rise_K_rounded6": "0.835262",
+      "surface_rise_K_rounded6": "0.959977",
+      "tau_s": 10
+    }
+  ],
+  "summary": {
+    "compatible_slots": 14,
+    "distinct_parameter_triples": 12,
+    "duplicate_slots": 2,
+    "inverse_slots": 18,
+    "maximum_balance_relative": 2.058994949847046e-15,
+    "maximum_equal_transfer_fine_sample_K": 5.684341886080802e-14,
+    "maximum_refinement_sample_K": 1.3263836207144664e-07,
+    "negative_slots": 4,
+    "trajectory_solves": 108
+  },
+  "version": "ae06/sensor-lag-identifiability/1.0.0"
+}

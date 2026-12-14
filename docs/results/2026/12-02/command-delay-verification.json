@@ -1,0 +1,1306 @@
+{
+  "byte_identical_uncompressed_replay": true,
+  "denial_probes_per_process": 6,
+  "files_sha256": {
+    "docs/results/2026/11-05/verification.json": "78f9a722188bb5e6ba0173124548d82313d3175c1cb7d922edb16dd285fda3d9",
+    "docs/results/2026/12-02/command-delay-first-verification.json": "3f83a3af151fb8bfc581c712bc2b1c90c7a34599f38604865b1976cae7172cf2",
+    "docs/sources/zip-digests.json": "38cec232d6fbaae4d39232f038c725f8494f0aa3bb70bd2fa6393a0a31b97601",
+    "environment.json": "f2f659e424b7ad329c55a319d16ee0e5144b14ac8589fe4f10ad35fa6a3a1450",
+    "examples/graph.json": "b8f00a75f9e241af8d9a0035f78367331772069985ce55025e0b91f5b1309d5e",
+    "examples/observation.json": "f296c3e6887db79155eabb3ff8d612ef6dabe965a4f3acb0bcd5c7100a4c8605",
+    "examples/prediction.json": "da1749da934cf9cb13bb897554b429c94ad47ef828b4b894f6001e2d93ddfee6",
+    "examples/scenario.json": "1659dfb5b3f4d20cb7e4539c39c15fd40a4f5927027aae3571027da892b018b3",
+    "experiments/main-freeze.json": "22cf3d2cb789bcd104d4119d5caf84d3da479ba5140791cc1fd37af105b8c61a",
+    "experiments/main-protocol.json": "b6a5f66ad15ef05e86dea880094dc6e595d52dd9509e799b8841bc35ace032b5",
+    "model_cards/electric-vertical-v1.json": "ebf19aa3f596f708b04f305128e4b59aed7aeed5283bc10a17f454936bb284ea",
+    "results/main/study.json.gz": "3a7361560f14388e147989f7aa8878afc964395fe217c66825e6fcdce442879b",
+    "scenario_library/main.json": "da584a57f9ec880c0256fe0c9acc7d715b093441ecca70314c12462cbfee2666",
+    "scripts/analyze.py": "5724d387c79734e0a3454fcbcc339f8c137bdaf114f00d58c4c9e54bea3ae2dc",
+    "scripts/check_contracts.py": "5a33d6058b1d2caa0e9dd452805752657c3593a07365e978a5595818bc43749a",
+    "scripts/common.py": "1a9e073bae3a78eac04f681bed1ef9121e80b788a6b1556b25395d5bd25e9814",
+    "scripts/export.py": "e9de09672cd5faf05b8fbdbe4a6946b131d0b37e770c36e216b020e06ff6ae0d",
+    "scripts/source_export.py": "64e676d8c331091d315756d8d9d575d9cf225721a48b009842694aeb7258f67f",
+    "scripts/study.py": "6cb86b1135117cb8652d3372b911058bd00ef08201c6122251d6fdcbb1ec257b",
+    "scripts/verify.py": "a37310c0bcbe95a57c6013e9806da2fb60e2efaf62699d7a030fd0c50a00abca",
+    "src/coupled_flight/__init__.py": "f2359d4df1f717f2b1901033ee0d980ad9153c4cefe5840e8632ef65f890bbdc",
+    "src/coupled_flight/__main__.py": "84698696c874f960a14f119b3e8604bc61bf375d5cf3e3b1be556d1a2a50f695",
+    "src/coupled_flight/contracts.py": "40ce0b67f4716c8561e6f2880b7f165e8008fbae629b7349af5fac92d04239fc",
+    "src/coupled_flight/evidence.py": "a22a824d57a9b4f354e50d958ba8412edc4976cc061a4d35237a918e34c1fbc0",
+    "src/coupled_flight/model.py": "59846f4ea58d18a959ab3e412e7920e81549bf39e56421299c73b1b2e648aea1",
+    "src/coupled_flight/reference.py": "d9ed9a171b181b777e9fd50ecf565e25873b1d19cd549010b02f2e61ca51546b",
+    "successors/command-delay-v1.1/README.md": "c1f43ea51eb216802e33081fd90575c4f5ccd48104bafdc842b72faf82c06b9f",
+    "successors/command-delay-v1.1/audit_sweep.py": "85824c275b3f6ebf1495faf17e074b9a96be1149841578c4e300b1c0f780002c",
+    "successors/command-delay-v1.1/freeze.json": "2412d1d58eeef05469dc903cbd7750341451efbc0bbe71362190b06aceeb5c9c",
+    "successors/command-delay-v1.1/protocol.json": "d5180de2643f0e77ff56ffc9f4f907d7d018d0b359ca9df0ca998244d8b5ccc9",
+    "successors/command-delay-v1.1/results/first-attempt.json": "76c9cd6758af0b4a7d7e3386ac20138d9615cbcae6ecaccdb72e9e2e9edbe2c6",
+    "successors/command-delay-v1.1/results/study.json.gz": "d8e0fe3b96da8d3b7de745fc7361b3b79fdc7ae6bc73348ae705663ce2ef7a80",
+    "successors/command-delay-v1.1/run_delay.py": "a77b27bf5b4bde8dc901d3cf32f8e8070ebe53b1728027e45fedfdfb68ec9bb1",
+    "successors/command-delay-v1/README.md": "f8524caae9c7927d74b6b9c90048cc1825075865c11bab8de4af6883cde46290",
+    "successors/command-delay-v1/audit_delay.py": "271aae330c57cfe26531e91214eef9dcf309abcd7ab821591eaa6afe7288b060",
+    "successors/command-delay-v1/freeze.json": "e6966d34e7abc1f3cfcbe7d53f0c721102018ec1b34aedabeb2640db38e20e3b",
+    "successors/command-delay-v1/protocol.json": "4a13c875954c6c416a7e5f657c36a326a80928ec7f81484c72f1ac27e3e0f514",
+    "successors/command-delay-v1/results/first-attempt.json": "b4437050ddfff0df738cd83e800fe73a4c3f60aa9cec656a4316525767e48eb8",
+    "successors/command-delay-v1/results/study.json.gz": "b09accb602f56b714144b07f8c341e27c5d38b8bc0561e3be8af9a621f4cf168",
+    "successors/command-delay-v1/run_delay.py": "62d6873e194a371164238efb7d42b1c7d7eaede994d02d476c72e81aa46478bc",
+    "successors/command-delay-v1/tests/test_transport.py": "b71b8ea62087dc46618b4ad4c307bbb8ebb962c4225a8311462cbb93706aa068",
+    "successors/command-delay-v1/transport.py": "89e8a0c0bfcc5d54d1355a0d778a666ddc4909fecd754d0029ba4d6d256d8f57",
+    "tests/unit/test_workbench.py": "9d16940216ea0757981e8d86db7b4eb6fc840a8f6efa54ceabb5dfc2eb1b0c46",
+    "tools/verify_command_delay_export.py": "76bd0ae6789500f537a5a17f300173a3ffbf4466f7452cd8a1a643a7c0bad8f2",
+    "tools/verify_command_delay_sweep_export.py": "3ee1046ce1a4028c8b81f9c9046994fa4c7d048aa95b5b781a3dfbbfbbc70de5",
+    "tools/verify_offset_export.py": "6c4b28440ac7793810bef6dc1b78a6d901670aa74b881f0a8127ef6158367e63"
+  },
+  "freeze_sha256": "2412d1d58eeef05469dc903cbd7750341451efbc0bbe71362190b06aceeb5c9c",
+  "gitless": true,
+  "independent_audit": {
+    "by_arm": {
+      "0/fifo": {
+        "at_or_below": 224,
+        "complete": 133,
+        "fallback_cases": 64,
+        "incomplete": 91,
+        "max_fine_tracking_increment_m": 0.0,
+        "max_non_neutral_fallback_request_m": 0,
+        "min_fine_tracking_increment_m": 0.0,
+        "non_neutral_fallback_cases": 0,
+        "stable_completion_gains": 0,
+        "stable_completion_losses": 0
+      },
+      "1/fifo": {
+        "at_or_below": 224,
+        "complete": 133,
+        "fallback_cases": 64,
+        "incomplete": 91,
+        "max_fine_tracking_increment_m": 1.1806665808707493,
+        "max_non_neutral_fallback_request_m": 0.8070880400466933,
+        "min_fine_tracking_increment_m": -0.29663142258453945,
+        "non_neutral_fallback_cases": 64,
+        "stable_completion_gains": 0,
+        "stable_completion_losses": 0
+      },
+      "1/local_neutral": {
+        "at_or_below": 224,
+        "complete": 133,
+        "fallback_cases": 64,
+        "incomplete": 91,
+        "max_fine_tracking_increment_m": 1.1806665808707493,
+        "max_non_neutral_fallback_request_m": 0,
+        "min_fine_tracking_increment_m": -0.2780022246620746,
+        "non_neutral_fallback_cases": 0,
+        "stable_completion_gains": 0,
+        "stable_completion_losses": 0
+      },
+      "2/fifo": {
+        "at_or_below": 224,
+        "complete": 133,
+        "fallback_cases": 64,
+        "incomplete": 91,
+        "max_fine_tracking_increment_m": 2.347831179052463,
+        "max_non_neutral_fallback_request_m": 1.629201965239556,
+        "min_fine_tracking_increment_m": -0.7344654350712005,
+        "non_neutral_fallback_cases": 64,
+        "stable_completion_gains": 0,
+        "stable_completion_losses": 0
+      },
+      "2/local_neutral": {
+        "at_or_below": 224,
+        "complete": 133,
+        "fallback_cases": 64,
+        "incomplete": 91,
+        "max_fine_tracking_increment_m": 2.347831179052463,
+        "max_non_neutral_fallback_request_m": 0,
+        "min_fine_tracking_increment_m": -0.8605704265161336,
+        "non_neutral_fallback_cases": 0,
+        "stable_completion_gains": 0,
+        "stable_completion_losses": 0
+      },
+      "3/fifo": {
+        "at_or_below": 224,
+        "complete": 133,
+        "fallback_cases": 64,
+        "incomplete": 91,
+        "max_fine_tracking_increment_m": 3.5008068090195223,
+        "max_non_neutral_fallback_request_m": 2.464735596778884,
+        "min_fine_tracking_increment_m": -1.4388915927421522,
+        "non_neutral_fallback_cases": 64,
+        "stable_completion_gains": 0,
+        "stable_completion_losses": 0
+      },
+      "3/local_neutral": {
+        "at_or_below": 224,
+        "complete": 133,
+        "fallback_cases": 64,
+        "incomplete": 91,
+        "max_fine_tracking_increment_m": 3.5008068090195223,
+        "max_non_neutral_fallback_request_m": 0,
+        "min_fine_tracking_increment_m": -1.7992561425120428,
+        "non_neutral_fallback_cases": 0,
+        "stable_completion_gains": 0,
+        "stable_completion_losses": 0
+      },
+      "4/fifo": {
+        "at_or_below": 224,
+        "complete": 133,
+        "fallback_cases": 64,
+        "incomplete": 91,
+        "max_fine_tracking_increment_m": 4.638962134242263,
+        "max_non_neutral_fallback_request_m": 3.3307026777451076,
+        "min_fine_tracking_increment_m": -2.4538713479970937,
+        "non_neutral_fallback_cases": 64,
+        "stable_completion_gains": 0,
+        "stable_completion_losses": 0
+      },
+      "4/local_neutral": {
+        "at_or_below": 224,
+        "complete": 133,
+        "fallback_cases": 64,
+        "incomplete": 91,
+        "max_fine_tracking_increment_m": 4.638962134242263,
+        "max_non_neutral_fallback_request_m": 0,
+        "min_fine_tracking_increment_m": -2.8388541160080933,
+        "non_neutral_fallback_cases": 0,
+        "stable_completion_gains": 0,
+        "stable_completion_losses": 0
+      },
+      "5/fifo": {
+        "above": 1,
+        "at_or_below": 223,
+        "complete": 133,
+        "fallback_cases": 64,
+        "incomplete": 91,
+        "max_fine_tracking_increment_m": 5.761710053407953,
+        "max_non_neutral_fallback_request_m": 4.407098098464965,
+        "min_fine_tracking_increment_m": -3.6875464580240234,
+        "non_neutral_fallback_cases": 64,
+        "stable_completion_gains": 0,
+        "stable_completion_losses": 0
+      },
+      "5/local_neutral": {
+        "above": 1,
+        "at_or_below": 223,
+        "complete": 133,
+        "fallback_cases": 64,
+        "incomplete": 91,
+        "max_fine_tracking_increment_m": 5.761710053407953,
+        "max_non_neutral_fallback_request_m": 0,
+        "min_fine_tracking_increment_m": -3.4594535062984875,
+        "non_neutral_fallback_cases": 0,
+        "stable_completion_gains": 0,
+        "stable_completion_losses": 0
+      },
+      "6/fifo": {
+        "above": 78,
+        "at_or_below": 146,
+        "complete": 133,
+        "fallback_cases": 64,
+        "incomplete": 91,
+        "max_fine_tracking_increment_m": 6.868507777971601,
+        "max_non_neutral_fallback_request_m": 6.783153009507263,
+        "min_fine_tracking_increment_m": -4.9792357594885175,
+        "non_neutral_fallback_cases": 64,
+        "stable_completion_gains": 0,
+        "stable_completion_losses": 0
+      },
+      "6/local_neutral": {
+        "above": 78,
+        "at_or_below": 146,
+        "complete": 133,
+        "fallback_cases": 64,
+        "incomplete": 91,
+        "max_fine_tracking_increment_m": 6.868507777971601,
+        "max_non_neutral_fallback_request_m": 0,
+        "min_fine_tracking_increment_m": -3.4650401731365292,
+        "non_neutral_fallback_cases": 0,
+        "stable_completion_gains": 0,
+        "stable_completion_losses": 0
+      },
+      "7/fifo": {
+        "above": 82,
+        "at_or_below": 142,
+        "complete": 133,
+        "fallback_cases": 64,
+        "incomplete": 91,
+        "max_fine_tracking_increment_m": 7.958853670791584,
+        "max_non_neutral_fallback_request_m": 11.510567223564493,
+        "min_fine_tracking_increment_m": -6.183393703439634,
+        "non_neutral_fallback_cases": 64,
+        "stable_completion_gains": 0,
+        "stable_completion_losses": 0
+      },
+      "7/local_neutral": {
+        "above": 82,
+        "at_or_below": 142,
+        "complete": 133,
+        "fallback_cases": 64,
+        "incomplete": 91,
+        "max_fine_tracking_increment_m": 7.958853670791584,
+        "max_non_neutral_fallback_request_m": 0,
+        "min_fine_tracking_increment_m": -2.8133481675997416,
+        "non_neutral_fallback_cases": 0,
+        "stable_completion_gains": 0,
+        "stable_completion_losses": 0
+      },
+      "8/fifo": {
+        "above": 116,
+        "at_or_below": 108,
+        "complete": 133,
+        "fallback_cases": 64,
+        "incomplete": 91,
+        "max_fine_tracking_increment_m": 9.032284333209404,
+        "max_non_neutral_fallback_request_m": 16.386959876404624,
+        "min_fine_tracking_increment_m": -7.238500305310666,
+        "non_neutral_fallback_cases": 64,
+        "stable_completion_gains": 0,
+        "stable_completion_losses": 0
+      },
+      "8/local_neutral": {
+        "above": 148,
+        "at_or_below": 76,
+        "complete": 133,
+        "fallback_cases": 64,
+        "incomplete": 91,
+        "max_fine_tracking_increment_m": 9.032284333209404,
+        "max_non_neutral_fallback_request_m": 0,
+        "min_fine_tracking_increment_m": -1.5206492967077168,
+        "non_neutral_fallback_cases": 0,
+        "stable_completion_gains": 0,
+        "stable_completion_losses": 0
+      }
+    },
+    "by_family": {
+      "climb": {
+        "0/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "1/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "1/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "2/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "2/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "3/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "3/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "4/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "4/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "5/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "5/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "6/fifo": {
+          "above": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "6/local_neutral": {
+          "above": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "7/fifo": {
+          "above": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "7/local_neutral": {
+          "above": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "8/fifo": {
+          "above": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "8/local_neutral": {
+          "above": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        }
+      },
+      "climb_descent": {
+        "0/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "1/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "1/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "2/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "2/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "3/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "3/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "4/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "4/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "5/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "5/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "6/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "6/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "7/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "7/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "8/fifo": {
+          "above": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "8/local_neutral": {
+          "above": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        }
+      },
+      "cold_degraded": {
+        "0/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "1/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "1/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "2/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "2/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "3/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "3/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "4/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "4/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "5/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "5/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "6/fifo": {
+          "above": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "6/local_neutral": {
+          "above": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "7/fifo": {
+          "above": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "7/local_neutral": {
+          "above": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "8/fifo": {
+          "above": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "8/local_neutral": {
+          "above": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        }
+      },
+      "delay_derating": {
+        "0/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "1/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 32,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "1/local_neutral": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "2/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 32,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "2/local_neutral": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "3/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 32,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "3/local_neutral": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "4/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 32,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "4/local_neutral": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "5/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 32,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "5/local_neutral": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "6/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 32,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "6/local_neutral": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "7/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 32,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "7/local_neutral": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "8/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 32,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "8/local_neutral": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        }
+      },
+      "gust_localization": {
+        "0/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "1/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 32,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "1/local_neutral": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "2/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 32,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "2/local_neutral": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "3/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 32,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "3/local_neutral": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "4/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 32,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "4/local_neutral": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "5/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 32,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "5/local_neutral": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "6/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 32,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "6/local_neutral": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "7/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 32,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "7/local_neutral": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "8/fifo": {
+          "at_or_below": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 32,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "8/local_neutral": {
+          "above": 32,
+          "fallback_cases": 32,
+          "incomplete": 32,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        }
+      },
+      "hot_resistive": {
+        "0/fifo": {
+          "at_or_below": 32,
+          "complete": 5,
+          "fallback_cases": 0,
+          "incomplete": 27,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "1/fifo": {
+          "at_or_below": 32,
+          "complete": 5,
+          "fallback_cases": 0,
+          "incomplete": 27,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "1/local_neutral": {
+          "at_or_below": 32,
+          "complete": 5,
+          "fallback_cases": 0,
+          "incomplete": 27,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "2/fifo": {
+          "at_or_below": 32,
+          "complete": 5,
+          "fallback_cases": 0,
+          "incomplete": 27,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "2/local_neutral": {
+          "at_or_below": 32,
+          "complete": 5,
+          "fallback_cases": 0,
+          "incomplete": 27,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "3/fifo": {
+          "at_or_below": 32,
+          "complete": 5,
+          "fallback_cases": 0,
+          "incomplete": 27,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "3/local_neutral": {
+          "at_or_below": 32,
+          "complete": 5,
+          "fallback_cases": 0,
+          "incomplete": 27,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "4/fifo": {
+          "at_or_below": 32,
+          "complete": 5,
+          "fallback_cases": 0,
+          "incomplete": 27,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "4/local_neutral": {
+          "at_or_below": 32,
+          "complete": 5,
+          "fallback_cases": 0,
+          "incomplete": 27,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "5/fifo": {
+          "above": 1,
+          "at_or_below": 31,
+          "complete": 5,
+          "fallback_cases": 0,
+          "incomplete": 27,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "5/local_neutral": {
+          "above": 1,
+          "at_or_below": 31,
+          "complete": 5,
+          "fallback_cases": 0,
+          "incomplete": 27,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "6/fifo": {
+          "above": 14,
+          "at_or_below": 18,
+          "complete": 5,
+          "fallback_cases": 0,
+          "incomplete": 27,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "6/local_neutral": {
+          "above": 14,
+          "at_or_below": 18,
+          "complete": 5,
+          "fallback_cases": 0,
+          "incomplete": 27,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "7/fifo": {
+          "above": 18,
+          "at_or_below": 14,
+          "complete": 5,
+          "fallback_cases": 0,
+          "incomplete": 27,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "7/local_neutral": {
+          "above": 18,
+          "at_or_below": 14,
+          "complete": 5,
+          "fallback_cases": 0,
+          "incomplete": 27,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "8/fifo": {
+          "above": 20,
+          "at_or_below": 12,
+          "complete": 5,
+          "fallback_cases": 0,
+          "incomplete": 27,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "8/local_neutral": {
+          "above": 20,
+          "at_or_below": 12,
+          "complete": 5,
+          "fallback_cases": 0,
+          "incomplete": 27,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        }
+      },
+      "level": {
+        "0/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "1/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "1/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "2/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "2/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "3/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "3/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "4/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "4/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "5/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "5/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "6/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "6/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "7/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "7/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "8/fifo": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        },
+        "8/local_neutral": {
+          "at_or_below": 32,
+          "complete": 32,
+          "fallback_cases": 0,
+          "non_neutral_fallback_cases": 0,
+          "stable_completion_gains": 0,
+          "stable_completion_losses": 0
+        }
+      }
+    },
+    "counts": {
+      "equal_duration_motion_pairs": 10752,
+      "fine_command_tapes_checked": 3808,
+      "heun_comparisons": 3808,
+      "native_zero_comparisons_passed": 224,
+      "nonfallback_policy_controls": 1280,
+      "scheduled_rk4_runs": 7616
+    },
+    "first_agreed_exceedance_s": {
+      "fifo": {
+        "5": 1,
+        "6": 77,
+        "7": 4,
+        "8": 34,
+        "no_agreed_exceedance": 108
+      },
+      "local_neutral": {
+        "5": 1,
+        "6": 77,
+        "7": 4,
+        "8": 66,
+        "no_agreed_exceedance": 76
+      }
+    },
+    "maximum_motion_balance_residual_m": 1.0269352208880367e-11,
+    "maximum_normalized_balance_residual": 2.136999621277631e-14,
+    "status": "PASS",
+    "study_sha256": "d8e0fe3b96da8d3b7de745fc7361b3b79fdc7ae6bc73348ae705663ce2ef7a80",
+    "tracking_increment_threshold_m": 5
+  },
+  "logical_source_bytes": 2106080,
+  "payload_bytes_copied": 0,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 46,
+  "status": "PASS",
+  "study_sha256": "d8e0fe3b96da8d3b7de745fc7361b3b79fdc7ae6bc73348ae705663ce2ef7a80",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "study",
+    "replay": "freeze"
+  }
+}

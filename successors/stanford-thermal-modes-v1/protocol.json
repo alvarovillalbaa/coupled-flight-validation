@@ -1,0 +1,13 @@
+{
+  "study": "ae06/stanford-thermal-modes/1.0.0",
+  "producer_receipt_sha256": "1ce4fac88894ecc58215db59c88d7d77b4ae2c851530d471a706f404beca0a29",
+  "producer_study": "en02/stanford-thermal-minimax/1.0.0",
+  "observations": "Pinned EN-02 derivative surface-temperature grids from Stanford's three-rate discharge archive, DOI 10.17632/kxsbr4x3j2.2, CC BY 4.0. Retain all 108 traces, nine observations each, labeled cell identity and chamber setting.",
+  "times_s": [0, 30, 60, 90, 120, 150, 180, 210, 240],
+  "sample_error_budget_K": "1/4",
+  "retention_grid": ["1/20", "1/10", "3/20", "1/5", "1/4", "3/10", "7/20", "2/5", "9/20", "1/2", "11/20", "3/5", "13/20", "7/10", "3/4", "4/5", "17/20", "9/10", "19/20", "24/25", "97/100", "49/50", "99/100"],
+  "question": "Can two signed passive decay modes reproduce the nine surface readings within 0.25 K in the same trials that exclude every one-state response? Which traces also exclude any number of same-sign modes?",
+  "fit": "At each pair of distinct fixed retentions, fit unrestricted signed increments and an opening temperature in uniform error. Choose the grid pair minimizing that error. Keep one cofactor-dual witness per pair and a direct trajectory for the optimal pair. The grid optimum does not bound the continuous signed two-mode minimum from below.",
+  "shape": "Test every nonempty divided difference of order one through eight on the full observation grid for each of the all-warming and all-cooling sign conventions. Apply interval error budgets using the exact coefficient norm. Independently refute both sign conventions when each has a strict violation. Retain unresolved sign cases even when a signed fit is available.",
+  "limits": "Retrospective shape and feasibility study on nine samples from a single chamber campaign. This is a fixed grid of signed modal responses, with separate necessary conditions valid for all same-sign passive mixtures. No transfer or identification of capacities, conductances, heat source, sensor calibration, or physical aircraft response."
+}

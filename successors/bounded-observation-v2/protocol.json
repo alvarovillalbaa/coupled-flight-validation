@@ -1,0 +1,16 @@
+{
+  "protocol_id": "ae06-bounded-observation-v2-exploratory-correctness",
+  "stage": "exploratory_correction_after_legacy_outcomes",
+  "baseline": "ae06 0.1.0 compare_observations; frozen studies unchanged",
+  "defects": [
+    "Flat synchronization data allow the whole offset domain; choosing the first tied grid candidate does not establish half-grid uncertainty.",
+    "An unverified evidence-class declaration previously set physical_validation true, irrespective of discrepancy disposition."
+  ],
+  "cases": ["flat_ambiguous", "identified_ramp", "disconnected_offsets", "missing_evaluation", "missing_synchronization", "incompatible_synchronization", "declared_measurement_label"],
+  "expected_conditional_dispositions": {"flat_ambiguous": "indeterminate", "identified_ramp": "passed", "disconnected_offsets": "indeterminate", "missing_evaluation": "indeterminate", "missing_synchronization": "indeterminate", "incompatible_synchronization": "indeterminate", "declared_measurement_label": "passed"},
+  "uncertainty": "Retain the union of all constant offsets compatible with synchronization absolute bounds; enclose paired point RMSE over that shared-offset set, conservatively ignoring cross-row correlation.",
+  "denominators": "Keep all registered synchronization/evaluation points, including absent, rejected, imputed, missing or unsupported evaluation windows.",
+  "pair_identity": "Matching physical-system and coordinate-origin identities within each paired campaign; synchronization target may differ from evaluation target under the declared clock transport.",
+  "evidence": "All records are authored numerical fixtures, including deliberate unverified measurement labels used to demonstrate non-promotion. Zero new measurements or independent holdout.",
+  "failure_policy": "Preserve every case and first local result. Malformed inputs reject; later corrections require a successor and retained source/outcome history."
+}

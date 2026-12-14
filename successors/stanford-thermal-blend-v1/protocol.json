@@ -1,0 +1,13 @@
+{
+  "study": "ae06/stanford-thermal-blend/1.0.0",
+  "forecast_receipt_sha256": "68f133efe976588b365ae27710f0c2431dba7adf98bc48b27005c4a5dc1c74fd",
+  "question": "Can a horizon-specific blend of one- and two-mode forecasts transfer to a held-out Stanford specimen better than either fixed model or a simple average?",
+  "roster": "Reuse all 108 surface grids and the prior model/chamber/rate groups. Keep the four issue readings through 90 seconds and all five scoring times from 120 through 240 seconds.",
+  "outer": "Exclude the entire target specimen in its group from all rate and blend selection. Reuse its audited one- and two-mode predictions whose retention choices used only the five other specimens.",
+  "inner": "Each of the five outer donors takes one turn as a validation specimen. Select its retention candidates by exactly the parent pooled absolute-error criterion using only the other four donors. Fit its forecast to its own issue prefix after rate selection.",
+  "blend": "At each horizon minimize summed absolute error of the five inner validation forecasts over all weights in [0,1] on the two-mode forecast. Select the smallest minimizing weight. Compare the resulting outer predictions with each constituent model and the fixed half-weight average.",
+  "primary": "At 240 seconds compare pooled and per-group mean absolute errors of the fitted blend with one mode, two modes and the fixed half-weight average. Report matched differences, ties and group wins for each comparator.",
+  "secondary": "Report all five forecast horizons, 240-second maximum absolute error and the earlier one-state-incompatible subgroup. Preserve all point forecasts, both inner retention choices and the names of all training cells.",
+  "audit": "Rebuild fixed-rate forecasts in the parent's alternative power basis. Check all outer and inner retention selections and verify the blend optimum by directly testing every piecewise-linear breakpoint. Change the withheld target's late readings and confirm that rate choices, mixing coefficients and forecasts are invariant.",
+  "limits": "Retrospective specimen-level transfer within one campaign. The issue readings are treated as available at 90 seconds. No independent lots, timed acquisition, core temperature measurement or new-condition validation."
+}

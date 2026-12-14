@@ -1,0 +1,18 @@
+{
+  "owner_files": {
+    "AGENTS.md": "55f77b31b279ca97fd5715c151aa78ac37027fb52dbf3450d1ef7c589add62c8",
+    "docs/references/model.md": "147546994985439f5a1febb8c38f7328e03a8e6bbd2ce43b5a10a9feee46df33",
+    "docs/results/2026/11-19/paired-cooling-findings.md": "7416f641c26814c1ebcac42b5cc1f99baba85dccfb00493ea713458298c56ce7",
+    "experiments/main-protocol.json": "b6a5f66ad15ef05e86dea880094dc6e595d52dd9509e799b8841bc35ace032b5",
+    "model_cards/electric-vertical-v1.json": "ebf19aa3f596f708b04f305128e4b59aed7aeed5283bc10a17f454936bb284ea",
+    "successors/paired-cooling-v1/freeze.json": "6e5a8f0fbb03546d8ff21a96d665676582908cf483a393a888abd6d53e04dc90",
+    "successors/paired-cooling-v1/inputs.json": "2c3c054e9a7532a1356653b7faa77fdaf6dded17508bf74a78293d13457c1e2f",
+    "successors/paired-cooling-v1/protocol.json": "3988f41dcebe26444fef9e22eb0ad7adf7a00119f00c942fb72cda24989d3351",
+    "successors/paired-cooling-v1/reference.md": "d24e9381de07a7e0f32fdc9f592e2b2336aa8812b941bb964fc6360842a51930",
+    "successors/paired-cooling-v1/results/audit.json": "490ff2e755baa0fe0f33202e099c3ba5f10a8a1f93b24d4797b6574b4553936d",
+    "successors/paired-cooling-v1/results/study.json": "026f1170313d3c743e220872295e2bd2385ca986604b0309070b4b28c6895ba3",
+    "successors/sensor-lag-identifiability-v1/reference.md": "e1cc3c784af4bd4f47d909afaf536cb2a3cdf15255c760414b8d2703081a19d6",
+    "successors/surface-identifiability-v1/protocol.json": "ac87f27a7080f09f92a8427516ea4885fdcf84ca61a450a8644938a0be7d52d4"
+  },
+  "scope": "Authored source core/surface levels and earlier nonloading results. Added sensor capacity/coupling is a new topology sensitivity,not measured instrumentation."
+}

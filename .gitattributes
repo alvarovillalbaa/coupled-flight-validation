@@ -1,0 +1,4 @@
+# Historical CSV files have byte-bound CRLF digests.
+/docs/results/2026/11-19/ramp-readout-noise.csv -text
+/docs/results/2026/11-19/ramp-readout-samples.csv -text
+/docs/results/2026/11-19/ramp-readout-slots.csv -text

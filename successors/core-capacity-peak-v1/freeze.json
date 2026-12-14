@@ -1,0 +1,25 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "6b5f340711154bd3eb3e9effe052eb9f5c4370d049d766fbd6f7eb6a1e5425b0",
+    "check_peak.py": "d1879146b350bb60a4a5dfd7a5c4771e554b1fd4512fea133bf15f82e50444f1",
+    "peak.py": "7015accca4af6671519ea0d4dd52e32673c2ec54263afa108957a9487b55f3d1",
+    "protocol.json": "bb51f29e771b7e03fdbfc5d4d2e9cf119b835fa0c00576ef928478e2e3771928",
+    "run.py": "10a310c9a7e5e89c13c832e874c212a4fc0efc678e14582d5b483b28f68a170a",
+    "sources.py": "be5d7e76f1de994baa01f29a05c363bf73f9829c8c06e505a1d699c209859c54",
+    "study.py": "bb20f1e08e6a678045be2260727ef522f3ba298519b51b57b35a26d37506ed73",
+    "tests/test_capacity_peak.py": "b2c695f66d465b7b78453df94a2b323264facb6ecb03f766a5e4c2fdd8cc8b9c"
+  },
+  "recorded_at": "2026-11-25T00:02:32.975010+00:00",
+  "source_and_parent_exposed": true,
+  "source_files_sha256": {
+    "successors/long-horizon-thermal-v1/check_long_horizon.py": "71f102cd89399ba34d110e963d5071bc68da1d9ac1212f48e6f60d1db8a1fd34",
+    "successors/long-horizon-thermal-v1/freeze.json": "9231b523af761d47b761a600eba5a130f2058a37e0a8054009a60202619f150b",
+    "successors/long-horizon-thermal-v1/inputs.py": "0b07bb5aedcab3cbd6b0c25a4251b61ce0d446555f46d6bd0e2c232593cf88cb",
+    "successors/long-horizon-thermal-v1/positive_step.py": "7bab53b4ef744f715bc1ce0aad76f0f59c601b6c9876579ae6bb18bbd314fb4a",
+    "successors/long-horizon-thermal-v1/protocol.json": "7f86c028cbbc43edac08cfd31b9409b2aac3b1aee2b9ba6e68d5f23e92812505",
+    "successors/long-horizon-thermal-v1/results/audit.json": "f537ad0d3c081c97e35a8c7d8625ff061c29942682e9fa6c5f2e9abfa89000ec",
+    "successors/long-horizon-thermal-v1/results/study.json": "5cfc7df391d279b3c103fb5ccf615845cb4cdc1d372028395aaf832faff51c35"
+  },
+  "version": "ae06/core-capacity-peak/1.0.0"
+}

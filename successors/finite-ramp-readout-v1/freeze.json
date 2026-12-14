@@ -1,0 +1,20 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "a4f9f4f19b6997aa4c25806e6a4ad684e2b4c21b2e96fa5554ac3ee0bd094adf",
+    "audit.py": "0f6eb4c3f6e3e7dd452f74cf781b32cff85c4a049e4387cdb0c1dca26880ead8",
+    "inputs.json": "1dbcd2d04c367d8298be0a4f242741bee4033634f13853620cb04fae2f82b031",
+    "model.py": "8239b06cf4291703fa0e3ffe9782e97adecb7f7545487c1b739afb045b414056",
+    "numeric.py": "307d268afbce5093821d613f1f1c16c4f4cfc1267f96f499ddf4214b310a7abf",
+    "protocol.json": "4e25b56f789d757d88298c7153a062e76d9dfb4c644f22cdb993e05992b77157",
+    "records.py": "b84ecd7a659981d0c207d2d41f0f80773700b040904e6a9a3958321b17e6a98c",
+    "reference.md": "7bd85f1110f0416300926583b8b5377fc4c11509072c99f69b038848a367a478",
+    "source-binding.json": "1bf84a306417e0c242a3eab403352151cede7e24866f7ac320e98c7a94070476",
+    "source-review.json": "aa3ee8a8bda4f1eaa3bee1396f2dbee6567098acd3bd6401d755438f8e2a06d6",
+    "study.py": "2aab67f23cb6ffc141f8788aa1100a4a10c75918161a2dfe0106ca04096b68be",
+    "tests/test_ramp.py": "ffd77c8f2870fd97a1dd039050d22d98573a7f6572b3075f07c015158412fc0a"
+  },
+  "recorded_at": "2026-11-19T13:49:18.273634+00:00",
+  "version": "ae06/finite-ramp-readout/1.0.0"
+}

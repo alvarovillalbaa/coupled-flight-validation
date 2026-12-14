@@ -1,0 +1,13 @@
+{
+  "version": "ae06/thermal-common-readout/1.0.0",
+  "predecessor_receipt_sha256": "9f4290cd832b44393292a4dcf1a4c659534bb4503a0caff49699ca860befae9e",
+  "source_cards": 1328,
+  "polynomial_degrees": [2, 3],
+  "block_durations_s": [300, 600, 1200, 2400, 4800, 9600],
+  "wait_in_block_lengths": [0, 1],
+  "per_run_deadline_s": 38400,
+  "maximum_selected_schedules": [1, 2],
+  "reference_peak_W": "1/1000",
+  "epsilon_K": "1/10000000",
+  "high_error_control_K": "1/10000"
+}
