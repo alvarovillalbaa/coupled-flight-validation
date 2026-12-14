@@ -1,0 +1,40 @@
+{
+  "artifact_id": "ae06-surface-identifiability-v1-analysis",
+  "artifact_type": "thermal-parameter-identifiability-analysis",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Isolated fixed-split two-node model with prescribed known heat, known constant convection and zero initial rises.",
+    "Authored parameter alternatives and sensitivity boxes, not calibrated physical properties, instrument coverage or observations.",
+    "No equivalence of the full temperature-dependent electrical/motion feedback system is claimed.",
+    "Core slopes assume known nonzero heat; physical bandwidth and noise remain unresolved. Two-h inference assumes independently known h.",
+    "Original outcomes are unchanged. No physical validation, operating authority, copied-source export or fresh installation."
+  ],
+  "payload_path": "docs/results/2026/11-18/surface-identifiability-analysis.json",
+  "payload_schema": "urn:ae06:surface-identifiability:analysis:1.0.0",
+  "payload_sha256": "6389a7b1444dbf14c91a1589d0ff79cdc2896b7a2c78d4044b587715b93e9d95",
+  "producer_version": "ae06.surface-identifiability.1.0.0",
+  "project_id": "AE-06",
+  "provenance": {
+    "created_at": "2026-11-18T18:39:42.653257+00:00",
+    "parent_artifact_ids": [
+      "ae06-surface-identifiability-v1-freeze"
+    ],
+    "producer_revision": "freeze-sha256:46f36a59cdad584e6cd436b7156a69250a446cdaec82ec3fdecbee2d8b8eb43d",
+    "source_refs": [
+      "successors/surface-identifiability-v1/protocol.json",
+      "successors/surface-identifiability-v1/freeze.json",
+      "model_cards/electric-vertical-v1.json",
+      "docs/results/2026/11-18/surface-identifiability-counter-scope.json"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "capacity_J_K": "J/K",
+    "conductance_W_K": "W/K",
+    "energy_J": "J",
+    "heat_W": "W",
+    "relative_condition": "dimensionless",
+    "temperature_rise_K": "K",
+    "time_s": "s"
+  }
+}

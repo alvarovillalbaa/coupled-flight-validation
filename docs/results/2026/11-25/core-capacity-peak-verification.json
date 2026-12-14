@@ -1,0 +1,54 @@
+{
+  "aircraft_thermal_qualification": false,
+  "counts": {
+    "adjacent_duration_brackets": 775,
+    "budget_decisions": 2656,
+    "cards": 1328,
+    "duration_brackets": 775,
+    "previous_unresolved_outcomes": {
+      "AMBIGUOUS_AT_EVERY_HORIZON": 110,
+      "SEPARATION_EXISTS_AT_FINITE_HORIZON": 247
+    },
+    "status_by_budget": {
+      "1/10000000|AMBIGUOUS_AT_EVERY_HORIZON": 553,
+      "1/10000000|SEPARATION_EXISTS_AT_FINITE_HORIZON": 775,
+      "1/10000|AMBIGUOUS_AT_EVERY_HORIZON": 1328
+    }
+  },
+  "files_sha256": {
+    "coupled-flight-validation/docs/results/2026/11-25/core-capacity-peak-analysis.json": "6e76b50938a8887a4e05b6f343b665d114ce4e77e2dd9be97521a46e65a3ed5b",
+    "coupled-flight-validation/docs/results/2026/11-25/core-capacity-peak-development.json": "ecc45ff1c6d2236495005762817d4cdbb0850ff369dcdeee5400c8bcf10bc475",
+    "coupled-flight-validation/docs/results/2026/11-25/core-capacity-peak-findings.md": "6af44a6ac8e85c6263beded7f994d51946a1945af82ecf7bffdcb79d44249aa9",
+    "coupled-flight-validation/docs/results/2026/11-25/core-capacity-peak-first.json": "c2c3fdce59f0d86b536b6ec5fee485f6ba9213f40d22d25cb3bec59a118bae14",
+    "coupled-flight-validation/docs/results/2026/11-25/core-capacity-peak-native.json": "59a60e91b946d3f164a12e1cb5629f25a90de3942da77435a6b046a42b7c7268",
+    "coupled-flight-validation/docs/results/2026/11-25/core-capacity-peak-python311.json": "2348e5ae9ef490f124d4c179ac8d37aee79b8d51e0bcdfec8be9c670747e8eff",
+    "coupled-flight-validation/docs/results/2026/11-25/core-capacity-peak-python312.json": "19079697303fe55f74780850231e040132311cb425724a70bd093b60919e5ad4",
+    "coupled-flight-validation/docs/results/2026/11-25/core-capacity-peak-source-export-run.json": "78e9c0e0650edc388738d36270df6116a44ec09dd58f540cb2427e83c0b89096",
+    "coupled-flight-validation/docs/results/2026/11-25/core-capacity-peak-source-export.json": "496a8ab459d92cdd6426169aa98d2cda31eebb7f95024920d0ffd069df1ed171",
+    "coupled-flight-validation/docs/results/2026/11-25/core-capacity-peak-workspace.json": "7a00009edcfba1b43e5bc0861639e62c30527b498f417e2c29c6d859959f9ede",
+    "coupled-flight-validation/successors/core-capacity-peak-v1/README.md": "6b5f340711154bd3eb3e9effe052eb9f5c4370d049d766fbd6f7eb6a1e5425b0",
+    "coupled-flight-validation/successors/core-capacity-peak-v1/check_peak.py": "d1879146b350bb60a4a5dfd7a5c4771e554b1fd4512fea133bf15f82e50444f1",
+    "coupled-flight-validation/successors/core-capacity-peak-v1/freeze.json": "333f2679f10d5c5a36ab29165b48046a46f04c5bb78301377c520d76d687097e",
+    "coupled-flight-validation/successors/core-capacity-peak-v1/peak.py": "7015accca4af6671519ea0d4dd52e32673c2ec54263afa108957a9487b55f3d1",
+    "coupled-flight-validation/successors/core-capacity-peak-v1/protocol.json": "bb51f29e771b7e03fdbfc5d4d2e9cf119b835fa0c00576ef928478e2e3771928",
+    "coupled-flight-validation/successors/core-capacity-peak-v1/results/audit.json": "7b26410e6bf512481772e1802241d9ab6afcb8c9bd3c1bf2a739f92adece3399",
+    "coupled-flight-validation/successors/core-capacity-peak-v1/results/first-attempt.json": "078746d3f8deda3937567d6882a9f133e19da4c2def918e2ae7761c639575aa6",
+    "coupled-flight-validation/successors/core-capacity-peak-v1/results/study.json": "746ea554dc9ece86df144fe3cfc0e8b68e25b53f4784668907a1df96b396cfb1",
+    "coupled-flight-validation/successors/core-capacity-peak-v1/run.py": "10a310c9a7e5e89c13c832e874c212a4fc0efc678e14582d5b483b28f68a170a",
+    "coupled-flight-validation/successors/core-capacity-peak-v1/sources.py": "be5d7e76f1de994baa01f29a05c363bf73f9829c8c06e505a1d699c209859c54",
+    "coupled-flight-validation/successors/core-capacity-peak-v1/study.py": "bb20f1e08e6a678045be2260727ef522f3ba298519b51b57b35a26d37506ed73",
+    "coupled-flight-validation/successors/core-capacity-peak-v1/tests/test_capacity_peak.py": "b2c695f66d465b7b78453df94a2b323264facb6ecb03f766a5e4c2fdd8cc8b9c"
+  },
+  "freeze_sha256": "333f2679f10d5c5a36ab29165b48046a46f04c5bb78301377c520d76d687097e",
+  "fresh_installation": false,
+  "gitless_network_denied_native_replay": true,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 591,
+  "scientific_sha256": {
+    "audit": "7b26410e6bf512481772e1802241d9ab6afcb8c9bd3c1bf2a739f92adece3399",
+    "study": "746ea554dc9ece86df144fe3cfc0e8b68e25b53f4784668907a1df96b396cfb1"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,44 @@
+{
+  "by_reading_error_K": {
+    "1/10000": {
+      "critical_power_extent_W": [
+        "501336683865094753797360845655638016/4616358644077656062289930290748836125",
+        "9223372036854775808/42897690158664375"
+      ],
+      "duration_extent_s": null,
+      "duration_witnesses_with_sign_change": 0,
+      "durations_bounded": 0,
+      "kept_indeterminate": 0,
+      "maximum_relative_critical_power_width": "76360416515087752122012553/1090644278715937244530471261724247",
+      "negative_heat_needed_for_separation_at_this_peak": 0,
+      "nonnegative_heat_statuses": {
+        "AMBIGUOUS_AT_EVERY_HORIZON": 1328
+      }
+    },
+    "1/10000000": {
+      "critical_power_extent_W": [
+        "62667085483136844224670105706954752/577044830509707007786241286343604515625",
+        "1152921504606846976/5362211269833046875"
+      ],
+      "duration_extent_s": [
+        "141",
+        "4377"
+      ],
+      "duration_witnesses_with_sign_change": 308,
+      "durations_bounded": 775,
+      "kept_indeterminate": 0,
+      "maximum_relative_critical_power_width": "76360416515087752122012553/1090644278715937244530471261724247",
+      "negative_heat_needed_for_separation_at_this_peak": 308,
+      "nonnegative_heat_statuses": {
+        "AMBIGUOUS_AT_EVERY_HORIZON": 861,
+        "SEPARATION_EXISTS_AT_FINITE_HORIZON": 467
+      }
+    }
+  },
+  "mode_bracket_extent_s": [
+    "1727/8",
+    "36849/16"
+  ],
+  "status": "PASS",
+  "study_sha256": "746ea554dc9ece86df144fe3cfc0e8b68e25b53f4784668907a1df96b396cfb1"
+}

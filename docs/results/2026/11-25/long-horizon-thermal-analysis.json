@@ -1,0 +1,38 @@
+{
+  "by_reading_error_K": {
+    "1/10000": {
+      "bath_peak_threshold_range_W": [
+        "70707/1262500",
+        "70707/315625"
+      ],
+      "bath_threshold_bracket_extent_s": null,
+      "core_peak_bounding_extent_W": [
+        "1763095226149727/17416498176000000",
+        "404413961/946875"
+      ],
+      "new_lower_duration_vs_old_upper_ratio": null,
+      "resolved_bath_time_brackets": 0
+    },
+    "1/10000000": {
+      "bath_peak_threshold_range_W": [
+        "70707/1262500000",
+        "70707/315625000"
+      ],
+      "bath_threshold_bracket_extent_s": [
+        154,
+        743
+      ],
+      "core_peak_bounding_extent_W": [
+        "1763095226149727/17416498176000000000",
+        "404413961/946875000"
+      ],
+      "new_lower_duration_vs_old_upper_ratio": [
+        "231424/147885",
+        "433152/73943"
+      ],
+      "resolved_bath_time_brackets": 1328
+    }
+  },
+  "status": "PASS",
+  "study_sha256": "5cfc7df391d279b3c103fb5ccf615845cb4cdc1d372028395aaf832faff51c35"
+}

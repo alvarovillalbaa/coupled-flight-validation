@@ -1,0 +1,8 @@
+{
+  "status": "FAIL",
+  "phase": "Outer evidence preparation before scientific freeze or capture",
+  "error": "FileNotFoundError: dated owner evidence directory did not yet exist",
+  "correction": "Create the new dated evidence directory before exclusive evidence writes.",
+  "scientific_protocol_or_first_outcome_changed": false,
+  "scientific_capture_attempted": false
+}

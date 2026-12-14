@@ -1,0 +1,391 @@
+{
+  "bound_file_bytes": 3586868,
+  "bound_file_count": 140,
+  "bound_file_map_excludes_this_receipt_itself": true,
+  "checks": {
+    "AST_files": 9,
+    "CSV_cells_matched": 258,
+    "CSV_rows_matched": 24,
+    "all24_head_tree_branch_remotes_unchanged": 24,
+    "findings_table_rows_matched": 9,
+    "frozen_new_files_sha256_bytes_mtime_preserved": 11,
+    "git_diff_checks": [
+      {
+        "repository": "research-contracts",
+        "returncode": 0
+      },
+      {
+        "repository": "decision-runtime",
+        "returncode": 0
+      },
+      {
+        "repository": "solar-capture",
+        "returncode": 0
+      },
+      {
+        "repository": "storage-density",
+        "returncode": 0
+      },
+      {
+        "repository": "energy-orchestration",
+        "returncode": 0
+      },
+      {
+        "repository": "thermal-efficiency",
+        "returncode": 0
+      },
+      {
+        "repository": "demand-flexibility",
+        "returncode": 0
+      },
+      {
+        "repository": "sensing-aircraft",
+        "returncode": 0
+      },
+      {
+        "repository": "civilian-air-taxi",
+        "returncode": 0
+      },
+      {
+        "repository": "propulsion-architectures",
+        "returncode": 0
+      },
+      {
+        "repository": "drone-coordination",
+        "returncode": 0
+      },
+      {
+        "repository": "propulsion-durability",
+        "returncode": 0
+      },
+      {
+        "repository": "coupled-flight-validation",
+        "returncode": 0
+      },
+      {
+        "repository": "reflight-inspection",
+        "returncode": 0
+      },
+      {
+        "repository": "propellant-management",
+        "returncode": 0
+      },
+      {
+        "repository": "evaluation-lab",
+        "returncode": 0
+      },
+      {
+        "repository": "factuality-uncertainty",
+        "returncode": 0
+      },
+      {
+        "repository": "data-feedback",
+        "returncode": 0
+      },
+      {
+        "repository": "objectives-oversight",
+        "returncode": 0
+      },
+      {
+        "repository": "context-memory",
+        "returncode": 0
+      },
+      {
+        "repository": "photonic-agents",
+        "returncode": 0
+      },
+      {
+        "repository": "nanochat",
+        "returncode": 0
+      },
+      {
+        "repository": "low-level-code-exploration",
+        "returncode": 0
+      },
+      {
+        "repository": "distilroberta-finetuned-financial-news-sentiment-analysis",
+        "returncode": 0
+      }
+    ],
+    "local_markdown_targets_checked": 161,
+    "new_owner_bytes_before_final_receipt": 461235,
+    "new_source_tree_or_proof_archive_copies": 0,
+    "non_owner_statuses_unchanged": 23,
+    "owner_non_navigation_sha256_bytes_mtime_preserved": 104,
+    "prior_navigation_binding_exclusions": [
+      "README.md",
+      "coupled-flight-validation/README.md",
+      "research-workspace.json"
+    ],
+    "prior_raw_bindings_reopened": 6397,
+    "prior_raw_bindings_unchanged": 6394,
+    "registry_evidence_targets_checked": 380,
+    "root_test_stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.932s\n\nOK\n",
+    "root_unit_tests": 18,
+    "status": "PASS",
+    "strict_JSON_files": 24
+  },
+  "commits_branches_publication_or_infrastructure": false,
+  "complete_inverse_is_conditional_on_declared_topology_and_known_transfer": true,
+  "counter_scope": "42forward/inverse polynomial identity groups across14compatible slots;42sqrt enclosure groups (nonnegative ordered bracket,lower square,upper square). Neither counts individual machine operations.",
+  "current_goal_complete": false,
+  "current_goal_turn_classification": "PROGRESS",
+  "development_controls_per_runtime": 21,
+  "exact_phase_replays": 4,
+  "files_sha256": {
+    ".gitignore": "771093f1478417655c45e9d5b3306d531338a5ee30471d4938d05676f7c3a345",
+    "AGENTS.md": "55f77b31b279ca97fd5715c151aa78ac37027fb52dbf3450d1ef7c589add62c8",
+    "README.md": "c998208253034529746625d489f3f7c229e4958f3b9caef570ebaa3b02305755",
+    "docs/publication.json": "55b14fefebdd25f105d52097509ea608f51cfee5d2e434dc18ebf7cca106154e",
+    "docs/references/acceptance.md": "1fe912ede13413c5d22284a10592908424345b42593584b0ec54b53d52539995",
+    "docs/references/model.md": "147546994985439f5a1febb8c38f7328e03a8e6bbd2ce43b5a10a9feee46df33",
+    "docs/release-status.json": "1374c42106c8542f993ae14d063a39f649ba7455b56417bcaebf9642b7c7f403",
+    "docs/results/2026/11-05/source-export.json": "44bc0cc97cde0ee1a3fc213b5ed95ac65e4311c99af73b780486577b547f5e4f",
+    "docs/results/2026/11-05/verification.json": "78f9a722188bb5e6ba0173124548d82313d3175c1cb7d922edb16dd285fda3d9",
+    "docs/results/2026/11-16/bounded-observation-v2-verification.json": "733489576c0fce2417d864dba6ff838f2cdd199153cc2c60eae54761ecf6837e",
+    "docs/results/2026/11-18/surface-identifiability-analysis.artifact.json": "df9a6603c55dfe20aa1e394e2c07a295184256058d1e9fe04e8400e13a72fd78",
+    "docs/results/2026/11-18/surface-identifiability-analysis.json": "6389a7b1444dbf14c91a1589d0ff79cdc2896b7a2c78d4044b587715b93e9d95",
+    "docs/results/2026/11-18/surface-identifiability-audit.artifact.json": "44a26ec590057368094969cca67c8bfe8206a8a552f5078eeffd6b1c5d0a53fb",
+    "docs/results/2026/11-18/surface-identifiability-cards.csv": "ccc6d65d086991ba2779fdba3660b36b9a4caa362badcd3d875b11877551a5d7",
+    "docs/results/2026/11-18/surface-identifiability-counter-scope.json": "562a95bdee8f5c90e479330beeb765d827fb3cc1adf05c73bccebae0c291ba95",
+    "docs/results/2026/11-18/surface-identifiability-development-controls.json": "d627afe95aaaa5985fdd959cadf7f47eb9ccbc912ea355110988ea2a9836873a",
+    "docs/results/2026/11-18/surface-identifiability-final-commands.json": "75a6e7268d7429f66434e197d6c94b06e4c5798beccdb73eadd025452753cf1c",
+    "docs/results/2026/11-18/surface-identifiability-findings.md": "334fdea4d426e3361c3e097eabdcc7fb5174c6ae4d9521a44070b38a9cc1b417",
+    "docs/results/2026/11-18/surface-identifiability-first-phases.json": "03853f8ac3f1850a49baf0f06ffe0fbb59d43583f9c45794b061ecb0af8e4dd4",
+    "docs/results/2026/11-18/surface-identifiability-fnd.json": "5618de6dc8d2ac0d7acb417f55342aa326ada979deebac1647dbbac0f41e4199",
+    "docs/results/2026/11-18/surface-identifiability-freeze.artifact.json": "9a2cac04b113d922ecf01ba9f75847ac5a5ea93e2c4b2f3f4833d67f7cdb7a44",
+    "docs/results/2026/11-18/surface-identifiability-native-baseline.json": "24b7bd212ce7b9ad24f2f2d16d802d70fd7ed68f14000c1ee975cb9d906c2d4d",
+    "docs/results/2026/11-18/surface-identifiability-replay-python311.json": "3112ad21667c0c6b08dbda0cfda3fb4e187847f0e2c69994b31d32e416ddb1fd",
+    "docs/results/2026/11-18/surface-identifiability-replay-python312.json": "6481761b3e2808ab1af8e0985f85272215c595e5302896b5bb6a654a82991e2c",
+    "docs/results/2026/11-18/surface-identifiability-source-review.json": "019d3376d41eb47be51ba5eab6e0fb544d69ba5244b5893c1876f9846ad6b7a4",
+    "docs/results/2026/11-18/surface-identifiability-study.artifact.json": "226622ab2daa0cf4ab0d47247d74a9a16a92ad304c9c607899148503dcee273a",
+    "docs/results/2026/11-18/surface-identifiability-verification.json": "c56414616bd9d048f9964f0cc7271ec5293db4d831d6b478ad5e19b87532a8e3",
+    "docs/results/2026/11-19/sensor-lag-analysis.artifact.json": "ab19bac1e1f69af0286e9720208d75a65bb29167e6fa4b82472a33363a2b6bd3",
+    "docs/results/2026/11-19/sensor-lag-analysis.json": "5cf1838aa378d945e9c8810e5c3afc247832cc5fa5835937ac5ad0d0ce2797d0",
+    "docs/results/2026/11-19/sensor-lag-audit.artifact.json": "eedb614aae813643238c8c221453902985c90c6522bfe4bbe9c3bb1ded6922dd",
+    "docs/results/2026/11-19/sensor-lag-candidates.csv": "afc091808e84712020e5daa245d31c1d38cf5e219b312774f1491bf9769b6be6",
+    "docs/results/2026/11-19/sensor-lag-development-controls.json": "2e26fa740d1bcbce003f8519fd06e156349b9f15c520698d9dd69210560ec6ec",
+    "docs/results/2026/11-19/sensor-lag-findings.md": "72d29eebcfb178eca85410fe9600c22e643e3476044ba0a68e11fcd1e4bf1588",
+    "docs/results/2026/11-19/sensor-lag-first-phases.json": "8d4d17b18318f533367b84cd8d38a4f1fa173eadc660c3fd4c76490178628b5e",
+    "docs/results/2026/11-19/sensor-lag-fnd.json": "ebfbdb2a1668c2e084cea3257b5cd01e31ba3718f26614ebff48011f6a4bd735",
+    "docs/results/2026/11-19/sensor-lag-freeze.artifact.json": "acf2efa0ffe4f99db5f38962e1730ed25a6055e4f6a51030bb9e322f5ef979b3",
+    "docs/results/2026/11-19/sensor-lag-frozen-snapshot.json": "bd95c623a5be69112d619a2bb08fd775271d055b2e00a82a770437df330712e4",
+    "docs/results/2026/11-19/sensor-lag-native-baseline.json": "210d541fe2f0e7adbc616f201462fb67af7381e612e32796836b5583aa13a3e0",
+    "docs/results/2026/11-19/sensor-lag-negative-reports.json": "f1fc2f8430a05e2c812be090640e17fc9ba242fec4c888cc40e6ff22846105f3",
+    "docs/results/2026/11-19/sensor-lag-preparation-first-failure.json": "d3ddaaf86283c285efeb49f538da2c7864f9d484f61411376faee8cbfedfd28f",
+    "docs/results/2026/11-19/sensor-lag-replay-python311.json": "12137fd2934bbb396ae402fe94e46c431783baa0286f49f147fd04c336dfae46",
+    "docs/results/2026/11-19/sensor-lag-replay-python312.json": "bf57774efd1e2f17cfa99401004e7bbd6e5c48315a4f4c2d5bb55c81a0a85324",
+    "docs/results/2026/11-19/sensor-lag-runtime-readbacks.json": "9a9cc2bcd777d2616296ed3515dace0b9d937dc5f5dd3d76daaca1b9eda301a3",
+    "docs/results/2026/11-19/sensor-lag-source-binding.artifact.json": "9477383f49631590162008160b5033f4bd98d70165977e9ab6afbe1bf14a23b9",
+    "docs/results/2026/11-19/sensor-lag-step-example.csv": "b0ac6729ae28ff3fb9e368b280216f8b97a0567e400b0635aa8e971f566b307c",
+    "docs/results/2026/11-19/sensor-lag-storage-end.json": "44c2114ee008e08bb2af772989f19958e796d6bef18bcf23886f7c11a2f80d3b",
+    "docs/results/2026/11-19/sensor-lag-study.artifact.json": "75d2363195d1cb5e037035f0a17c77fea9ef45218c9267bb191ee4916e3edf1b",
+    "docs/sources/00-portfolio-architecture.md": "3c79b0a4d580bace246c7db63966c065fb0a7d6c00088673fd5c8b7f83bfe9d8",
+    "docs/sources/01-research-method.md": "4b81599ed7548e9200e8efd3319737c00a8a6ad8f9478b28cfb0787c1cd59d8e",
+    "docs/sources/02-interface-contracts.md": "0f63455ea2dc622dcb3ea37f90b3dc419acb79120f09c9a920577dc908d68499",
+    "docs/sources/03-execution-plan.md": "53847ec5dfab0ce285f18b45ec6d4ddf0dfa150ff4a448a9abf910d7a1d08945",
+    "docs/sources/AE-06-coupled-flight-validation.md": "3043c955baaf65ab07205bfe51093cb68a7d13df403cb16b6a6e28b0502f9735",
+    "docs/sources/README.md": "b009f7344175d6a2ef1f7e3fda57365d20484c790b004d6128cc5096f858eb41",
+    "docs/sources/zip-digests.json": "38cec232d6fbaae4d39232f038c725f8494f0aa3bb70bd2fa6393a0a31b97601",
+    "environment.json": "f2f659e424b7ad329c55a319d16ee0e5144b14ac8589fe4f10ad35fa6a3a1450",
+    "examples/graph.json": "b8f00a75f9e241af8d9a0035f78367331772069985ce55025e0b91f5b1309d5e",
+    "examples/observation.json": "f296c3e6887db79155eabb3ff8d612ef6dabe965a4f3acb0bcd5c7100a4c8605",
+    "examples/prediction.json": "da1749da934cf9cb13bb897554b429c94ad47ef828b4b894f6001e2d93ddfee6",
+    "examples/scenario.json": "1659dfb5b3f4d20cb7e4539c39c15fd40a4f5927027aae3571027da892b018b3",
+    "experiments/main-freeze.json": "22cf3d2cb789bcd104d4119d5caf84d3da479ba5140791cc1fd37af105b8c61a",
+    "experiments/main-protocol.json": "b6a5f66ad15ef05e86dea880094dc6e595d52dd9509e799b8841bc35ace032b5",
+    "experiments/pilot-freeze.json": "a4b0d43c9373886cdee6ae0157dc99f22c98d3ded9e9599532d4b14ed6a9e3d2",
+    "experiments/pilot-protocol.json": "36b38608c416c4a08607e9f1b1052d485923dfd1d2b95ded6d2cb07eb35b75ec",
+    "model_cards/electric-vertical-v1.json": "ebf19aa3f596f708b04f305128e4b59aed7aeed5283bc10a17f454936bb284ea",
+    "reports/main/dossier.json": "d2965a94664c038153baea3c214f69d412216502cd2dbce36477a02a25c0913c",
+    "reports/main/interactions.svg": "47a1a5b8d5e2400393422659d2ec4415b9963886400529b12f135fd937417853",
+    "reports/pilot/dossier.json": "518abe4713173a8c19e4fcef1d2ba55439a69069e3e960641a39f23cad14e95b",
+    "reports/pilot/interactions.svg": "15b932e5ce51725385cf74612aa7a00dbfbb9e9316181809f092018f7c48bd47",
+    "reports/thesis.md": "b7413eb968c07fbcce2adbfedae0bc3c2d0040cf66894057829d053a528ed27f",
+    "results/contracts/bundle.json": "7030c58e89c9f60af5fdb3ad0283e5383135f532c7ad992fc7cc2bda98e9e837",
+    "results/contracts/coupled.result.json": "c76aced858a272fac7b21dff4ebcc7f2a30ba2c0c1164bf42b989c411d03f879",
+    "results/contracts/dataset.json": "51b8a73f4f7d56d83698423b815916faa0c617ae01214f2fca2b7fe7cfa17ce0",
+    "results/contracts/dossier.artifact.json": "46a7c617b58f7cd549854ea4ef103c11b7d6036b2813da1e6e12f113e9edb3d9",
+    "results/contracts/experiment.json": "1eeb8dfa5a4c576f974c449b4e9ac63c7f7847ec87cd662430629e6cce6d2019",
+    "results/contracts/figure.artifact.json": "d38808bb2cd7255027b8686f3a816955c56604274f47fe43918435889b369135",
+    "results/contracts/graph.artifact.json": "91a109ad54f33230e52c9f1d93c023a368c41177646e797ab10a519681027cad",
+    "results/contracts/loose.result.json": "ce5890d4fb34935188705ec748ab28fb8ce64fb248a032b765257fa3b2c20975",
+    "results/contracts/model.artifact.json": "216ce935d80efbbe57e254ff1ae8c65731b577f2a2a717cfd5930d71fe0c4213",
+    "results/contracts/scenario.artifact.json": "100e8097e0879bb990cc895c377a73c7186d4ea1d6db0c090f4e99e12e6f37ff",
+    "results/contracts/scenarios.artifact.json": "acc903ea8420e254d6aa4b0f7519d54033febf55a5307162d029e009edeb952c",
+    "results/contracts/study.artifact.json": "d57e7e1893e1b7013815c20c6113b707e8af337665072be7e97ce1d827c42670",
+    "results/contracts/two_node.result.json": "21f466dd4013e4cc79111b22bcdc4443411b9b32f691e86a4b881023f93cd8af",
+    "results/main/execution.json": "5b38467bd2a1e075f632cb12f8d9791b83206e063e0cc254f2bd3ff49bb0f7b5",
+    "results/main/study.json.gz": "3a7361560f14388e147989f7aa8878afc964395fe217c66825e6fcdce442879b",
+    "results/pilot/execution.json": "07dd769c40172a464c5145679b4264275b70ac035a8f8ab6d1ea33d611a70c6c",
+    "results/pilot/study.json.gz": "98be4123cd68af7d14a4d149f665180dfad65a7654c6e816e496ff6622e6c75d",
+    "scenario_library/main.json": "da584a57f9ec880c0256fe0c9acc7d715b093441ecca70314c12462cbfee2666",
+    "scenario_library/pilot.json": "9b29310f68baa30230b9ec2b1ab70a33afa554153eeb54b73060a5853b1cc73d",
+    "scripts/analyze.py": "5724d387c79734e0a3454fcbcc339f8c137bdaf114f00d58c4c9e54bea3ae2dc",
+    "scripts/check_contracts.py": "5a33d6058b1d2caa0e9dd452805752657c3593a07365e978a5595818bc43749a",
+    "scripts/common.py": "1a9e073bae3a78eac04f681bed1ef9121e80b788a6b1556b25395d5bd25e9814",
+    "scripts/export.py": "e9de09672cd5faf05b8fbdbe4a6946b131d0b37e770c36e216b020e06ff6ae0d",
+    "scripts/source_export.py": "64e676d8c331091d315756d8d9d575d9cf225721a48b009842694aeb7258f67f",
+    "scripts/study.py": "6cb86b1135117cb8652d3372b911058bd00ef08201c6122251d6fdcbb1ec257b",
+    "scripts/verify.py": "a37310c0bcbe95a57c6013e9806da2fb60e2efaf62699d7a030fd0c50a00abca",
+    "src/coupled_flight/__init__.py": "f2359d4df1f717f2b1901033ee0d980ad9153c4cefe5840e8632ef65f890bbdc",
+    "src/coupled_flight/__main__.py": "84698696c874f960a14f119b3e8604bc61bf375d5cf3e3b1be556d1a2a50f695",
+    "src/coupled_flight/contracts.py": "40ce0b67f4716c8561e6f2880b7f165e8008fbae629b7349af5fac92d04239fc",
+    "src/coupled_flight/evidence.py": "a22a824d57a9b4f354e50d958ba8412edc4976cc061a4d35237a918e34c1fbc0",
+    "src/coupled_flight/model.py": "59846f4ea58d18a959ab3e412e7920e81549bf39e56421299c73b1b2e648aea1",
+    "src/coupled_flight/reference.py": "d9ed9a171b181b777e9fd50ecf565e25873b1d19cd549010b02f2e61ca51546b",
+    "successors/bounded-observation-v2/README.md": "43d65562c08c439ea08b2db57106bb39613b55c6d411ef3177bf467e6adecbf3",
+    "successors/bounded-observation-v2/assess.py": "2a8657c13d9ecd77f1ccd7586df6edcfd3669c49a15febeb3813e45511d7da1b",
+    "successors/bounded-observation-v2/bounded_observation.py": "11c291c4edbc599c7088c4632acae45c6e79fbd9822a25bb7213312d768be493",
+    "successors/bounded-observation-v2/examples/request.json": "b9e2608b9f1affa58f8d4180aa1e32e86da096c1863355d8080e821927c642e5",
+    "successors/bounded-observation-v2/fixtures.py": "a8263e69ef832ba4103557ce47117aa3e050881eb1b1765d7ede0f56996de541",
+    "successors/bounded-observation-v2/protocol.json": "a36612bd3b41729921c72f5e466493bf5872694e9243bfba20e1e9eca44ca38f",
+    "successors/bounded-observation-v2/results/diagnostic.json": "876d3857ed0732bbd1f0cf7b5e16d6275934d1065ff7d6aa9627dfc88c9a17da",
+    "successors/bounded-observation-v2/results/source-export.json": "1cc0f9c503ae99192b381856a82a02c77df6013ee9fa5ffac4e1db308b46ff24",
+    "successors/bounded-observation-v2/tests/test_bounded.py": "e68abcdee4e388b02d8658f68a3d9d12315bf3b16e78b6006927d900ea7ffe9c",
+    "successors/bounded-observation-v2/verify_source_export.py": "ed96f7b807df8ee26d14506a719e9ad59d5f0c0f239c12e982f748d4ee8effea",
+    "successors/sensor-lag-identifiability-v1/README.md": "2834c76c4204a58d3cef9be88d84853d0b2a07e377757cba4b7d04760006c96a",
+    "successors/sensor-lag-identifiability-v1/audit.py": "2232f4d7b2eefb024111a5f502ce04c1bbd6e08dc95c4a0c8ad1d5fcdb1981da",
+    "successors/sensor-lag-identifiability-v1/common.py": "a76d35d91359ab1f738a2608c7caf428efd301658fbe4c5c6d0923f2881b27cb",
+    "successors/sensor-lag-identifiability-v1/freeze.json": "82099a516a7a664d9e92373da534c53becbb35dff5c45ddf0868ddb86b940dcc",
+    "successors/sensor-lag-identifiability-v1/model.py": "c7bcdac4db8d33489218b1ac5eebc2325df6e7536954e370af44d92f3d67c56e",
+    "successors/sensor-lag-identifiability-v1/protocol.json": "a5c2a896b0fdee71858443aa36d830508dd232a960a6346545268499abcf7ed4",
+    "successors/sensor-lag-identifiability-v1/reference.md": "e1cc3c784af4bd4f47d909afaf536cb2a3cdf15255c760414b8d2703081a19d6",
+    "successors/sensor-lag-identifiability-v1/results/audit.json": "a3a6fb48f16af34ca8631aa7297df34ad464fe381d65656165be61aad0b17dd0",
+    "successors/sensor-lag-identifiability-v1/results/study.json": "9965a7b5743ab89b65501ec9d3216424966c7e58deed1ec99f06110c08f201c5",
+    "successors/sensor-lag-identifiability-v1/source-binding.json": "0f85e9d7c2956f5f577ef9f17fab55ac4610a0666ab381f9c9d99a40318f486b",
+    "successors/sensor-lag-identifiability-v1/source-review.json": "5db5a29679265bec24981bd61b43f183404b8b57996c41f58d6522547b285357",
+    "successors/sensor-lag-identifiability-v1/study.py": "339eddd2407277f9733c4d80826f7b10fbb530dee0c8fa6f222d5b26474f6a94",
+    "successors/sensor-lag-identifiability-v1/tests/test_sensor.py": "7705303f9696c8cc93913a648d3d91e059600f12ab1ad07cbd00f896ccd53704",
+    "successors/surface-identifiability-v1/README.md": "81862999a140cdc680ba217efcd9b11f1dfc3513cbe271d2458cecfe5a2777b5",
+    "successors/surface-identifiability-v1/audit.py": "20227d916d60e48ac465d1caa2818dc00992307d45d49f6586bd1f84f42ebc3b",
+    "successors/surface-identifiability-v1/freeze.json": "46f36a59cdad584e6cd436b7156a69250a446cdaec82ec3fdecbee2d8b8eb43d",
+    "successors/surface-identifiability-v1/protocol.json": "ac87f27a7080f09f92a8427516ea4885fdcf84ca61a450a8644938a0be7d52d4",
+    "successors/surface-identifiability-v1/reference.md": "db97c656357e0472c937f222f5daa683c56e6ce906d6abb908b74906ac68b334",
+    "successors/surface-identifiability-v1/results/audit.json": "6098761acece1ef6b21ccf9b8dc4f7872c5ebbb814fa0d6f93ba8c3ebae9ee58",
+    "successors/surface-identifiability-v1/results/study.json": "8ddec2ac4c470008b8c573ae6c42c7b6403ee06186bb52e49f682e58d886ccf8",
+    "successors/surface-identifiability-v1/study.py": "3f4b018685e73bd05ac6cfa856e1852f4e3d0752fa678bf27f30c031437861a1",
+    "successors/surface-identifiability-v1/tests/test_thermal_inverse.py": "d25ad0995a9cc1ce94b4b2bf86202301372d91fcd35c5074dfd688f156cc92e5",
+    "successors/surface-identifiability-v1/thermal.py": "4136dd1d29ba5673a65b0453d3aae72a89d7a73c2ec5f1220a8a1f0f6b8679a2",
+    "tests/unit/test_workbench.py": "9d16940216ea0757981e8d86db7b4eb6fc840a8f6efa54ceabb5dfc2eb1b0c46",
+    "tools/analyze_sensor_lag.py": "9ff4853991f10b71ee8d960a71842445ebabcc089b44b44fcaf43ae39ebe10ca",
+    "tools/analyze_surface_identifiability.py": "b7f5955cb76b53bd2d3352fd028b2d57266adaa4ab9ffbb0be320272a97bdeba",
+    "tools/check_sensor_lag.py": "63a8a78cb6fcc891269c49508482ccb1f6d53cc97a457eba91bb3d6c85a8f049",
+    "validation/measurement-plan.md": "584fdd455a418198f7aa150fbaf1ae2766f74f10e5844e44561326bd0860c5d6",
+    "verification/analytic.json": "08daefbe200c340a25a205023f1256158dbb2a1c2cc36ee3d5d8ad769666ace0"
+  },
+  "full_coupled_simulator_equivalence": false,
+  "full_report_tamper_refusals": 12,
+  "goal_status": "active",
+  "independent_audit": {
+    "cases": [
+      {
+        "distinct_parameter_triples": 6,
+        "duplicate_slots": 0,
+        "id": "separated",
+        "known_tau_counts": {
+          "10": 2,
+          "100": 2,
+          "1000": 2
+        },
+        "negative_slots": 0
+      },
+      {
+        "distinct_parameter_triples": 4,
+        "duplicate_slots": 0,
+        "id": "partly_close",
+        "known_tau_counts": {
+          "1000": 2,
+          "500": 2
+        },
+        "negative_slots": 2
+      },
+      {
+        "distinct_parameter_triples": 2,
+        "duplicate_slots": 2,
+        "id": "repeated",
+        "known_tau_counts": {
+          "1000": 2
+        },
+        "negative_slots": 2
+      }
+    ],
+    "counts": {
+      "Decimal100_energy_comparisons": 216,
+      "Decimal100_temperature_comparisons": 4212,
+      "compatible_slots": 14,
+      "distinct_parameter_triples": 12,
+      "duplicate_slots": 2,
+      "exact_forward_or_inverse_identity_groups": 42,
+      "inverse_slots": 18,
+      "negative_slots": 4,
+      "sqrt_enclosure_predicates": 42,
+      "trajectory_solves": 108
+    },
+    "freeze_sha256": "82099a516a7a664d9e92373da534c53becbb35dff5c45ddf0868ddb86b940dcc",
+    "maximum_all_step_temperature_error_K": "1.33142433166232016965906689024866325590903486240364909125735587717983892045119247906766566180E-7",
+    "maximum_fine_energy_relative_error": "5.767448617325204729233329570965412483072486380135232651722165509509118386037027524195427777777777778E-14",
+    "maximum_fine_temperature_error_K": "5.04071982963800629178615368307335112387861240364909125735587717983892045119247906766566180E-10",
+    "new_measurements": 0,
+    "operating_authority": "none",
+    "physical_validation": false,
+    "primary_modules_imported": false,
+    "shared_written_topology": true,
+    "status": "PASS",
+    "study_sha256": "9965a7b5743ab89b65501ec9d3216424966c7e58deed1ec99f06110c08f201c5",
+    "version": "ae06/sensor-lag-identifiability/1.0.0"
+  },
+  "independent_known_tau_leaves_two_candidates": true,
+  "native_pilot_main_replayed_this_turn": true,
+  "native_scheduled_slots_replayed": 756,
+  "native_unit_tests_per_runtime": 15,
+  "new_FND_envelopes": 5,
+  "new_FND_tamper_refusals": 15,
+  "new_measurements": 0,
+  "new_untouched_holdout": false,
+  "operating_authority": "none",
+  "original_frozen_outcomes_and_negatives_preserved": true,
+  "physical_calibration": false,
+  "physical_validation": false,
+  "pre_freeze_preparation_failure_retained": true,
+  "prior_surface_study_results_unchanged_not_new_confirmation": true,
+  "recorded_at": "2026-11-18T23:20:09.821162+00:00",
+  "recovered_laptop_data_merged": false,
+  "runtime_versions": {
+    "python311": "Python 3.11.16",
+    "python312": "Python 3.12.14"
+  },
+  "schema_version": "ae06-sensor-lag-verification/1.0.0",
+  "scientific_binding": {
+    "freeze.json": "82099a516a7a664d9e92373da534c53becbb35dff5c45ddf0868ddb86b940dcc",
+    "results/audit.json": "a3a6fb48f16af34ca8631aa7297df34ad464fe381d65656165be61aad0b17dd0",
+    "results/study.json": "9965a7b5743ab89b65501ec9d3216424966c7e58deed1ec99f06110c08f201c5"
+  },
+  "scientific_summary": {
+    "compatible_slots": 14,
+    "distinct_parameter_triples": 12,
+    "duplicate_slots": 2,
+    "inverse_slots": 18,
+    "maximum_balance_relative": 2.058994949847046e-15,
+    "maximum_equal_transfer_fine_sample_K": 5.684341886080802e-14,
+    "maximum_refinement_sample_K": 1.3263836207144664e-07,
+    "negative_slots": 4,
+    "trajectory_solves": 108
+  },
+  "source_export_or_fresh_installation": "NOT_EXECUTED_storage_guard_failed",
+  "status": "PASS",
+  "storage_at_end": {
+    "override": false,
+    "returncode": 2,
+    "stderr": "",
+    "stdout": "Free: 15.3 GiB; required including reserve: 34.0 GiB\n"
+  },
+  "storage_at_start": {
+    "override": false,
+    "returncode": 2,
+    "stderr": "",
+    "stdout": "Free: 15.4 GiB; required including reserve: 34.0 GiB\n"
+  },
+  "temporary_resources": "No retained environments,source copies or archives;all decoded views and tamper payloads in memory",
+  "version": "ae06/sensor-lag-identifiability/1.0.0"
+}

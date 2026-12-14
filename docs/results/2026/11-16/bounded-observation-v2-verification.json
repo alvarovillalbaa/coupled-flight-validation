@@ -1,0 +1,94 @@
+{
+  "receipt_id": "ae06-bounded-observation-v2-local-verification",
+  "recorded_date": "2026-11-16",
+  "status": "PASS_WITH_EXPLICIT_PROOF_LIMITS",
+  "entrypoint": "successors/bounded-observation-v2/README.md",
+  "scope": "Constant-offset compatibility sets and conservative paired-point discrepancy bounds; frozen AE-06 simulation studies preserved",
+  "runtime_versions": {"python3.12": "3.12.14", "python3.11": "3.11.16"},
+  "defect_reproduction": {
+    "synchronization_offset_candidates_s": [0, 1, 2],
+    "legacy_selected_offset_s": 0,
+    "legacy_alignment_uncertainty_s": 0.5,
+    "legacy_rmse_m": 2,
+    "legacy_error_interval_m": [1.5, 2.5],
+    "known_compatible_offset_s": 2,
+    "known_offset_evaluation_rmse_m": 0,
+    "successor_offset_intervals_s": [[0, 2]],
+    "successor_numeric_disposition": "indeterminate",
+    "legacy_promoted_authored_values_from_evidence_label": true,
+    "successor_physical_validation": false
+  },
+  "successor_checks": [
+    {"command": "PYTHONPATH=successors/bounded-observation-v2 python3.12 -B -m unittest discover -s successors/bounded-observation-v2/tests", "test_methods": 18, "exit_code": 0, "status": "PASS"},
+    {"command": "PYTHONPATH=successors/bounded-observation-v2 python3.11 -B -m unittest discover -s successors/bounded-observation-v2/tests", "test_methods": 18, "exit_code": 0, "status": "PASS"},
+    {"command": "python3.12 -B successors/bounded-observation-v2/assess.py --check", "cases": 7, "comparison": "exact source-bound result equality", "exit_code": 0, "status": "PASS"},
+    {"command": "python3.11 -B successors/bounded-observation-v2/assess.py --check", "cases": 7, "comparison": "exact equality against the same retained result", "exit_code": 0, "status": "PASS"},
+    {"command": "python3.12 -B successors/bounded-observation-v2/verify_source_export.py --check", "exported_files": 5, "test_methods": 18, "gitless": true, "socket_construction_probe_denied": true, "dns_probe_denied": true, "exported_cli_equals_local_output": true, "temporary_resources_removed": true, "exit_code": 0, "status": "PASS"}
+  ],
+  "diagnostic": {
+    "path": "successors/bounded-observation-v2/results/diagnostic.json",
+    "scheduled_cases": 7,
+    "attempted_cases": 7,
+    "conditional_dispositions": {"indeterminate": 5, "passed": 2},
+    "case_ids": ["flat_ambiguous", "identified_ramp", "disconnected_offsets", "missing_evaluation", "missing_synchronization", "incompatible_synchronization", "declared_measurement_label"],
+    "new_measurements": 0,
+    "independent_holdout": false,
+    "physical_validation": false,
+    "first_result_preserved": true
+  },
+  "legacy_checks": [
+    {"command": "PYTHONPATH=src python3.12 -B -m unittest discover -s tests/unit", "test_methods": 15, "exit_code": 0, "status": "PASS"},
+    {"command": "PYTHONPATH=src python3.12 -B scripts/study.py replay pilot", "scheduled_slots": 84, "comparison": "exact retained study equality", "exit_code": 0, "status": "PASS"},
+    {"command": "PYTHONPATH=src python3.12 -B scripts/study.py replay main", "scheduled_slots": 672, "comparison": "exact retained study equality", "exit_code": 0, "status": "PASS"},
+    {"command": "PYTHONPATH=src python3.12 -B scripts/analyze.py pilot --check", "scheduled_slots": 84, "failed": 0, "unattempted": 0, "exit_code": 0, "status": "PASS"},
+    {"command": "PYTHONPATH=src python3.12 -B scripts/analyze.py main --check", "scheduled_slots": 672, "failed": 0, "unattempted": 0, "exit_code": 0, "status": "PASS"},
+    {"command": "PYTHONPATH=src python3.12 -B scripts/export.py --check", "result": "FND-01 envelopes reproduced", "exit_code": 0, "status": "PASS"},
+    {"command": "PYTHONPATH=src python3.12 -B scripts/verify.py", "maximum_analytic_relative_error": 1.8803472454075184e-15, "pilot_Decimal_intervals": 720, "main_Decimal_intervals": 720, "maximum_normalized_balance_residual": 8.684159034033836e-14, "pilot_main_disjoint": true, "frozen_source_bindings": "unchanged", "exit_code": 0, "status": "PASS"}
+  ],
+  "external_FND01_validation": {
+    "initial_dependency_preflight": {
+      "python3.11": {"jsonschema_available": false, "referencing_available": false},
+      "python3.12": {"jsonschema_available": false, "referencing_available": false},
+      "python3.14": {"jsonschema_available": false, "referencing_available": false},
+      "remediation": "Used an existing compatible interpreter read-only; no installation or environment mutation"
+    },
+    "command": "PYTHONPATH=src PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON -B scripts/check_contracts.py --contracts-repo ../research-contracts",
+    "dependency_versions": {"python": "3.12.14", "jsonschema": "4.24.0", "referencing": "0.30.2"},
+    "envelopes": 12,
+    "linked_bundle": "PASS",
+    "typed_domain_imports": 3,
+    "tamper_rejections": 3,
+    "exit_code": 0,
+    "status": "PASS",
+    "fresh_installation": false
+  },
+  "source_sha256": {
+    "successors/bounded-observation-v2/bounded_observation.py": "11c291c4edbc599c7088c4632acae45c6e79fbd9822a25bb7213312d768be493",
+    "successors/bounded-observation-v2/fixtures.py": "a8263e69ef832ba4103557ce47117aa3e050881eb1b1765d7ede0f56996de541",
+    "successors/bounded-observation-v2/assess.py": "2a8657c13d9ecd77f1ccd7586df6edcfd3669c49a15febeb3813e45511d7da1b",
+    "successors/bounded-observation-v2/verify_source_export.py": "ed96f7b807df8ee26d14506a719e9ad59d5f0c0f239c12e982f748d4ee8effea",
+    "successors/bounded-observation-v2/protocol.json": "a36612bd3b41729921c72f5e466493bf5872694e9243bfba20e1e9eca44ca38f",
+    "successors/bounded-observation-v2/examples/request.json": "b9e2608b9f1affa58f8d4180aa1e32e86da096c1863355d8080e821927c642e5",
+    "successors/bounded-observation-v2/tests/test_bounded.py": "e68abcdee4e388b02d8658f68a3d9d12315bf3b16e78b6006927d900ea7ffe9c",
+    "successors/bounded-observation-v2/README.md": "43d65562c08c439ea08b2db57106bb39613b55c6d411ef3177bf467e6adecbf3",
+    "successors/bounded-observation-v2/results/diagnostic.json": "876d3857ed0732bbd1f0cf7b5e16d6275934d1065ff7d6aa9627dfc88c9a17da",
+    "successors/bounded-observation-v2/results/source-export.json": "1cc0f9c503ae99192b381856a82a02c77df6013ee9fa5ffac4e1db308b46ff24"
+  },
+  "proof_limits": {
+    "metric": "Conservative enclosure over paired registered point observations only; incomplete scheduled-grid RMSE remains unassessed",
+    "intervals": "Deterministic absolute-bound/shared-offset enclosure, not a calibrated probability interval or exact attainable range",
+    "clock_transport": "Constant offset is a caller assumption; clock drift and campaign resets remain outside scope",
+    "synchronization_reference_error": "Must be included in supplied bounds; not independently verified",
+    "provenance_rights_campaign_independence_and_registration_verified": false,
+    "physical_validation": false,
+    "empirical_acceptance": "not_established",
+    "flight_authority": "none",
+    "fresh_installation": false,
+    "hosted_ci": false,
+    "github_publication": false,
+    "legacy_source_export": "Not reissued; the new bounded source export covers successor runtime/tests only",
+    "original_frozen_sources_or_results_modified": false
+  },
+  "final_diff_check": {"command": "git diff --check", "exit_code": 0, "status": "PASS"},
+  "live_process_handles_remaining": []
+}
