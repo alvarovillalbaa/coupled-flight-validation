@@ -1,0 +1,533 @@
+[
+  {
+    "source": "docs/results/2026/11-25/core-capacity-peak-development.json",
+    "original_sha256": "ecc45ff1c6d2236495005762817d4cdbb0850ff369dcdeee5400c8bcf10bc475",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/coupled-flight-validation/successors/core-capacity-peak-v1/tests"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.028s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/coupled-flight-validation/successors/core-capacity-peak-v1/tests"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.024s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/core-capacity-peak-first.json",
+    "original_sha256": "c2c3fdce59f0d86b536b6ec5fee485f6ba9213f40d22d25cb3bec59a118bae14",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/coupled-flight-validation/successors/core-capacity-peak-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "333f2679f10d5c5a36ab29165b48046a46f04c5bb78301377c520d76d687097e"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"adjacent_duration_brackets\": 775, \"budget_decisions\": 2656, \"cards\": 1328, \"duration_brackets\": 775, \"previous_unresolved_outcomes\": {\"AMBIGUOUS_AT_EVERY_HORIZON\": 110, \"SEPARATION_EXISTS_AT_FINITE_HORIZON\": 247}, \"status_by_budget\": {\"1/10000000|AMBIGUOUS_AT_EVERY_HORIZON\": 553, \"1/10000000|SEPARATION_EXISTS_AT_FINITE_HORIZON\": 775, \"1/10000|AMBIGUOUS_AT_EVERY_HORIZON\": 1328}}, \"scientific_sha256\": {\"audit\": \"7b26410e6bf512481772e1802241d9ab6afcb8c9bd3c1bf2a739f92adece3399\", \"study\": \"746ea554dc9ece86df144fe3cfc0e8b68e25b53f4784668907a1df96b396cfb1\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/core-capacity-peak-native.json",
+    "original_sha256": "59a60e91b946d3f164a12e1cb5629f25a90de3942da77435a6b046a42b7c7268",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "...............\n----------------------------------------------------------------------\nRan 15 tests in 0.022s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "...............\n----------------------------------------------------------------------\nRan 15 tests in 0.023s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "pilot"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "replay pilot 84 slots\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "main"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "replay main 672 slots\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "pilot",
+            "--check"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "pilot {'scheduled': 84, 'attempted': 84, 'valid': 84, 'failed': 0, 'unattempted': 0} refinement 0.00018953313624291862\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "main",
+            "--check"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "main {'scheduled': 672, 'attempted': 672, 'valid': 672, 'failed': 0, 'unattempted': 0} refinement 0.00019085578347709093\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/export.py",
+            "--check"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "FND-01 envelopes reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"analytic\": {\n    \"electrical_balance_relative\": 4.7369515717340015e-17,\n    \"motion_exact_relative\": 1.5925957870484953e-15,\n    \"RC_exact_relative\": 1.8803472454075184e-15,\n    \"maximum_relative_error\": 1.8803472454075184e-15,\n    \"threshold\": 0.001,\n    \"frame_roundtrip\": \"PASS\",\n    \"mass_balance\": \"fixed mass, no mass flow\"\n  },\n  \"pilot\": {\n    \"scenarios\": 28,\n    \"slots\": 84,\n    \"independent_world_blocks\": 1,\n    \"Decimal_intervals\": 720,\n    \"maximum_normalized_balance_residual\": 7.962660511169392e-14,\n    \"dispositions\": {\n      \"indeterminate\": 26,\n      \"passed\": 31,\n      \"failed\": 6\n    },\n    \"physical_validation\": false,\n    \"maximum_primary_refinement_relative\": 0.00018953313624291862,\n    \"maximum_cross_code_energy_relative\": 3.115129131345828e-07\n  },\n  \"main\": {\n    \"scenarios\": 224,\n    \"slots\": 672,\n    \"independent_world_blocks\": 8,\n    \"Decimal_intervals\": 720,\n    \"maximum_normalized_balance_residual\": 8.684159034033836e-14,\n    \"dispositions\": {\n      \"indeterminate\": 27,\n      \"passed\": 30,\n      \"failed\": 6\n    },\n    \"physical_validation\": false,\n    \"maximum_primary_refinement_relative\": 0.00019085578347709093,\n    \"maximum_cross_code_energy_relative\": 3.1036599524919675e-07\n  },\n  \"pilot_main_disjoint\": true,\n  \"physical_validation\": false\n}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"envelopes\": 12,\n  \"linked_bundle\": \"PASS\",\n  \"typed_domain_imports\": 3,\n  \"tamper_rejections\": 3,\n  \"fresh_installation\": false\n}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/core-capacity-peak-python311.json",
+    "original_sha256": "2348e5ae9ef490f124d4c179ac8d37aee79b8d51e0bcdfec8be9c670747e8eff",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/coupled-flight-validation/successors/core-capacity-peak-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "333f2679f10d5c5a36ab29165b48046a46f04c5bb78301377c520d76d687097e"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"adjacent_duration_brackets\": 775, \"budget_decisions\": 2656, \"cards\": 1328, \"duration_brackets\": 775, \"previous_unresolved_outcomes\": {\"AMBIGUOUS_AT_EVERY_HORIZON\": 110, \"SEPARATION_EXISTS_AT_FINITE_HORIZON\": 247}, \"status_by_budget\": {\"1/10000000|AMBIGUOUS_AT_EVERY_HORIZON\": 553, \"1/10000000|SEPARATION_EXISTS_AT_FINITE_HORIZON\": 775, \"1/10000|AMBIGUOUS_AT_EVERY_HORIZON\": 1328}}, \"scientific_sha256\": {\"audit\": \"7b26410e6bf512481772e1802241d9ab6afcb8c9bd3c1bf2a739f92adece3399\", \"study\": \"746ea554dc9ece86df144fe3cfc0e8b68e25b53f4784668907a1df96b396cfb1\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/core-capacity-peak-python312.json",
+    "original_sha256": "19079697303fe55f74780850231e040132311cb425724a70bd093b60919e5ad4",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/coupled-flight-validation/successors/core-capacity-peak-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "333f2679f10d5c5a36ab29165b48046a46f04c5bb78301377c520d76d687097e"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"adjacent_duration_brackets\": 775, \"budget_decisions\": 2656, \"cards\": 1328, \"duration_brackets\": 775, \"previous_unresolved_outcomes\": {\"AMBIGUOUS_AT_EVERY_HORIZON\": 110, \"SEPARATION_EXISTS_AT_FINITE_HORIZON\": 247}, \"status_by_budget\": {\"1/10000000|AMBIGUOUS_AT_EVERY_HORIZON\": 553, \"1/10000000|SEPARATION_EXISTS_AT_FINITE_HORIZON\": 775, \"1/10000|AMBIGUOUS_AT_EVERY_HORIZON\": 1328}}, \"scientific_sha256\": {\"audit\": \"7b26410e6bf512481772e1802241d9ab6afcb8c9bd3c1bf2a739f92adece3399\", \"study\": \"746ea554dc9ece86df144fe3cfc0e8b68e25b53f4784668907a1df96b396cfb1\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/core-capacity-peak-source-export-run.json",
+    "original_sha256": "78e9c0e0650edc388738d36270df6116a44ec09dd58f540cb2427e83c0b89096",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/source_export.py",
+            "--receipt",
+            "docs/results/2026/11-25/core-capacity-peak-source-export.json"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "gitless network-denied source replay PASS\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/long-horizon-thermal-development-02.json",
+    "original_sha256": "945f4ba1f1a14e59669dc3f76e3dc60ff376366f7d9224e3c08d490a78a0ae2a",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/coupled-flight-validation/successors/long-horizon-thermal-v1/tests"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.050s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/coupled-flight-validation/successors/long-horizon-thermal-v1/tests"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.045s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/long-horizon-thermal-development.json",
+    "original_sha256": "2f14674adae3fea26597974c3db90b0bfe63df9274df1e87cdd138812f60850d",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/coupled-flight-validation/successors/long-horizon-thermal-v1/tests"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 1,
+          "stderr": ".E.\n======================================================================\nERROR: test_directed_step_against_signed_method (test_long_horizon.LongHorizonTests.test_directed_step_against_signed_method)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"{workspace}/coupled-flight-validation/successors/long-horizon-thermal-v1/tests/test_long_horizon.py\", line 23, in test_directed_step_against_signed_method\n    a,b = verify.independent_response(TEST_MODEL,t,96,16)[-1]\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/coupled-flight-validation/successors/finite-sensor-heat-v1/audit.py\", line 36, in independent_response\n    mid=[[int((v*S).numerator//(v*S).denominator) for v in row] for row in total]; q=tail*S; radius=(q.numerator+q.denominator-1)//q.denominator+1; rad=[[radius]*3 for _ in range(3)]\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/coupled-flight-validation/successors/finite-sensor-heat-v1/audit.py\", line 36, in <listcomp>\n    mid=[[int((v*S).numerator//(v*S).denominator) for v in row] for row in total]; q=tail*S; radius=(q.numerator+q.denominator-1)//q.denominator+1; rad=[[radius]*3 for _ in range(3)]\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/coupled-flight-validation/successors/finite-sensor-heat-v1/audit.py\", line 36, in <listcomp>\n    mid=[[int((v*S).numerator//(v*S).denominator) for v in row] for row in total]; q=tail*S; radius=(q.numerator+q.denominator-1)//q.denominator+1; rad=[[radius]*3 for _ in range(3)]\n              ^^^^^^^^^^^^^^^\nAttributeError: 'float' object has no attribute 'numerator'\n\n----------------------------------------------------------------------\nRan 3 tests in 0.031s\n\nFAILED (errors=1)\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/coupled-flight-validation/successors/long-horizon-thermal-v1/tests"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 1,
+          "stderr": ".E.\n======================================================================\nERROR: test_directed_step_against_signed_method (test_long_horizon.LongHorizonTests.test_directed_step_against_signed_method)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"{workspace}/coupled-flight-validation/successors/long-horizon-thermal-v1/tests/test_long_horizon.py\", line 23, in test_directed_step_against_signed_method\n    a,b = verify.independent_response(TEST_MODEL,t,96,16)[-1]\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/coupled-flight-validation/successors/finite-sensor-heat-v1/audit.py\", line 36, in independent_response\n    mid=[[int((v*S).numerator//(v*S).denominator) for v in row] for row in total]; q=tail*S; radius=(q.numerator+q.denominator-1)//q.denominator+1; rad=[[radius]*3 for _ in range(3)]\n              ^^^^^^^^^^^^^^^\nAttributeError: 'float' object has no attribute 'numerator'\n\n----------------------------------------------------------------------\nRan 3 tests in 0.032s\n\nFAILED (errors=1)\n",
+          "stdout": ""
+        }
+      ],
+      "status": "FAIL"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/long-horizon-thermal-first.json",
+    "original_sha256": "bcac400ffe75eca73757734ba310465292ea7a7419e7ba410359549bdcfa15a0",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/coupled-flight-validation/successors/long-horizon-thermal-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "9231b523af761d47b761a600eba5a130f2058a37e0a8054009a60202619f150b"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"adjacent_integer_brackets\": 1328, \"alternatives\": 2656, \"bath_duration_brackets\": 1328, \"budget_decisions\": 5312, \"cards\": 1328, \"status_by_budget_and_direction\": {\"1/10000000|Cc|AMBIGUOUS_AT_EVERY_HORIZON\": 443, \"1/10000000|Cc|SEPARATION_EXISTS_AT_FINITE_HORIZON\": 528, \"1/10000000|Cc|UNRESOLVED\": 357, \"1/10000000|h|SEPARATION_EXISTS_AT_FINITE_HORIZON\": 1328, \"1/10000|Cc|AMBIGUOUS_AT_EVERY_HORIZON\": 1328, \"1/10000|h|AMBIGUOUS_AT_EVERY_HORIZON\": 1328}}, \"scientific_sha256\": {\"audit\": \"f537ad0d3c081c97e35a8c7d8625ff061c29942682e9fa6c5f2e9abfa89000ec\", \"study\": \"5cfc7df391d279b3c103fb5ccf615845cb4cdc1d372028395aaf832faff51c35\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/long-horizon-thermal-native.json",
+    "original_sha256": "c3351b691a59b5a50a91bff64b5c654ee6bae9ead49f65b8f2dd7954b0017ae2",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "...............\n----------------------------------------------------------------------\nRan 15 tests in 0.047s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "...............\n----------------------------------------------------------------------\nRan 15 tests in 0.040s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "pilot"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "replay pilot 84 slots\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "main"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "replay main 672 slots\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "pilot",
+            "--check"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "pilot {'scheduled': 84, 'attempted': 84, 'valid': 84, 'failed': 0, 'unattempted': 0} refinement 0.00018953313624291862\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "main",
+            "--check"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "main {'scheduled': 672, 'attempted': 672, 'valid': 672, 'failed': 0, 'unattempted': 0} refinement 0.00019085578347709093\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/export.py",
+            "--check"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "FND-01 envelopes reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"analytic\": {\n    \"electrical_balance_relative\": 4.7369515717340015e-17,\n    \"motion_exact_relative\": 1.5925957870484953e-15,\n    \"RC_exact_relative\": 1.8803472454075184e-15,\n    \"maximum_relative_error\": 1.8803472454075184e-15,\n    \"threshold\": 0.001,\n    \"frame_roundtrip\": \"PASS\",\n    \"mass_balance\": \"fixed mass, no mass flow\"\n  },\n  \"pilot\": {\n    \"scenarios\": 28,\n    \"slots\": 84,\n    \"independent_world_blocks\": 1,\n    \"Decimal_intervals\": 720,\n    \"maximum_normalized_balance_residual\": 7.962660511169392e-14,\n    \"dispositions\": {\n      \"indeterminate\": 26,\n      \"passed\": 31,\n      \"failed\": 6\n    },\n    \"physical_validation\": false,\n    \"maximum_primary_refinement_relative\": 0.00018953313624291862,\n    \"maximum_cross_code_energy_relative\": 3.115129131345828e-07\n  },\n  \"main\": {\n    \"scenarios\": 224,\n    \"slots\": 672,\n    \"independent_world_blocks\": 8,\n    \"Decimal_intervals\": 720,\n    \"maximum_normalized_balance_residual\": 8.684159034033836e-14,\n    \"dispositions\": {\n      \"indeterminate\": 27,\n      \"passed\": 30,\n      \"failed\": 6\n    },\n    \"physical_validation\": false,\n    \"maximum_primary_refinement_relative\": 0.00019085578347709093,\n    \"maximum_cross_code_energy_relative\": 3.1036599524919675e-07\n  },\n  \"pilot_main_disjoint\": true,\n  \"physical_validation\": false\n}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"envelopes\": 12,\n  \"linked_bundle\": \"PASS\",\n  \"typed_domain_imports\": 3,\n  \"tamper_rejections\": 3,\n  \"fresh_installation\": false\n}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/long-horizon-thermal-python311.json",
+    "original_sha256": "60c6fe3780b4bab120965b182c4ace620bf0239f7f4e06f9074cccbd2370b56b",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/coupled-flight-validation/successors/long-horizon-thermal-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "9231b523af761d47b761a600eba5a130f2058a37e0a8054009a60202619f150b"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"adjacent_integer_brackets\": 1328, \"alternatives\": 2656, \"bath_duration_brackets\": 1328, \"budget_decisions\": 5312, \"cards\": 1328, \"status_by_budget_and_direction\": {\"1/10000000|Cc|AMBIGUOUS_AT_EVERY_HORIZON\": 443, \"1/10000000|Cc|SEPARATION_EXISTS_AT_FINITE_HORIZON\": 528, \"1/10000000|Cc|UNRESOLVED\": 357, \"1/10000000|h|SEPARATION_EXISTS_AT_FINITE_HORIZON\": 1328, \"1/10000|Cc|AMBIGUOUS_AT_EVERY_HORIZON\": 1328, \"1/10000|h|AMBIGUOUS_AT_EVERY_HORIZON\": 1328}}, \"scientific_sha256\": {\"audit\": \"f537ad0d3c081c97e35a8c7d8625ff061c29942682e9fa6c5f2e9abfa89000ec\", \"study\": \"5cfc7df391d279b3c103fb5ccf615845cb4cdc1d372028395aaf832faff51c35\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/long-horizon-thermal-python312.json",
+    "original_sha256": "2deb1fdeb1f5c0e5c1dc1f743a5f42df2f0c2136d20231268bd4939bc41b2692",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/coupled-flight-validation/successors/long-horizon-thermal-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "9231b523af761d47b761a600eba5a130f2058a37e0a8054009a60202619f150b"
+          ],
+          "cwd": "coupled-flight-validation",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"adjacent_integer_brackets\": 1328, \"alternatives\": 2656, \"bath_duration_brackets\": 1328, \"budget_decisions\": 5312, \"cards\": 1328, \"status_by_budget_and_direction\": {\"1/10000000|Cc|AMBIGUOUS_AT_EVERY_HORIZON\": 443, \"1/10000000|Cc|SEPARATION_EXISTS_AT_FINITE_HORIZON\": 528, \"1/10000000|Cc|UNRESOLVED\": 357, \"1/10000000|h|SEPARATION_EXISTS_AT_FINITE_HORIZON\": 1328, \"1/10000|Cc|AMBIGUOUS_AT_EVERY_HORIZON\": 1328, \"1/10000|h|AMBIGUOUS_AT_EVERY_HORIZON\": 1328}}, \"scientific_sha256\": {\"audit\": \"f537ad0d3c081c97e35a8c7d8625ff061c29942682e9fa6c5f2e9abfa89000ec\", \"study\": \"5cfc7df391d279b3c103fb5ccf615845cb4cdc1d372028395aaf832faff51c35\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  }
+]
