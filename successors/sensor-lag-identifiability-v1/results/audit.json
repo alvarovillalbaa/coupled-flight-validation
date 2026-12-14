@@ -1,0 +1,58 @@
+{
+  "cases": [
+    {
+      "distinct_parameter_triples": 6,
+      "duplicate_slots": 0,
+      "id": "separated",
+      "known_tau_counts": {
+        "10": 2,
+        "100": 2,
+        "1000": 2
+      },
+      "negative_slots": 0
+    },
+    {
+      "distinct_parameter_triples": 4,
+      "duplicate_slots": 0,
+      "id": "partly_close",
+      "known_tau_counts": {
+        "1000": 2,
+        "500": 2
+      },
+      "negative_slots": 2
+    },
+    {
+      "distinct_parameter_triples": 2,
+      "duplicate_slots": 2,
+      "id": "repeated",
+      "known_tau_counts": {
+        "1000": 2
+      },
+      "negative_slots": 2
+    }
+  ],
+  "counts": {
+    "Decimal100_energy_comparisons": 216,
+    "Decimal100_temperature_comparisons": 4212,
+    "compatible_slots": 14,
+    "distinct_parameter_triples": 12,
+    "duplicate_slots": 2,
+    "exact_forward_or_inverse_identity_groups": 42,
+    "inverse_slots": 18,
+    "negative_slots": 4,
+    "sqrt_enclosure_predicates": 42,
+    "trajectory_solves": 108
+  },
+  "freeze_sha256": "82099a516a7a664d9e92373da534c53becbb35dff5c45ddf0868ddb86b940dcc",
+  "maximum_all_step_temperature_error_K": "1.33142433166232016965906689024866325590903486240364909125735587717983892045119247906766566180E-7",
+  "maximum_fine_energy_relative_error": "5.767448617325204729233329570965412483072486380135232651722165509509118386037027524195427777777777778E-14",
+  "maximum_fine_temperature_error_K": "5.04071982963800629178615368307335112387861240364909125735587717983892045119247906766566180E-10",
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "primary_modules_imported": false,
+  "shared_written_topology": true,
+  "status": "PASS",
+  "study_sha256": "9965a7b5743ab89b65501ec9d3216424966c7e58deed1ec99f06110c08f201c5",
+  "version": "ae06/sensor-lag-identifiability/1.0.0"
+}

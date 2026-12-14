@@ -1,0 +1,2263 @@
+{
+  "attempted_cases": 7,
+  "baseline_frozen_bindings_verified": 23,
+  "conditional_dispositions": {
+    "indeterminate": 5,
+    "passed": 2
+  },
+  "flight_authority": "none",
+  "independent_holdout": false,
+  "legacy_authored_counterexample": {
+    "interpretation": "Retained defect demonstration; the legacy true flag is not physical evidence",
+    "known_compatible_offset_s": 2.0,
+    "known_offset_evaluation_rmse_m": 0.0,
+    "legacy_bug_output": {
+      "alignment_uncertainty_s": 0.5,
+      "campaign_id": "authored-evaluation",
+      "discrepancies_m": [
+        2.0,
+        2.0
+      ],
+      "disposition": "failed",
+      "error_interval_m": [
+        1.5,
+        2.5
+      ],
+      "evidence_class": "synthetic_fixture",
+      "measurement_uncertainty_m": 0,
+      "offset_s": 0,
+      "physical_validation": false,
+      "rmse_m": 2.0
+    },
+    "legacy_false_physical_validation_promotion": true,
+    "measurement_values_are_authored": true
+  },
+  "new_measurements": 0,
+  "physical_validation": false,
+  "protocol_id": "ae06-bounded-observation-v2-exploratory-correctness",
+  "rows": [
+    {
+      "case": "flat_ambiguous",
+      "request": {
+        "evaluation_observation": {
+          "campaign_id": "T2-evaluation",
+          "clock": "measurement",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-evaluation-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-evaluation-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "samples": [
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 8.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 1.0
+            },
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 9.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 2.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "uncertainty_semantics": "simultaneous_absolute_bounds",
+          "unit": "m"
+        },
+        "evaluation_prediction": {
+          "campaign_id": "T2-evaluation",
+          "clock": "reference",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-evaluation-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-evaluation-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "reconstruction": "piecewise_linear",
+          "samples": [
+            {
+              "time_s": 0.0,
+              "value_m": 0.0
+            },
+            {
+              "time_s": 5.0,
+              "value_m": 0.0
+            },
+            {
+              "time_s": 6.0,
+              "value_m": 1.0
+            },
+            {
+              "time_s": 7.0,
+              "value_m": 2.0
+            },
+            {
+              "time_s": 8.0,
+              "value_m": 3.0
+            },
+            {
+              "time_s": 9.0,
+              "value_m": 4.0
+            },
+            {
+              "time_s": 10.0,
+              "value_m": 5.0
+            },
+            {
+              "time_s": 11.0,
+              "value_m": 6.0
+            },
+            {
+              "time_s": 12.0,
+              "value_m": 7.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "unit": "m"
+        },
+        "protocol": {
+          "allowed_rmse_m": 0.3,
+          "analysis_class": "exploratory",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "evaluation_campaign_id": "T2-evaluation",
+          "evaluation_sample_times_s": [
+            8.0,
+            9.0
+          ],
+          "minimum_evaluation_coverage_fraction": 1.0,
+          "minimum_sync_coverage_fraction": 1.0,
+          "model_calibration_campaign_ids": [],
+          "offset_domain_s": [
+            0.0,
+            2.0
+          ],
+          "offset_transport": "constant_offset_between_registered_campaigns",
+          "protocol_id": "T2-flat-sync-v2",
+          "registration_reference": "Authored correctness counterexample after legacy outcomes",
+          "schema": "ae06-bounded-observation-protocol-v2",
+          "synchronization_campaign_id": "T2-sync",
+          "synchronization_reference_error_semantics": "included_in_sample_value_bounds",
+          "synchronization_sample_times_s": [
+            2.5,
+            3.0
+          ],
+          "threshold_basis": "0.3 m arithmetic comparison only; no aircraft accuracy claim"
+        },
+        "request_id": "ae06-diagnostic-flat_ambiguous",
+        "schema": "ae06-bounded-observation-request-v2",
+        "synchronization_observation": {
+          "campaign_id": "T2-sync",
+          "clock": "measurement",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-sync-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-sync-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "samples": [
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 2.5,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 0.0
+            },
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 3.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 0.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "uncertainty_semantics": "simultaneous_absolute_bounds",
+          "unit": "m"
+        },
+        "synchronization_prediction": {
+          "campaign_id": "T2-sync",
+          "clock": "reference",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-sync-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-sync-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "reconstruction": "piecewise_linear",
+          "samples": [
+            {
+              "time_s": 0.0,
+              "value_m": 0.0
+            },
+            {
+              "time_s": 5.0,
+              "value_m": 0.0
+            },
+            {
+              "time_s": 6.0,
+              "value_m": 1.0
+            },
+            {
+              "time_s": 7.0,
+              "value_m": 2.0
+            },
+            {
+              "time_s": 8.0,
+              "value_m": 3.0
+            },
+            {
+              "time_s": 9.0,
+              "value_m": 4.0
+            },
+            {
+              "time_s": 10.0,
+              "value_m": 5.0
+            },
+            {
+              "time_s": 11.0,
+              "value_m": 6.0
+            },
+            {
+              "time_s": 12.0,
+              "value_m": 7.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "unit": "m"
+        }
+      },
+      "result": {
+        "alignment_status": "compatible_under_declared_bounds",
+        "allowed_rmse_m": 0.3,
+        "calculation_sha256": "715ffa6d2280fe0b8ff759e4445e87c2b3f5a106d1a016df23166134cde7381e",
+        "conditional_numeric_disposition": "indeterminate",
+        "empirical_acceptance": "not_established",
+        "evaluation_coverage_fraction": 1.0,
+        "flight_authority": "none",
+        "implementation_sha256": "11c291c4edbc599c7088c4632acae45c6e79fbd9822a25bb7213312d768be493",
+        "input_sha256": {
+          "evaluation_observation": "1fb4d6cd23a7fbdd4276948e09e18e7ef7870adc7896d371b2dde90735f59596",
+          "evaluation_prediction": "7fe932593a08ea99e041e90140e3b6bf74ce1b057f6da64dc41405831381dfa8",
+          "protocol": "65c3d1319c0605760ff7efe99b431cbcef6d9732fc6d247051385a70f5441507",
+          "synchronization_observation": "e3b655ee9875b158e374cd54182c4a2e8d4bd81c332cc435824fc132475afaf6",
+          "synchronization_prediction": "640ebfba54a845526d6181a66b84f10985d63b78c25934b077acf1820d8d6a12"
+        },
+        "limits": [
+          "Clock relationship and reference-error bounds are caller declarations, not verified calibration.",
+          "Constant offset transport excludes unmodeled clock drift and campaign-dependent resets.",
+          "Sync reference model/interpolation error must be included in the declared value bounds.",
+          "Evaluation ranges ignore shared-offset correlation conservatively; they are not an exact attainable RMSE set.",
+          "Registered point samples are not independent physical replicates or a time-integrated tracking score.",
+          "No physical validation follows from changing a supplied evidence label."
+        ],
+        "metric_scope": "paired_registered_evaluation_points_only",
+        "model_version": "ae06-bounded-observation/2.0.0",
+        "numeric_padding": {
+          "qualification": "binary64 padding; not machine-verified interval arithmetic",
+          "time_s": 1e-09,
+          "value_m": 1e-08
+        },
+        "offset_intervals_s": [
+          [
+            0.0,
+            2.0
+          ]
+        ],
+        "paired_evaluation_samples": 2,
+        "physical_validation": false,
+        "protocol_id": "T2-flat-sync-v2",
+        "provenance_rights_campaign_independence_and_registration_verified": false,
+        "request_id": "ae06-diagnostic-flat_ambiguous",
+        "rmse_enclosure_m": [
+          0.0,
+          2.000000010000001
+        ],
+        "rows": [
+          {
+            "observation": {
+              "quality": "good",
+              "reason": "",
+              "time_s": 8.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 1.0
+            },
+            "paired": true,
+            "reason": null,
+            "reference_time_windows_s": [
+              [
+                6.0,
+                8.0
+              ]
+            ],
+            "residual_enclosure_m": [
+              -1e-08,
+              2.0000000100000004
+            ],
+            "time_s": 8.0
+          },
+          {
+            "observation": {
+              "quality": "good",
+              "reason": "",
+              "time_s": 9.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 2.0
+            },
+            "paired": true,
+            "reason": null,
+            "reference_time_windows_s": [
+              [
+                7.0,
+                9.0
+              ]
+            ],
+            "residual_enclosure_m": [
+              -1e-08,
+              2.0000000100000004
+            ],
+            "time_s": 9.0
+          }
+        ],
+        "scheduled_evaluation_samples": 2,
+        "scheduled_grid_rmse_assessment": "same_as_paired_grid",
+        "scheduled_synchronization_samples": 2,
+        "schema": "ae06-bounded-observation-result-v2",
+        "synchronization_coverage_fraction": 1.0,
+        "synchronization_rows": [
+          {
+            "compatible_offset_intervals_s": [
+              [
+                -2.500000011,
+                2.500000001
+              ]
+            ],
+            "time_s": 2.5,
+            "used": true
+          },
+          {
+            "compatible_offset_intervals_s": [
+              [
+                -2.000000011,
+                3.000000001
+              ]
+            ],
+            "time_s": 3.0,
+            "used": true
+          }
+        ],
+        "uncertainty_semantics": "Conservative enclosure of shared-offset unweighted point RMSE; no independence or probability claim",
+        "unpaired_registered_evaluation_samples": 0,
+        "used_synchronization_samples": 2
+      }
+    },
+    {
+      "case": "identified_ramp",
+      "request": {
+        "evaluation_observation": {
+          "campaign_id": "T2-evaluation",
+          "clock": "measurement",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-evaluation-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-evaluation-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "samples": [
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 6.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 5.0
+            },
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 8.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 7.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "uncertainty_semantics": "simultaneous_absolute_bounds",
+          "unit": "m"
+        },
+        "evaluation_prediction": {
+          "campaign_id": "T2-evaluation",
+          "clock": "reference",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-evaluation-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-evaluation-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "reconstruction": "piecewise_linear",
+          "samples": [
+            {
+              "time_s": -10.0,
+              "value_m": -10.0
+            },
+            {
+              "time_s": 20.0,
+              "value_m": 20.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "unit": "m"
+        },
+        "protocol": {
+          "allowed_rmse_m": 0.3,
+          "analysis_class": "exploratory",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "evaluation_campaign_id": "T2-evaluation",
+          "evaluation_sample_times_s": [
+            6.0,
+            8.0
+          ],
+          "minimum_evaluation_coverage_fraction": 1.0,
+          "minimum_sync_coverage_fraction": 1.0,
+          "model_calibration_campaign_ids": [],
+          "offset_domain_s": [
+            0.0,
+            2.0
+          ],
+          "offset_transport": "constant_offset_between_registered_campaigns",
+          "protocol_id": "T2-flat-sync-v2",
+          "registration_reference": "Authored correctness counterexample after legacy outcomes",
+          "schema": "ae06-bounded-observation-protocol-v2",
+          "synchronization_campaign_id": "T2-sync",
+          "synchronization_reference_error_semantics": "included_in_sample_value_bounds",
+          "synchronization_sample_times_s": [
+            2.0,
+            4.0
+          ],
+          "threshold_basis": "0.3 m arithmetic comparison only; no aircraft accuracy claim"
+        },
+        "request_id": "ae06-diagnostic-identified_ramp",
+        "schema": "ae06-bounded-observation-request-v2",
+        "synchronization_observation": {
+          "campaign_id": "T2-sync",
+          "clock": "measurement",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-sync-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-sync-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "samples": [
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 2.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 1.0
+            },
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 4.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 3.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "uncertainty_semantics": "simultaneous_absolute_bounds",
+          "unit": "m"
+        },
+        "synchronization_prediction": {
+          "campaign_id": "T2-sync",
+          "clock": "reference",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-sync-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-sync-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "reconstruction": "piecewise_linear",
+          "samples": [
+            {
+              "time_s": -10.0,
+              "value_m": -10.0
+            },
+            {
+              "time_s": 20.0,
+              "value_m": 20.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "unit": "m"
+        }
+      },
+      "result": {
+        "alignment_status": "compatible_under_declared_bounds",
+        "allowed_rmse_m": 0.3,
+        "calculation_sha256": "7552b32f1d0ab22b27009ab82536e98e2a084bf68fef2cc901235bd179138b2a",
+        "conditional_numeric_disposition": "passed",
+        "empirical_acceptance": "not_established",
+        "evaluation_coverage_fraction": 1.0,
+        "flight_authority": "none",
+        "implementation_sha256": "11c291c4edbc599c7088c4632acae45c6e79fbd9822a25bb7213312d768be493",
+        "input_sha256": {
+          "evaluation_observation": "b57bd694ce2886471e69633e7128472c7ff0397678c2ea0e81021c6141fedd1b",
+          "evaluation_prediction": "e85d1797128b421547663f27398dad5a85c491ec937a39bee6a9cc1d729323d5",
+          "protocol": "02bb0f95fbdd3ffda65a72e98cc197f50eaec94aaf84e34370dc13e306d1fd73",
+          "synchronization_observation": "009a85ded6aa9940b8cb958e4f79d68d4a57143fa76184f9cf3e4917019f565c",
+          "synchronization_prediction": "c9f7480dc1dc8b50f2cca55dbad46db0f0f70106b6d7f33f5e16be619f39525d"
+        },
+        "limits": [
+          "Clock relationship and reference-error bounds are caller declarations, not verified calibration.",
+          "Constant offset transport excludes unmodeled clock drift and campaign-dependent resets.",
+          "Sync reference model/interpolation error must be included in the declared value bounds.",
+          "Evaluation ranges ignore shared-offset correlation conservatively; they are not an exact attainable RMSE set.",
+          "Registered point samples are not independent physical replicates or a time-integrated tracking score.",
+          "No physical validation follows from changing a supplied evidence label."
+        ],
+        "metric_scope": "paired_registered_evaluation_points_only",
+        "model_version": "ae06-bounded-observation/2.0.0",
+        "numeric_padding": {
+          "qualification": "binary64 padding; not machine-verified interval arithmetic",
+          "time_s": 1e-09,
+          "value_m": 1e-08
+        },
+        "offset_intervals_s": [
+          [
+            0.9999999889999992,
+            1.000000011000001
+          ]
+        ],
+        "paired_evaluation_samples": 2,
+        "physical_validation": false,
+        "protocol_id": "T2-flat-sync-v2",
+        "provenance_rights_campaign_independence_and_registration_verified": false,
+        "request_id": "ae06-diagnostic-identified_ramp",
+        "rmse_enclosure_m": [
+          0.0,
+          2.1000000910144085e-08
+        ],
+        "rows": [
+          {
+            "observation": {
+              "quality": "good",
+              "reason": "",
+              "time_s": 6.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 5.0
+            },
+            "paired": true,
+            "reason": null,
+            "reference_time_windows_s": [
+              [
+                4.999999988999999,
+                5.000000011000001
+              ]
+            ],
+            "residual_enclosure_m": [
+              -2.100000091014408e-08,
+              2.100000079912178e-08
+            ],
+            "time_s": 6.0
+          },
+          {
+            "observation": {
+              "quality": "good",
+              "reason": "",
+              "time_s": 8.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 7.0
+            },
+            "paired": true,
+            "reason": null,
+            "reference_time_windows_s": [
+              [
+                6.999999988999999,
+                7.000000011000001
+              ]
+            ],
+            "residual_enclosure_m": [
+              -2.100000091014408e-08,
+              2.100000079912178e-08
+            ],
+            "time_s": 8.0
+          }
+        ],
+        "scheduled_evaluation_samples": 2,
+        "scheduled_grid_rmse_assessment": "same_as_paired_grid",
+        "scheduled_synchronization_samples": 2,
+        "schema": "ae06-bounded-observation-result-v2",
+        "synchronization_coverage_fraction": 1.0,
+        "synchronization_rows": [
+          {
+            "compatible_offset_intervals_s": [
+              [
+                0.9999999889999992,
+                1.000000011000001
+              ]
+            ],
+            "time_s": 2.0,
+            "used": true
+          },
+          {
+            "compatible_offset_intervals_s": [
+              [
+                0.9999999889999992,
+                1.000000011000001
+              ]
+            ],
+            "time_s": 4.0,
+            "used": true
+          }
+        ],
+        "uncertainty_semantics": "Conservative enclosure of shared-offset unweighted point RMSE; no independence or probability claim",
+        "unpaired_registered_evaluation_samples": 0,
+        "used_synchronization_samples": 2
+      }
+    },
+    {
+      "case": "disconnected_offsets",
+      "request": {
+        "evaluation_observation": {
+          "campaign_id": "T2-evaluation",
+          "clock": "measurement",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-evaluation-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-evaluation-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "samples": [
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 8.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 1.0
+            },
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 9.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 2.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "uncertainty_semantics": "simultaneous_absolute_bounds",
+          "unit": "m"
+        },
+        "evaluation_prediction": {
+          "campaign_id": "T2-evaluation",
+          "clock": "reference",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-evaluation-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-evaluation-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "reconstruction": "piecewise_linear",
+          "samples": [
+            {
+              "time_s": 0.0,
+              "value_m": 0.0
+            },
+            {
+              "time_s": 5.0,
+              "value_m": 0.0
+            },
+            {
+              "time_s": 6.0,
+              "value_m": 1.0
+            },
+            {
+              "time_s": 7.0,
+              "value_m": 2.0
+            },
+            {
+              "time_s": 8.0,
+              "value_m": 3.0
+            },
+            {
+              "time_s": 9.0,
+              "value_m": 4.0
+            },
+            {
+              "time_s": 10.0,
+              "value_m": 5.0
+            },
+            {
+              "time_s": 11.0,
+              "value_m": 6.0
+            },
+            {
+              "time_s": 12.0,
+              "value_m": 7.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "unit": "m"
+        },
+        "protocol": {
+          "allowed_rmse_m": 0.3,
+          "analysis_class": "exploratory",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "evaluation_campaign_id": "T2-evaluation",
+          "evaluation_sample_times_s": [
+            8.0,
+            9.0
+          ],
+          "minimum_evaluation_coverage_fraction": 1.0,
+          "minimum_sync_coverage_fraction": 1.0,
+          "model_calibration_campaign_ids": [],
+          "offset_domain_s": [
+            0.0,
+            3.0
+          ],
+          "offset_transport": "constant_offset_between_registered_campaigns",
+          "protocol_id": "T2-flat-sync-v2",
+          "registration_reference": "Authored correctness counterexample after legacy outcomes",
+          "schema": "ae06-bounded-observation-protocol-v2",
+          "synchronization_campaign_id": "T2-sync",
+          "synchronization_reference_error_semantics": "included_in_sample_value_bounds",
+          "synchronization_sample_times_s": [
+            3.0,
+            3.2
+          ],
+          "threshold_basis": "0.3 m arithmetic comparison only; no aircraft accuracy claim"
+        },
+        "request_id": "ae06-diagnostic-disconnected_offsets",
+        "schema": "ae06-bounded-observation-request-v2",
+        "synchronization_observation": {
+          "campaign_id": "T2-sync",
+          "clock": "measurement",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-sync-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-sync-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "samples": [
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 3.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 0.5
+            },
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 3.2,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 0.7
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "uncertainty_semantics": "simultaneous_absolute_bounds",
+          "unit": "m"
+        },
+        "synchronization_prediction": {
+          "campaign_id": "T2-sync",
+          "clock": "reference",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-sync-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-sync-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "reconstruction": "piecewise_linear",
+          "samples": [
+            {
+              "time_s": -2.0,
+              "value_m": 0.0
+            },
+            {
+              "time_s": 0.0,
+              "value_m": 0.0
+            },
+            {
+              "time_s": 1.0,
+              "value_m": 1.0
+            },
+            {
+              "time_s": 2.0,
+              "value_m": 0.0
+            },
+            {
+              "time_s": 3.0,
+              "value_m": 1.0
+            },
+            {
+              "time_s": 4.0,
+              "value_m": 0.0
+            },
+            {
+              "time_s": 6.0,
+              "value_m": 0.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "unit": "m"
+        }
+      },
+      "result": {
+        "alignment_status": "compatible_under_declared_bounds",
+        "allowed_rmse_m": 0.3,
+        "calculation_sha256": "636317f8842c4e5b68a2811b23d9c771b0762028ae57f777655db32098e249c7",
+        "conditional_numeric_disposition": "indeterminate",
+        "empirical_acceptance": "not_established",
+        "evaluation_coverage_fraction": 1.0,
+        "flight_authority": "none",
+        "implementation_sha256": "11c291c4edbc599c7088c4632acae45c6e79fbd9822a25bb7213312d768be493",
+        "input_sha256": {
+          "evaluation_observation": "1fb4d6cd23a7fbdd4276948e09e18e7ef7870adc7896d371b2dde90735f59596",
+          "evaluation_prediction": "7fe932593a08ea99e041e90140e3b6bf74ce1b057f6da64dc41405831381dfa8",
+          "protocol": "43abff1d7ead4a92cb42333c5dab9f32d81d6386d520de7258fdee99a44e1706",
+          "synchronization_observation": "8dc2448474831954fe6822a6f277977b210244a07dca601e5fffb6fabea75398",
+          "synchronization_prediction": "d12faa2e92deded4ac67b75fd5383940dd06d494cfae9c7fdb661eea899bba6f"
+        },
+        "limits": [
+          "Clock relationship and reference-error bounds are caller declarations, not verified calibration.",
+          "Constant offset transport excludes unmodeled clock drift and campaign-dependent resets.",
+          "Sync reference model/interpolation error must be included in the declared value bounds.",
+          "Evaluation ranges ignore shared-offset correlation conservatively; they are not an exact attainable RMSE set.",
+          "Registered point samples are not independent physical replicates or a time-integrated tracking score.",
+          "No physical validation follows from changing a supplied evidence label."
+        ],
+        "metric_scope": "paired_registered_evaluation_points_only",
+        "model_version": "ae06-bounded-observation/2.0.0",
+        "numeric_padding": {
+          "qualification": "binary64 padding; not machine-verified interval arithmetic",
+          "time_s": 1e-09,
+          "value_m": 1e-08
+        },
+        "offset_intervals_s": [
+          [
+            0.49999998900000003,
+            0.5000000109999999
+          ],
+          [
+            2.499999989,
+            2.500000011
+          ]
+        ],
+        "paired_evaluation_samples": 2,
+        "physical_validation": false,
+        "protocol_id": "T2-flat-sync-v2",
+        "provenance_rights_campaign_independence_and_registration_verified": false,
+        "request_id": "ae06-diagnostic-disconnected_offsets",
+        "rmse_enclosure_m": [
+          0.0,
+          1.5000000210000004
+        ],
+        "rows": [
+          {
+            "observation": {
+              "quality": "good",
+              "reason": "",
+              "time_s": 8.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 1.0
+            },
+            "paired": true,
+            "reason": null,
+            "reference_time_windows_s": [
+              [
+                7.499999989,
+                7.500000011
+              ],
+              [
+                5.499999989,
+                5.500000011
+              ]
+            ],
+            "residual_enclosure_m": [
+              -0.5000000210000001,
+              1.5000000210000002
+            ],
+            "time_s": 8.0
+          },
+          {
+            "observation": {
+              "quality": "good",
+              "reason": "",
+              "time_s": 9.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 2.0
+            },
+            "paired": true,
+            "reason": null,
+            "reference_time_windows_s": [
+              [
+                8.499999988999999,
+                8.500000011000001
+              ],
+              [
+                6.499999989,
+                6.500000011
+              ]
+            ],
+            "residual_enclosure_m": [
+              -0.5000000210000001,
+              1.5000000210000002
+            ],
+            "time_s": 9.0
+          }
+        ],
+        "scheduled_evaluation_samples": 2,
+        "scheduled_grid_rmse_assessment": "same_as_paired_grid",
+        "scheduled_synchronization_samples": 2,
+        "schema": "ae06-bounded-observation-result-v2",
+        "synchronization_coverage_fraction": 1.0,
+        "synchronization_rows": [
+          {
+            "compatible_offset_intervals_s": [
+              [
+                -0.5000000109999999,
+                -0.49999998900000003
+              ],
+              [
+                0.49999998900000003,
+                0.5000000109999999
+              ],
+              [
+                1.499999989,
+                1.500000011
+              ],
+              [
+                2.499999989,
+                2.500000011
+              ]
+            ],
+            "time_s": 3.0,
+            "used": true
+          },
+          {
+            "compatible_offset_intervals_s": [
+              [
+                -0.10000001100000003,
+                -0.0999999889999997
+              ],
+              [
+                0.49999998900000003,
+                0.5000000110000004
+              ],
+              [
+                1.899999989,
+                1.9000000110000004
+              ],
+              [
+                2.499999989,
+                2.5000000110000005
+              ]
+            ],
+            "time_s": 3.2,
+            "used": true
+          }
+        ],
+        "uncertainty_semantics": "Conservative enclosure of shared-offset unweighted point RMSE; no independence or probability claim",
+        "unpaired_registered_evaluation_samples": 0,
+        "used_synchronization_samples": 2
+      }
+    },
+    {
+      "case": "missing_evaluation",
+      "request": {
+        "evaluation_observation": {
+          "campaign_id": "T2-evaluation",
+          "clock": "measurement",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-evaluation-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-evaluation-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "samples": [
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 6.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 5.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "uncertainty_semantics": "simultaneous_absolute_bounds",
+          "unit": "m"
+        },
+        "evaluation_prediction": {
+          "campaign_id": "T2-evaluation",
+          "clock": "reference",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-evaluation-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-evaluation-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "reconstruction": "piecewise_linear",
+          "samples": [
+            {
+              "time_s": -10.0,
+              "value_m": -10.0
+            },
+            {
+              "time_s": 20.0,
+              "value_m": 20.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "unit": "m"
+        },
+        "protocol": {
+          "allowed_rmse_m": 0.3,
+          "analysis_class": "exploratory",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "evaluation_campaign_id": "T2-evaluation",
+          "evaluation_sample_times_s": [
+            6.0,
+            8.0
+          ],
+          "minimum_evaluation_coverage_fraction": 1.0,
+          "minimum_sync_coverage_fraction": 1.0,
+          "model_calibration_campaign_ids": [],
+          "offset_domain_s": [
+            0.0,
+            2.0
+          ],
+          "offset_transport": "constant_offset_between_registered_campaigns",
+          "protocol_id": "T2-flat-sync-v2",
+          "registration_reference": "Authored correctness counterexample after legacy outcomes",
+          "schema": "ae06-bounded-observation-protocol-v2",
+          "synchronization_campaign_id": "T2-sync",
+          "synchronization_reference_error_semantics": "included_in_sample_value_bounds",
+          "synchronization_sample_times_s": [
+            2.0,
+            4.0
+          ],
+          "threshold_basis": "0.3 m arithmetic comparison only; no aircraft accuracy claim"
+        },
+        "request_id": "ae06-diagnostic-missing_evaluation",
+        "schema": "ae06-bounded-observation-request-v2",
+        "synchronization_observation": {
+          "campaign_id": "T2-sync",
+          "clock": "measurement",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-sync-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-sync-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "samples": [
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 2.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 1.0
+            },
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 4.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 3.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "uncertainty_semantics": "simultaneous_absolute_bounds",
+          "unit": "m"
+        },
+        "synchronization_prediction": {
+          "campaign_id": "T2-sync",
+          "clock": "reference",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-sync-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-sync-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "reconstruction": "piecewise_linear",
+          "samples": [
+            {
+              "time_s": -10.0,
+              "value_m": -10.0
+            },
+            {
+              "time_s": 20.0,
+              "value_m": 20.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "unit": "m"
+        }
+      },
+      "result": {
+        "alignment_status": "compatible_under_declared_bounds",
+        "allowed_rmse_m": 0.3,
+        "calculation_sha256": "86b01d462af81ec7511ba6a8fff02a33bb6d1021e086c4beb395e4d54531f0f2",
+        "conditional_numeric_disposition": "indeterminate",
+        "empirical_acceptance": "not_established",
+        "evaluation_coverage_fraction": 0.5,
+        "flight_authority": "none",
+        "implementation_sha256": "11c291c4edbc599c7088c4632acae45c6e79fbd9822a25bb7213312d768be493",
+        "input_sha256": {
+          "evaluation_observation": "cfb865b280ee09cbf14f48247e9c5d74ee55a773cc41c87af8cbfc0c21a9277d",
+          "evaluation_prediction": "e85d1797128b421547663f27398dad5a85c491ec937a39bee6a9cc1d729323d5",
+          "protocol": "02bb0f95fbdd3ffda65a72e98cc197f50eaec94aaf84e34370dc13e306d1fd73",
+          "synchronization_observation": "009a85ded6aa9940b8cb958e4f79d68d4a57143fa76184f9cf3e4917019f565c",
+          "synchronization_prediction": "c9f7480dc1dc8b50f2cca55dbad46db0f0f70106b6d7f33f5e16be619f39525d"
+        },
+        "limits": [
+          "Clock relationship and reference-error bounds are caller declarations, not verified calibration.",
+          "Constant offset transport excludes unmodeled clock drift and campaign-dependent resets.",
+          "Sync reference model/interpolation error must be included in the declared value bounds.",
+          "Evaluation ranges ignore shared-offset correlation conservatively; they are not an exact attainable RMSE set.",
+          "Registered point samples are not independent physical replicates or a time-integrated tracking score.",
+          "No physical validation follows from changing a supplied evidence label."
+        ],
+        "metric_scope": "paired_registered_evaluation_points_only",
+        "model_version": "ae06-bounded-observation/2.0.0",
+        "numeric_padding": {
+          "qualification": "binary64 padding; not machine-verified interval arithmetic",
+          "time_s": 1e-09,
+          "value_m": 1e-08
+        },
+        "offset_intervals_s": [
+          [
+            0.9999999889999992,
+            1.000000011000001
+          ]
+        ],
+        "paired_evaluation_samples": 1,
+        "physical_validation": false,
+        "protocol_id": "T2-flat-sync-v2",
+        "provenance_rights_campaign_independence_and_registration_verified": false,
+        "request_id": "ae06-diagnostic-missing_evaluation",
+        "rmse_enclosure_m": [
+          0.0,
+          2.1000000910144085e-08
+        ],
+        "rows": [
+          {
+            "observation": {
+              "quality": "good",
+              "reason": "",
+              "time_s": 6.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 5.0
+            },
+            "paired": true,
+            "reason": null,
+            "reference_time_windows_s": [
+              [
+                4.999999988999999,
+                5.000000011000001
+              ]
+            ],
+            "residual_enclosure_m": [
+              -2.100000091014408e-08,
+              2.100000079912178e-08
+            ],
+            "time_s": 6.0
+          },
+          {
+            "observation": null,
+            "paired": false,
+            "reason": "not_supplied",
+            "time_s": 8.0
+          }
+        ],
+        "scheduled_evaluation_samples": 2,
+        "scheduled_grid_rmse_assessment": "not_assessed",
+        "scheduled_synchronization_samples": 2,
+        "schema": "ae06-bounded-observation-result-v2",
+        "synchronization_coverage_fraction": 1.0,
+        "synchronization_rows": [
+          {
+            "compatible_offset_intervals_s": [
+              [
+                0.9999999889999992,
+                1.000000011000001
+              ]
+            ],
+            "time_s": 2.0,
+            "used": true
+          },
+          {
+            "compatible_offset_intervals_s": [
+              [
+                0.9999999889999992,
+                1.000000011000001
+              ]
+            ],
+            "time_s": 4.0,
+            "used": true
+          }
+        ],
+        "uncertainty_semantics": "Conservative enclosure of shared-offset unweighted point RMSE; no independence or probability claim",
+        "unpaired_registered_evaluation_samples": 1,
+        "used_synchronization_samples": 2
+      }
+    },
+    {
+      "case": "missing_synchronization",
+      "request": {
+        "evaluation_observation": {
+          "campaign_id": "T2-evaluation",
+          "clock": "measurement",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-evaluation-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-evaluation-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "samples": [
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 6.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 5.0
+            },
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 8.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 7.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "uncertainty_semantics": "simultaneous_absolute_bounds",
+          "unit": "m"
+        },
+        "evaluation_prediction": {
+          "campaign_id": "T2-evaluation",
+          "clock": "reference",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-evaluation-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-evaluation-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "reconstruction": "piecewise_linear",
+          "samples": [
+            {
+              "time_s": -10.0,
+              "value_m": -10.0
+            },
+            {
+              "time_s": 20.0,
+              "value_m": 20.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "unit": "m"
+        },
+        "protocol": {
+          "allowed_rmse_m": 0.3,
+          "analysis_class": "exploratory",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "evaluation_campaign_id": "T2-evaluation",
+          "evaluation_sample_times_s": [
+            6.0,
+            8.0
+          ],
+          "minimum_evaluation_coverage_fraction": 1.0,
+          "minimum_sync_coverage_fraction": 1.0,
+          "model_calibration_campaign_ids": [],
+          "offset_domain_s": [
+            0.0,
+            2.0
+          ],
+          "offset_transport": "constant_offset_between_registered_campaigns",
+          "protocol_id": "T2-flat-sync-v2",
+          "registration_reference": "Authored correctness counterexample after legacy outcomes",
+          "schema": "ae06-bounded-observation-protocol-v2",
+          "synchronization_campaign_id": "T2-sync",
+          "synchronization_reference_error_semantics": "included_in_sample_value_bounds",
+          "synchronization_sample_times_s": [
+            2.0,
+            4.0
+          ],
+          "threshold_basis": "0.3 m arithmetic comparison only; no aircraft accuracy claim"
+        },
+        "request_id": "ae06-diagnostic-missing_synchronization",
+        "schema": "ae06-bounded-observation-request-v2",
+        "synchronization_observation": {
+          "campaign_id": "T2-sync",
+          "clock": "measurement",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-sync-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-sync-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "samples": [],
+          "schema": "ae06-point-series-v2",
+          "uncertainty_semantics": "simultaneous_absolute_bounds",
+          "unit": "m"
+        },
+        "synchronization_prediction": {
+          "campaign_id": "T2-sync",
+          "clock": "reference",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-sync-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-sync-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "reconstruction": "piecewise_linear",
+          "samples": [
+            {
+              "time_s": -10.0,
+              "value_m": -10.0
+            },
+            {
+              "time_s": 20.0,
+              "value_m": 20.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "unit": "m"
+        }
+      },
+      "result": {
+        "alignment_status": "insufficient_coverage",
+        "allowed_rmse_m": 0.3,
+        "calculation_sha256": "d3ff53d716cbf392c69276598c6aa5d99546103dabbe45072ef3fc0ab4b229c9",
+        "conditional_numeric_disposition": "indeterminate",
+        "empirical_acceptance": "not_established",
+        "evaluation_coverage_fraction": 1.0,
+        "flight_authority": "none",
+        "implementation_sha256": "11c291c4edbc599c7088c4632acae45c6e79fbd9822a25bb7213312d768be493",
+        "input_sha256": {
+          "evaluation_observation": "b57bd694ce2886471e69633e7128472c7ff0397678c2ea0e81021c6141fedd1b",
+          "evaluation_prediction": "e85d1797128b421547663f27398dad5a85c491ec937a39bee6a9cc1d729323d5",
+          "protocol": "02bb0f95fbdd3ffda65a72e98cc197f50eaec94aaf84e34370dc13e306d1fd73",
+          "synchronization_observation": "38927c7922954b54536b0dab98844a6a79e50a003b8ee3b4989584b214a913a7",
+          "synchronization_prediction": "c9f7480dc1dc8b50f2cca55dbad46db0f0f70106b6d7f33f5e16be619f39525d"
+        },
+        "limits": [
+          "Clock relationship and reference-error bounds are caller declarations, not verified calibration.",
+          "Constant offset transport excludes unmodeled clock drift and campaign-dependent resets.",
+          "Sync reference model/interpolation error must be included in the declared value bounds.",
+          "Evaluation ranges ignore shared-offset correlation conservatively; they are not an exact attainable RMSE set.",
+          "Registered point samples are not independent physical replicates or a time-integrated tracking score.",
+          "No physical validation follows from changing a supplied evidence label."
+        ],
+        "metric_scope": "paired_registered_evaluation_points_only",
+        "model_version": "ae06-bounded-observation/2.0.0",
+        "numeric_padding": {
+          "qualification": "binary64 padding; not machine-verified interval arithmetic",
+          "time_s": 1e-09,
+          "value_m": 1e-08
+        },
+        "offset_intervals_s": [
+          [
+            0.0,
+            2.0
+          ]
+        ],
+        "paired_evaluation_samples": 2,
+        "physical_validation": false,
+        "protocol_id": "T2-flat-sync-v2",
+        "provenance_rights_campaign_independence_and_registration_verified": false,
+        "request_id": "ae06-diagnostic-missing_synchronization",
+        "rmse_enclosure_m": [
+          0.0,
+          1.0000000100000004
+        ],
+        "rows": [
+          {
+            "observation": {
+              "quality": "good",
+              "reason": "",
+              "time_s": 6.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 5.0
+            },
+            "paired": true,
+            "reason": null,
+            "reference_time_windows_s": [
+              [
+                4.0,
+                6.0
+              ]
+            ],
+            "residual_enclosure_m": [
+              -1.0000000100000002,
+              1.0000000100000002
+            ],
+            "time_s": 6.0
+          },
+          {
+            "observation": {
+              "quality": "good",
+              "reason": "",
+              "time_s": 8.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 7.0
+            },
+            "paired": true,
+            "reason": null,
+            "reference_time_windows_s": [
+              [
+                6.0,
+                8.0
+              ]
+            ],
+            "residual_enclosure_m": [
+              -1.0000000100000002,
+              1.0000000100000002
+            ],
+            "time_s": 8.0
+          }
+        ],
+        "scheduled_evaluation_samples": 2,
+        "scheduled_grid_rmse_assessment": "same_as_paired_grid",
+        "scheduled_synchronization_samples": 2,
+        "schema": "ae06-bounded-observation-result-v2",
+        "synchronization_coverage_fraction": 0.0,
+        "synchronization_rows": [
+          {
+            "reason": "not_supplied",
+            "time_s": 2.0,
+            "used": false
+          },
+          {
+            "reason": "not_supplied",
+            "time_s": 4.0,
+            "used": false
+          }
+        ],
+        "uncertainty_semantics": "Conservative enclosure of shared-offset unweighted point RMSE; no independence or probability claim",
+        "unpaired_registered_evaluation_samples": 0,
+        "used_synchronization_samples": 0
+      }
+    },
+    {
+      "case": "incompatible_synchronization",
+      "request": {
+        "evaluation_observation": {
+          "campaign_id": "T2-evaluation",
+          "clock": "measurement",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-evaluation-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-evaluation-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "samples": [
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 6.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 5.0
+            },
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 8.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 7.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "uncertainty_semantics": "simultaneous_absolute_bounds",
+          "unit": "m"
+        },
+        "evaluation_prediction": {
+          "campaign_id": "T2-evaluation",
+          "clock": "reference",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-evaluation-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-evaluation-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "reconstruction": "piecewise_linear",
+          "samples": [
+            {
+              "time_s": -10.0,
+              "value_m": -10.0
+            },
+            {
+              "time_s": 20.0,
+              "value_m": 20.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "unit": "m"
+        },
+        "protocol": {
+          "allowed_rmse_m": 0.3,
+          "analysis_class": "exploratory",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "evaluation_campaign_id": "T2-evaluation",
+          "evaluation_sample_times_s": [
+            6.0,
+            8.0
+          ],
+          "minimum_evaluation_coverage_fraction": 1.0,
+          "minimum_sync_coverage_fraction": 1.0,
+          "model_calibration_campaign_ids": [],
+          "offset_domain_s": [
+            0.0,
+            2.0
+          ],
+          "offset_transport": "constant_offset_between_registered_campaigns",
+          "protocol_id": "T2-flat-sync-v2",
+          "registration_reference": "Authored correctness counterexample after legacy outcomes",
+          "schema": "ae06-bounded-observation-protocol-v2",
+          "synchronization_campaign_id": "T2-sync",
+          "synchronization_reference_error_semantics": "included_in_sample_value_bounds",
+          "synchronization_sample_times_s": [
+            2.0,
+            4.0
+          ],
+          "threshold_basis": "0.3 m arithmetic comparison only; no aircraft accuracy claim"
+        },
+        "request_id": "ae06-diagnostic-incompatible_synchronization",
+        "schema": "ae06-bounded-observation-request-v2",
+        "synchronization_observation": {
+          "campaign_id": "T2-sync",
+          "clock": "measurement",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-sync-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-sync-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "samples": [
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 2.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 1.0
+            },
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 4.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 100.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "uncertainty_semantics": "simultaneous_absolute_bounds",
+          "unit": "m"
+        },
+        "synchronization_prediction": {
+          "campaign_id": "T2-sync",
+          "clock": "reference",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-sync-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-sync-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "reconstruction": "piecewise_linear",
+          "samples": [
+            {
+              "time_s": -10.0,
+              "value_m": -10.0
+            },
+            {
+              "time_s": 20.0,
+              "value_m": 20.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "unit": "m"
+        }
+      },
+      "result": {
+        "alignment_status": "incompatible_bounds",
+        "allowed_rmse_m": 0.3,
+        "calculation_sha256": "c49acc11bb0c60bfde995058da8b647e73fb2c1d19eae42d6e3c068c4d46c255",
+        "conditional_numeric_disposition": "indeterminate",
+        "empirical_acceptance": "not_established",
+        "evaluation_coverage_fraction": 0.0,
+        "flight_authority": "none",
+        "implementation_sha256": "11c291c4edbc599c7088c4632acae45c6e79fbd9822a25bb7213312d768be493",
+        "input_sha256": {
+          "evaluation_observation": "b57bd694ce2886471e69633e7128472c7ff0397678c2ea0e81021c6141fedd1b",
+          "evaluation_prediction": "e85d1797128b421547663f27398dad5a85c491ec937a39bee6a9cc1d729323d5",
+          "protocol": "02bb0f95fbdd3ffda65a72e98cc197f50eaec94aaf84e34370dc13e306d1fd73",
+          "synchronization_observation": "f4fd28a895dd3002b4ee0cbf480649273920cd96cc2441ba7d2a5dc9d449ec64",
+          "synchronization_prediction": "c9f7480dc1dc8b50f2cca55dbad46db0f0f70106b6d7f33f5e16be619f39525d"
+        },
+        "limits": [
+          "Clock relationship and reference-error bounds are caller declarations, not verified calibration.",
+          "Constant offset transport excludes unmodeled clock drift and campaign-dependent resets.",
+          "Sync reference model/interpolation error must be included in the declared value bounds.",
+          "Evaluation ranges ignore shared-offset correlation conservatively; they are not an exact attainable RMSE set.",
+          "Registered point samples are not independent physical replicates or a time-integrated tracking score.",
+          "No physical validation follows from changing a supplied evidence label."
+        ],
+        "metric_scope": "paired_registered_evaluation_points_only",
+        "model_version": "ae06-bounded-observation/2.0.0",
+        "numeric_padding": {
+          "qualification": "binary64 padding; not machine-verified interval arithmetic",
+          "time_s": 1e-09,
+          "value_m": 1e-08
+        },
+        "offset_intervals_s": [],
+        "paired_evaluation_samples": 0,
+        "physical_validation": false,
+        "protocol_id": "T2-flat-sync-v2",
+        "provenance_rights_campaign_independence_and_registration_verified": false,
+        "request_id": "ae06-diagnostic-incompatible_synchronization",
+        "rmse_enclosure_m": null,
+        "rows": [
+          {
+            "observation": {
+              "quality": "good",
+              "reason": "",
+              "time_s": 6.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 5.0
+            },
+            "paired": false,
+            "reason": "no_compatible_clock_offset",
+            "time_s": 6.0
+          },
+          {
+            "observation": {
+              "quality": "good",
+              "reason": "",
+              "time_s": 8.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 7.0
+            },
+            "paired": false,
+            "reason": "no_compatible_clock_offset",
+            "time_s": 8.0
+          }
+        ],
+        "scheduled_evaluation_samples": 2,
+        "scheduled_grid_rmse_assessment": "not_assessed",
+        "scheduled_synchronization_samples": 2,
+        "schema": "ae06-bounded-observation-result-v2",
+        "synchronization_coverage_fraction": 1.0,
+        "synchronization_rows": [
+          {
+            "compatible_offset_intervals_s": [
+              [
+                0.9999999889999992,
+                1.000000011000001
+              ]
+            ],
+            "time_s": 2.0,
+            "used": true
+          },
+          {
+            "compatible_offset_intervals_s": [],
+            "time_s": 4.0,
+            "used": true
+          }
+        ],
+        "uncertainty_semantics": "Conservative enclosure of shared-offset unweighted point RMSE; no independence or probability claim",
+        "unpaired_registered_evaluation_samples": 2,
+        "used_synchronization_samples": 2
+      }
+    },
+    {
+      "case": "declared_measurement_label",
+      "request": {
+        "evaluation_observation": {
+          "campaign_id": "T2-evaluation",
+          "clock": "measurement",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-evaluation-physical-system",
+          "evidence_class": "declared_measurement",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-evaluation-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "samples": [
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 6.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 5.0
+            },
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 8.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 7.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "uncertainty_semantics": "simultaneous_absolute_bounds",
+          "unit": "m"
+        },
+        "evaluation_prediction": {
+          "campaign_id": "T2-evaluation",
+          "clock": "reference",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-evaluation-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-evaluation-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "reconstruction": "piecewise_linear",
+          "samples": [
+            {
+              "time_s": -10.0,
+              "value_m": -10.0
+            },
+            {
+              "time_s": 20.0,
+              "value_m": 20.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "unit": "m"
+        },
+        "protocol": {
+          "allowed_rmse_m": 0.3,
+          "analysis_class": "exploratory",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "evaluation_campaign_id": "T2-evaluation",
+          "evaluation_sample_times_s": [
+            6.0,
+            8.0
+          ],
+          "minimum_evaluation_coverage_fraction": 1.0,
+          "minimum_sync_coverage_fraction": 1.0,
+          "model_calibration_campaign_ids": [],
+          "offset_domain_s": [
+            0.0,
+            2.0
+          ],
+          "offset_transport": "constant_offset_between_registered_campaigns",
+          "protocol_id": "T2-flat-sync-v2",
+          "registration_reference": "Authored correctness counterexample after legacy outcomes",
+          "schema": "ae06-bounded-observation-protocol-v2",
+          "synchronization_campaign_id": "T2-sync",
+          "synchronization_reference_error_semantics": "included_in_sample_value_bounds",
+          "synchronization_sample_times_s": [
+            2.0,
+            4.0
+          ],
+          "threshold_basis": "0.3 m arithmetic comparison only; no aircraft accuracy claim"
+        },
+        "request_id": "ae06-diagnostic-declared_measurement_label",
+        "schema": "ae06-bounded-observation-request-v2",
+        "synchronization_observation": {
+          "campaign_id": "T2-sync",
+          "clock": "measurement",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-sync-physical-system",
+          "evidence_class": "declared_measurement",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-sync-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "samples": [
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 2.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 1.0
+            },
+            {
+              "quality": "good",
+              "reason": "",
+              "time_s": 4.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 3.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "uncertainty_semantics": "simultaneous_absolute_bounds",
+          "unit": "m"
+        },
+        "synchronization_prediction": {
+          "campaign_id": "T2-sync",
+          "clock": "reference",
+          "clock_relationship_id": "T2-fixed-clock-pair",
+          "compared_system_id": "T2-sync-physical-system",
+          "evidence_class": "synthetic_fixture",
+          "frame": "ENU_up",
+          "frame_origin_id": "T2-sync-local-origin",
+          "provenance": {
+            "allowed_uses": [
+              "research_comparison"
+            ],
+            "calibration_reference": "Authored exact bounds; no physical calibration",
+            "rights_basis": "Owned arithmetic fixture",
+            "source": "urn:ae06:T2:bounded-clock-fixture",
+            "source_description": "Invented point samples; no instrument",
+            "version": "1"
+          },
+          "quantity": "vertical_position",
+          "reconstruction": "piecewise_linear",
+          "samples": [
+            {
+              "time_s": -10.0,
+              "value_m": -10.0
+            },
+            {
+              "time_s": 20.0,
+              "value_m": 20.0
+            }
+          ],
+          "schema": "ae06-point-series-v2",
+          "unit": "m"
+        }
+      },
+      "result": {
+        "alignment_status": "compatible_under_declared_bounds",
+        "allowed_rmse_m": 0.3,
+        "calculation_sha256": "bfe7ce1958317bdb93ca7a31cd7320dfa9650e6d4592dacf5a192213546d075e",
+        "conditional_numeric_disposition": "passed",
+        "empirical_acceptance": "not_established",
+        "evaluation_coverage_fraction": 1.0,
+        "flight_authority": "none",
+        "implementation_sha256": "11c291c4edbc599c7088c4632acae45c6e79fbd9822a25bb7213312d768be493",
+        "input_sha256": {
+          "evaluation_observation": "d0c41e92147d33ed82db49dc375921027cb3aa34bf295c051ffe6c953fbefe39",
+          "evaluation_prediction": "e85d1797128b421547663f27398dad5a85c491ec937a39bee6a9cc1d729323d5",
+          "protocol": "02bb0f95fbdd3ffda65a72e98cc197f50eaec94aaf84e34370dc13e306d1fd73",
+          "synchronization_observation": "f00ff663e3a0901355e039fc8df6292e870d92b9f459990158a1c1fbea16bc04",
+          "synchronization_prediction": "c9f7480dc1dc8b50f2cca55dbad46db0f0f70106b6d7f33f5e16be619f39525d"
+        },
+        "limits": [
+          "Clock relationship and reference-error bounds are caller declarations, not verified calibration.",
+          "Constant offset transport excludes unmodeled clock drift and campaign-dependent resets.",
+          "Sync reference model/interpolation error must be included in the declared value bounds.",
+          "Evaluation ranges ignore shared-offset correlation conservatively; they are not an exact attainable RMSE set.",
+          "Registered point samples are not independent physical replicates or a time-integrated tracking score.",
+          "No physical validation follows from changing a supplied evidence label."
+        ],
+        "metric_scope": "paired_registered_evaluation_points_only",
+        "model_version": "ae06-bounded-observation/2.0.0",
+        "numeric_padding": {
+          "qualification": "binary64 padding; not machine-verified interval arithmetic",
+          "time_s": 1e-09,
+          "value_m": 1e-08
+        },
+        "offset_intervals_s": [
+          [
+            0.9999999889999992,
+            1.000000011000001
+          ]
+        ],
+        "paired_evaluation_samples": 2,
+        "physical_validation": false,
+        "protocol_id": "T2-flat-sync-v2",
+        "provenance_rights_campaign_independence_and_registration_verified": false,
+        "request_id": "ae06-diagnostic-declared_measurement_label",
+        "rmse_enclosure_m": [
+          0.0,
+          2.1000000910144085e-08
+        ],
+        "rows": [
+          {
+            "observation": {
+              "quality": "good",
+              "reason": "",
+              "time_s": 6.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 5.0
+            },
+            "paired": true,
+            "reason": null,
+            "reference_time_windows_s": [
+              [
+                4.999999988999999,
+                5.000000011000001
+              ]
+            ],
+            "residual_enclosure_m": [
+              -2.100000091014408e-08,
+              2.100000079912178e-08
+            ],
+            "time_s": 6.0
+          },
+          {
+            "observation": {
+              "quality": "good",
+              "reason": "",
+              "time_s": 8.0,
+              "timestamp_bound_s": 0.0,
+              "value_bound_m": 0.0,
+              "value_m": 7.0
+            },
+            "paired": true,
+            "reason": null,
+            "reference_time_windows_s": [
+              [
+                6.999999988999999,
+                7.000000011000001
+              ]
+            ],
+            "residual_enclosure_m": [
+              -2.100000091014408e-08,
+              2.100000079912178e-08
+            ],
+            "time_s": 8.0
+          }
+        ],
+        "scheduled_evaluation_samples": 2,
+        "scheduled_grid_rmse_assessment": "same_as_paired_grid",
+        "scheduled_synchronization_samples": 2,
+        "schema": "ae06-bounded-observation-result-v2",
+        "synchronization_coverage_fraction": 1.0,
+        "synchronization_rows": [
+          {
+            "compatible_offset_intervals_s": [
+              [
+                0.9999999889999992,
+                1.000000011000001
+              ]
+            ],
+            "time_s": 2.0,
+            "used": true
+          },
+          {
+            "compatible_offset_intervals_s": [
+              [
+                0.9999999889999992,
+                1.000000011000001
+              ]
+            ],
+            "time_s": 4.0,
+            "used": true
+          }
+        ],
+        "uncertainty_semantics": "Conservative enclosure of shared-offset unweighted point RMSE; no independence or probability claim",
+        "unpaired_registered_evaluation_samples": 0,
+        "used_synchronization_samples": 2
+      }
+    }
+  ],
+  "scheduled_cases": 7,
+  "source_sha256": {
+    "experiments/main-freeze.json": "22cf3d2cb789bcd104d4119d5caf84d3da479ba5140791cc1fd37af105b8c61a",
+    "successors/bounded-observation-v2/assess.py": "2a8657c13d9ecd77f1ccd7586df6edcfd3669c49a15febeb3813e45511d7da1b",
+    "successors/bounded-observation-v2/bounded_observation.py": "11c291c4edbc599c7088c4632acae45c6e79fbd9822a25bb7213312d768be493",
+    "successors/bounded-observation-v2/examples/request.json": "b9e2608b9f1affa58f8d4180aa1e32e86da096c1863355d8080e821927c642e5",
+    "successors/bounded-observation-v2/fixtures.py": "a8263e69ef832ba4103557ce47117aa3e050881eb1b1765d7ede0f56996de541",
+    "successors/bounded-observation-v2/protocol.json": "a36612bd3b41729921c72f5e466493bf5872694e9243bfba20e1e9eca44ca38f",
+    "successors/bounded-observation-v2/tests/test_bounded.py": "e68abcdee4e388b02d8658f68a3d9d12315bf3b16e78b6006927d900ea7ffe9c",
+    "successors/bounded-observation-v2/verify_source_export.py": "ed96f7b807df8ee26d14506a719e9ad59d5f0c0f239c12e982f748d4ee8effea"
+  },
+  "stage": "exploratory_correction_after_legacy_outcomes"
+}
