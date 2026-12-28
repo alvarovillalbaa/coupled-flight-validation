@@ -4,6 +4,10 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
 <!-- project-family:end -->
 
+## Field studies
+
+- [AE-06 · Does the aircraft mass result transfer?](studies/AE-06/README.md)
+
 Last updated: 2026-12-03
 
 A bounded slope from four early readings lowers the matched-condition
