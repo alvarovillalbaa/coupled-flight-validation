@@ -1,0 +1,32 @@
+{
+  "owner_files": {
+    "AGENTS.md": "55f77b31b279ca97fd5715c151aa78ac37027fb52dbf3450d1ef7c589add62c8",
+    "docs/references/model.md": "147546994985439f5a1febb8c38f7328e03a8e6bbd2ce43b5a10a9feee46df33",
+    "docs/results/2026/11-19/paired-cooling-findings.md": "7416f641c26814c1ebcac42b5cc1f99baba85dccfb00493ea713458298c56ce7",
+    "experiments/main-protocol.json": "b6a5f66ad15ef05e86dea880094dc6e595d52dd9509e799b8841bc35ace032b5",
+    "model_cards/electric-vertical-v1.json": "ebf19aa3f596f708b04f305128e4b59aed7aeed5283bc10a17f454936bb284ea",
+    "successors/paired-cooling-v1/freeze.json": "6e5a8f0fbb03546d8ff21a96d665676582908cf483a393a888abd6d53e04dc90",
+    "successors/paired-cooling-v1/inputs.json": "2c3c054e9a7532a1356653b7faa77fdaf6dded17508bf74a78293d13457c1e2f",
+    "successors/paired-cooling-v1/protocol.json": "3988f41dcebe26444fef9e22eb0ad7adf7a00119f00c942fb72cda24989d3351",
+    "successors/paired-cooling-v1/reference.md": "d24e9381de07a7e0f32fdc9f592e2b2336aa8812b941bb964fc6360842a51930",
+    "successors/paired-cooling-v1/results/audit.json": "490ff2e755baa0fe0f33202e099c3ba5f10a8a1f93b24d4797b6574b4553936d",
+    "successors/paired-cooling-v1/results/study.json": "026f1170313d3c743e220872295e2bd2385ca986604b0309070b4b28c6895ba3",
+    "successors/sensor-lag-identifiability-v1/reference.md": "e1cc3c784af4bd4f47d909afaf536cb2a3cdf15255c760414b8d2703081a19d6",
+    "successors/sensor-loading-v1/README.md": "afe8f0d2869cb44e5b6321257e3ceee7795f57c79b22e6d2b7ee41d281e99f5b",
+    "successors/sensor-loading-v1/audit.py": "4101148b2c49f617dcad4f77a48e1d867f1df87804190d529ba7cd1d2c873b16",
+    "successors/sensor-loading-v1/freeze.json": "8c22b5296cb65270db0d2f183d02f2f47d33e683850e897e70491b59508592bd",
+    "successors/sensor-loading-v1/inputs.json": "f855c20a51ae7c4d035380160f355859c391af2e28b25a3d3f2ff7feccddf8bf",
+    "successors/sensor-loading-v1/model.py": "7cf35d00a10aeb083220391b4d5d05db378866ddc0d5b01c0a4ed34f7ab5b6ba",
+    "successors/sensor-loading-v1/protocol.json": "675d622fb9729c4ee3f61e73b20265c6e45cd6098e675754a612535337cfd814",
+    "successors/sensor-loading-v1/record.py": "4f90f6aba8d38ab33b38021a01e13d635a6e6b13b8d3e82ebd83e9446eb52101",
+    "successors/sensor-loading-v1/reference.md": "a3aa12c19879f5cd3617479b72c7073193be0aabea6f4d2dd0a78c5bfffa4ec3",
+    "successors/sensor-loading-v1/results/audit.json": "1aba323064db75a3c150b9be0f520c675bd022cc167ce21194d8e34a7ad363b7",
+    "successors/sensor-loading-v1/results/study.json": "f1da7e07e8d1d44fcc6cdaf939322e27b4a2cbd55319062901ba5c2b736b8da3",
+    "successors/sensor-loading-v1/source-binding.json": "523a01390115676acc9f3e32749b59992fd9256444f55e871691ac3c6177f13e",
+    "successors/sensor-loading-v1/source-review.json": "1b89fe2c3dbabbd7e7a00a473068296f36af69ec02e02698a541149d35958d48",
+    "successors/sensor-loading-v1/study.py": "568166045b4721c5bf581878f0d05adf8500f6663eb940c08b0cc20b0b9977bd",
+    "successors/sensor-loading-v1/tests/test_loading.py": "ea639ebdf601ace0386ff990f6a5aa99f04548a3e1984b4f042c996379c4a3d6",
+    "successors/surface-identifiability-v1/protocol.json": "ac87f27a7080f09f92a8427516ea4885fdcf84ca61a450a8644938a0be7d52d4"
+  },
+  "scope": "Consume all576exposed constant-cooling source cases and their alias sets. New ideal within-test cooling steps and exact derivative readouts are authored design calculations,not observations or physical sensor identification."
+}

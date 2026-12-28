@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {
+      "canonical_worker_rows_equal_serial_frozen_functions": true,
+      "controls": 2,
+      "returncode": 0,
+      "runtime": "Python3.11",
+      "tool_session_id": 64021,
+      "workers": 2
+    },
+    {
+      "canonical_worker_rows_equal_serial_frozen_functions": true,
+      "controls": 2,
+      "returncode": 0,
+      "runtime": "Python3.12",
+      "tool_session_id": 50013,
+      "workers": 2
+    }
+  ],
+  "real_source_census_or_scientific_capture_executed": false,
+  "recorded_at": "2026-11-21T18:07:37.652315+00:00",
+  "runner_sha256": "7adc1df7215254ab1edf08dbcc5d05856126cf2860c54d2a3d3e908f8a0d0475",
+  "scientific_results_written": false,
+  "scope": "T2 invented fixtures only;complete source replay equivalence pending",
+  "script_sha256": "dfb3e99070a0a33cded319878f81df2dc71fa6d4e16e7ee2998476f4a2708f60",
+  "status": "PASS"
+}

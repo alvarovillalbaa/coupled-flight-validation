@@ -1,0 +1,22 @@
+{
+  "dns_probe_denied": true,
+  "exported_cli_equals_local_output": true,
+  "exported_file_count": 5,
+  "fresh_installation": false,
+  "gitless": true,
+  "harness_sha256": "ed96f7b807df8ee26d14506a719e9ad59d5f0c0f239c12e982f748d4ee8effea",
+  "physical_validation": false,
+  "python_version": "3.12.14",
+  "scope": "successor runtime, CLI and 18 T2 tests only; legacy source export not reissued",
+  "socket_construction_probe_denied": true,
+  "source_sha256": {
+    "assess.py": "2a8657c13d9ecd77f1ccd7586df6edcfd3669c49a15febeb3813e45511d7da1b",
+    "bounded_observation.py": "11c291c4edbc599c7088c4632acae45c6e79fbd9822a25bb7213312d768be493",
+    "examples/request.json": "b9e2608b9f1affa58f8d4180aa1e32e86da096c1863355d8080e821927c642e5",
+    "fixtures.py": "a8263e69ef832ba4103557ce47117aa3e050881eb1b1765d7ede0f56996de541",
+    "tests/test_bounded.py": "e68abcdee4e388b02d8658f68a3d9d12315bf3b16e78b6006927d900ea7ffe9c"
+  },
+  "status": "PASS",
+  "temporary_resources_removed": true,
+  "unit_test_methods": 18
+}

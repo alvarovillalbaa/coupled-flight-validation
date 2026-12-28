@@ -1,0 +1,12 @@
+{
+  "version": "ae06/balanced-heat-timing/1.0.0",
+  "parent_receipt_sha256": "0df8582f1f791d90ca9274a43d29e1d1d11c3d92176398ba01fe1ab9bb942459",
+  "source_cards": 1328,
+  "registration": "Successor registered after the inherited balance witnesses and before calculating the complete first-time matrix.",
+  "primary": "Bracket first strict terminal separation at integer seconds. For each tested horizon certify the globally optimal balanced window by directed impulse signs and a curvature bound. Keep any uncertainty at a tested time. Use a positive or negative full-peak interval of length half the horizon, with opposite power outside.",
+  "precision_goal_s": 1,
+  "window_grid_bits": 16,
+  "window_radii_grid_units": [256, 16, 1],
+  "fallback_window_steps": 30,
+  "scope": "Use the parent peak, inherited deterministic reading-error budgets and terminal zero net heat. Both upper and lower inequalities require independent numerical certification. Interprets the linear thermal model for named pairs, without physical calibration, actuator energy or joint estimation."
+}

@@ -1,0 +1,166 @@
+{
+  "study": "ae06/balanced-sensor-heat/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "c251b086e174b5d50812c867c277a2a026155a25dc589940cdd890556d0e6ca4",
+  "parent_receipt": {
+    "path": "docs/results/2026/11-25/core-capacity-peak-verification.json",
+    "sha256": "ee38de82015fa7baffba958895a32c1ac81365ba197e1f98d57f350c48d43027"
+  },
+  "primary": {
+    "source_cards": 1328,
+    "reference_peak_W": "1/1000",
+    "error_budget_results": {
+      "1/10000": {
+        "all_horizon_ambiguous": 1328,
+        "all_horizon_finite": 0,
+        "deadlines": {
+          "1200": {
+            "certified_excluded": 1328,
+            "certified_pass": 0,
+            "open": 0
+          },
+          "19200": {
+            "certified_excluded": 1328,
+            "certified_pass": 0,
+            "open": 0
+          },
+          "2400": {
+            "certified_excluded": 1328,
+            "certified_pass": 0,
+            "open": 0
+          },
+          "300": {
+            "certified_excluded": 1328,
+            "certified_pass": 0,
+            "open": 0
+          },
+          "4800": {
+            "certified_excluded": 1328,
+            "certified_pass": 0,
+            "open": 0
+          },
+          "600": {
+            "certified_excluded": 1328,
+            "certified_pass": 0,
+            "open": 0
+          },
+          "9600": {
+            "certified_excluded": 1328,
+            "certified_pass": 0,
+            "open": 0
+          }
+        },
+        "finite_upper_witnesses": 0,
+        "without_wait": 0
+      },
+      "1/10000000": {
+        "all_horizon_ambiguous": 553,
+        "all_horizon_finite": 775,
+        "deadlines": {
+          "1200": {
+            "certified_excluded": 717,
+            "certified_pass": 295,
+            "open": 316
+          },
+          "19200": {
+            "certified_excluded": 553,
+            "certified_pass": 775,
+            "open": 0
+          },
+          "2400": {
+            "certified_excluded": 575,
+            "certified_pass": 617,
+            "open": 136
+          },
+          "300": {
+            "certified_excluded": 1209,
+            "certified_pass": 0,
+            "open": 119
+          },
+          "4800": {
+            "certified_excluded": 553,
+            "certified_pass": 688,
+            "open": 87
+          },
+          "600": {
+            "certified_excluded": 939,
+            "certified_pass": 9,
+            "open": 380
+          },
+          "9600": {
+            "certified_excluded": 553,
+            "certified_pass": 762,
+            "open": 13
+          }
+        },
+        "finite_upper_witnesses": 775,
+        "without_wait": 261
+      }
+    },
+    "balanced_witness_time_range_s": [
+      "1045/2",
+      "25627/2"
+    ],
+    "absolute_port_heat_range_J": [
+      "71/250",
+      "2661/400"
+    ],
+    "balanced_net_port_heat_J": "0"
+  },
+  "checks": {
+    "native_unit_tests": 15,
+    "focused_fixtures_per_isolated_runtime": 3,
+    "native_analytic_maximum_relative_error": 1.8803472454075184e-15,
+    "native_pilot_and_main_replay_slots": [
+      84,
+      672
+    ],
+    "native_analysis_and_interchange_reproduced": true,
+    "native_contract_envelopes": 12,
+    "native_typed_domain_imports": 3,
+    "native_contract_tamper_refusals": 3,
+    "independent_audit": {
+      "all_horizon_cases_checked": 2656,
+      "balanced_witnesses_checked": 775,
+      "deadline_classifications_checked": 18592,
+      "status": "PASS",
+      "study_sha256": "d792cc30b32d05ac4c6d1c90f92d04c41a933f12d171d9491af4d2e1b84ae2bc"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 596,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 53079383,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "changed first attempt",
+        "changed parent outcome",
+        "nonzero net heat"
+      ]
+    }
+  },
+  "evidence_boundary": "Terminal pair separation in the authored passive thermal network with strict heat balance at the measurement time. Earliest feasible balanced durations, physical sensor calibration, actual actuator energy and joint parameter recovery remain unverified.",
+  "files_sha256": {
+    "successors/balanced-sensor-heat-v1/freeze.json": "c251b086e174b5d50812c867c277a2a026155a25dc589940cdd890556d0e6ca4",
+    "successors/balanced-sensor-heat-v1/results/first-attempt.json": "a67c75429a2e455cc86c82bff51086d312d2bb7a79d0ee354f47d6181330bd0c",
+    "successors/balanced-sensor-heat-v1/results/study.json": "d792cc30b32d05ac4c6d1c90f92d04c41a933f12d171d9491af4d2e1b84ae2bc",
+    "successors/balanced-sensor-heat-v1/results/audit.json": "a42252c6ef3b20cd39c4cdf3eb8c9af8a07d14539efc9d9d41d5f41e25f0b1e3",
+    "successors/balanced-sensor-heat-v1/results/export-manifest.json": "874e652d8ae778c51abc9e543a902e5f28592e1c5c98d6c25ee785300aa916e9",
+    "docs/results/2026/11-27/balanced-sensor-heat-findings.md": "62632f2769457434ab7c874e8a9988f0005027fb71f1d56759b1c2f02942e043"
+  }
+}

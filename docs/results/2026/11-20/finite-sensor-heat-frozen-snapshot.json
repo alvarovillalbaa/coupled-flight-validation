@@ -1,0 +1,70 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 1591,
+      "mtime_ns": "1795189060803765594",
+      "sha256": "ae4ef01f89bf3444c27b878769b9e21c8c17cfc8906d3792a21cae404d0a38fd"
+    },
+    "audit.py": {
+      "bytes": 10786,
+      "mtime_ns": "1795188913697397875",
+      "sha256": "828e96875e2abaeaf321a60a2b194bd1662232b66b14c0b3557917667e4fb176"
+    },
+    "deviation.md": {
+      "bytes": 1297,
+      "mtime_ns": "1795189060832923790",
+      "sha256": "740382de18a2ed1cbbdf2663e9447ea7a900c1a0ec25aa6366a803569e679f03"
+    },
+    "freeze.json": {
+      "bytes": 1307,
+      "mtime_ns": "1795189061639133069",
+      "sha256": "ff8a52037fc218314f451a56bd86ea692b79777fed86f1d6169bebb14dbec243"
+    },
+    "inputs.json": {
+      "bytes": 665,
+      "mtime_ns": "1795188682460145000",
+      "sha256": "2ea220396d61ea0f63ccef530bf24391c764e07bdd691d4a711b23c4d9b0d6cb"
+    },
+    "model.py": {
+      "bytes": 5711,
+      "mtime_ns": "1795188765001296734",
+      "sha256": "b75fb7a7320c0b3dd09973b5b46fd7c4ef956dd5f56b98fbbc4e83bbff18e7af"
+    },
+    "numeric.py": {
+      "bytes": 2402,
+      "mtime_ns": "1795188913636797068",
+      "sha256": "d6482d6af75e4c93647e90c62efbdfb53b060c058f6aeca18e6eb845ccca4d00"
+    },
+    "protocol.json": {
+      "bytes": 7264,
+      "mtime_ns": "1795188682533733552",
+      "sha256": "5be72c1a4b6fd97272a526912cdab6fc75700d497822bffde83096bbf3d1f1fd"
+    },
+    "record.py": {
+      "bytes": 4008,
+      "mtime_ns": "1795188682394032916",
+      "sha256": "2dae21a51cc0d55480f1c47f84d8ccb28985821bba5581eac3f0ada7a2a30b05"
+    },
+    "reference.md": {
+      "bytes": 4958,
+      "mtime_ns": "1795189060862043237",
+      "sha256": "607ccbbd9e1aff94a372d4ba8ddc0c9682bd6936b727d2a7b39e804ae2aeebd8"
+    },
+    "source-binding.json": {
+      "bytes": 40397,
+      "mtime_ns": "1795189061636776889",
+      "sha256": "63dffc6fcd0cbfefaf898bec47710546b7ecc5198e74d2662e848b6de4d5eb4b"
+    },
+    "study.py": {
+      "bytes": 980,
+      "mtime_ns": "1795188765053496055",
+      "sha256": "1c80c87c3df637ffc5de9c9e69a0c47e9ba9601b28a9468884f73affb9f3b2a0"
+    },
+    "tests/unit/test_finite_heat.py": {
+      "bytes": 3917,
+      "mtime_ns": "1795189060774801024",
+      "sha256": "4e845d8fb7a606b69cc4b33040b230036ec7634b1474617402b46290d12c1ddd"
+    }
+  },
+  "freeze_sha256": "ff8a52037fc218314f451a56bd86ea692b79777fed86f1d6169bebb14dbec243"
+}

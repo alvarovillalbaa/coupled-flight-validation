@@ -1,0 +1,199 @@
+{
+  "study": "ae06/balanced-heat-timing/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "b47bb7255e8e3630e66d8f1c42ea67adfd75c2250cbe1af7d974e9652673158d",
+  "parent_receipt": {
+    "path": "docs/results/2026/11-27/balanced-sensor-heat-verification.json",
+    "sha256": "0df8582f1f791d90ca9274a43d29e1d1d11c3d92176398ba01fe1ab9bb942459"
+  },
+  "primary": {
+    "source_cards": 1328,
+    "reference_peak_W": "1/1000",
+    "error_budget_results": {
+      "1/10000": {
+        "all_horizon_ambiguous": 1328,
+        "bracket_width_at_most_goal": 0,
+        "deadlines": {
+          "1200": {
+            "certified_excluded": 1328,
+            "certified_pass": 0,
+            "open": 0
+          },
+          "19200": {
+            "certified_excluded": 1328,
+            "certified_pass": 0,
+            "open": 0
+          },
+          "2400": {
+            "certified_excluded": 1328,
+            "certified_pass": 0,
+            "open": 0
+          },
+          "300": {
+            "certified_excluded": 1328,
+            "certified_pass": 0,
+            "open": 0
+          },
+          "4800": {
+            "certified_excluded": 1328,
+            "certified_pass": 0,
+            "open": 0
+          },
+          "600": {
+            "certified_excluded": 1328,
+            "certified_pass": 0,
+            "open": 0
+          },
+          "9600": {
+            "certified_excluded": 1328,
+            "certified_pass": 0,
+            "open": 0
+          }
+        },
+        "earliest_bracket_s": null,
+        "finite": 0,
+        "indeterminate_time_evaluations": 0,
+        "last_bracket_s": null,
+        "widest_bracket_s": null
+      },
+      "1/10000000": {
+        "all_horizon_ambiguous": 553,
+        "bracket_width_at_most_goal": 775,
+        "deadlines": {
+          "1200": {
+            "certified_excluded": 823,
+            "certified_pass": 505,
+            "open": 0
+          },
+          "19200": {
+            "certified_excluded": 553,
+            "certified_pass": 775,
+            "open": 0
+          },
+          "2400": {
+            "certified_excluded": 609,
+            "certified_pass": 719,
+            "open": 0
+          },
+          "300": {
+            "certified_excluded": 1325,
+            "certified_pass": 3,
+            "open": 0
+          },
+          "4800": {
+            "certified_excluded": 558,
+            "certified_pass": 770,
+            "open": 0
+          },
+          "600": {
+            "certified_excluded": 1200,
+            "certified_pass": 128,
+            "open": 0
+          },
+          "9600": {
+            "certified_excluded": 553,
+            "certified_pass": 775,
+            "open": 0
+          }
+        },
+        "earliest_bracket_s": [
+          287,
+          288
+        ],
+        "finite": 775,
+        "indeterminate_time_evaluations": 0,
+        "last_bracket_s": [
+          7425,
+          7426
+        ],
+        "widest_bracket_s": 1
+      }
+    },
+    "upper_certificate_shape": {
+      "interior": 734,
+      "edge": 41
+    },
+    "median_additional_time_under_balance_s": [
+      354,
+      356
+    ],
+    "maximum_additional_time_under_balance_s": [
+      3048,
+      3050
+    ],
+    "median_improvement_over_previous_balanced_upper_witness_s": 346,
+    "net_sensor_port_heat_J": "0"
+  },
+  "checks": {
+    "native_unit_tests": 15,
+    "focused_tests_per_isolated_runtime": 4,
+    "native_analytic_maximum_relative_error": 1.8803472454075184e-15,
+    "native_pilot_and_main_replay_slots": [
+      84,
+      672
+    ],
+    "native_analysis_and_interchange_reproduced": true,
+    "native_contract_envelopes": 12,
+    "native_typed_domain_imports": 3,
+    "native_contract_tamper_refusals": 3,
+    "independent_audit": {
+      "audited_lower_inequalities": 775,
+      "audited_upper_inequalities": 775,
+      "deadline_cases_checked": 18592,
+      "fully_optimized_brackets": 775,
+      "inherited_all_horizon_exclusions": 1881,
+      "status": "PASS",
+      "study_sha256": "2081c09ae533efbd9e6c842c5dbea608c290ec5f111a2e83e7ba07ce6302269d"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 611,
+      "fresh_installation": false,
+      "gitless": true,
+      "independent_audit": {
+        "audited_lower_inequalities": 775,
+        "audited_upper_inequalities": 775,
+        "deadline_cases_checked": 18592,
+        "fully_optimized_brackets": 775,
+        "inherited_all_horizon_exclusions": 1881,
+        "status": "PASS",
+        "study_sha256": "2081c09ae533efbd9e6c842c5dbea608c290ec5f111a2e83e7ba07ce6302269d"
+      },
+      "logical_bytes": 54085377,
+      "method": "same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin"
+      ],
+      "temporary_stage_removed": true
+    }
+  },
+  "evidence_boundary": "First strict terminal separation for named 1.01% core-capacity changes in the authored thermal model. Physical sensor calibration, actuator energy, joint recovery and fresh installation remain unverified.",
+  "files_sha256": {
+    "docs/results/2026/11-28/balanced-heat-timing-findings.md": "3f1e36294095a673cd7772887bb15a11045ee64ed42adf33d1837a0b84824237",
+    "successors/balanced-heat-timing-v1/README.md": "899c7ac80cc1f1a1347be40456e7d880cba3cffc92ca58aa42055892fef10e96",
+    "successors/balanced-heat-timing-v1/audit_timing.py": "3d906cf8575aa80a31e6880dd73812e0bfdb8cb33e27928cda1caf7143951cc9",
+    "successors/balanced-heat-timing-v1/freeze.json": "b47bb7255e8e3630e66d8f1c42ea67adfd75c2250cbe1af7d974e9652673158d",
+    "successors/balanced-heat-timing-v1/proposal.py": "62a275439b2bd5106dd10109f791166d5e0ee8bf8354430171239653c87c160b",
+    "successors/balanced-heat-timing-v1/protocol.json": "8571270e4dd10720adb7a098590639837213db2ea35cad6460b4be3a76a176d8",
+    "successors/balanced-heat-timing-v1/results/audit.json": "b96754fb0dc9f374d7b30f36d843b7a8b6411dbcff7771720888b2eefc80d243",
+    "successors/balanced-heat-timing-v1/results/export-manifest.json": "09bbcd45d5497a82589cacc371ae8dfeccaae8ee914cf90b310fc809cd686f48",
+    "successors/balanced-heat-timing-v1/results/first-attempt.json": "ef0163b725e4df8b554097fc004654114b3214920a89d0ec74067e5cbae5aab6",
+    "successors/balanced-heat-timing-v1/results/study.json": "2081c09ae533efbd9e6c842c5dbea608c290ec5f111a2e83e7ba07ce6302269d",
+    "successors/balanced-heat-timing-v1/run_timing.py": "bff5d8da3af0b34d2a6dbc1352d20afa4da82b29caeb4c983db9cb5a0b7b4788",
+    "successors/balanced-heat-timing-v1/tests/test_timing.py": "27b5ed6a75295894440b94ee2c78f094de060c2fbb376921c0dbdaa7d520ecb3",
+    "successors/balanced-heat-timing-v1/window.py": "d98a0801f6beb7c23d68b3df81eb2ada4f4a82246d16c84f3301ea899e902b6b"
+  }
+}

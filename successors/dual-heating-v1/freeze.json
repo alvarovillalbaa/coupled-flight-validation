@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "94da318961d0e7781485aeef3f51bcdcd0dbdda8a9b0e502dba56c73ab3db4d6",
+    "audit.py": "b4761417e5b3698e2eab91254080706cc8552e57779380ad6323d711d582f66e",
+    "deviation.md": "e3957849a6f5e3d5474161c150654daf3773e1094939cc85dfe7d6347cf26c1a",
+    "model.py": "07ef9c02f513429a18013d07125c989554a9a17ad1f3f1f0caa4a0a0574a2e0b",
+    "protocol.json": "5dd0a866602a127dec985fad18c0865266ad2b9f16cc1c45c3ea9f8ef7628152",
+    "record.py": "2c33cf9dc434ac1a26d14b657212e20a86a319db0cf13a83f85b0053f2c2d13e",
+    "reference.md": "7334eb55e374281c659a0e53096ff151db00cc4919631f73d7cefa93df14e308",
+    "source-binding.json": "8cb48c525f714420b1b491d47cafad2162d2f6037a7781bf7b189bc2f5b580c6",
+    "study.py": "fcfa940e465007e8edea222e49ddf322bcd0ac4570cdf58daa54d8e33a3f541d",
+    "tests/unit/test_dual.py": "71dd9848898489c8244f208c238d4f541df791423a3fb0a87be0ca440ee20e63"
+  },
+  "recorded_at": "2026-11-20T12:36:55.283521+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae06/dual-heating/1.0.0"
+}

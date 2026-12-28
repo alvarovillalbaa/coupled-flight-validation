@@ -1,0 +1,91 @@
+{
+  "projection_groups": {
+    "docs/research/2026/2026-12-14/portable/11-18.json": "4fb8785cf6132aa51d00342db6b2d908b0eccb5d7803293b37bb564fdd55d281",
+    "docs/research/2026/2026-12-14/portable/11-19.json": "ca7e78f8d1f3cfff148db960a7d81f3c58ffc24ba0e6cbef2ed67509612971ae",
+    "docs/research/2026/2026-12-14/portable/11-20.json": "e90c2085a738ff6d98197c26aab70d50b20a05201555d1a2628eba793925bf88",
+    "docs/research/2026/2026-12-14/portable/11-21.json": "0cd18bee87688b124ff7630c7101a72d895d979a198ba8418c0c366167f79fee",
+    "docs/research/2026/2026-12-14/portable/11-22.json": "e7fbb117eda05277be090173e92f339222af52762cce6d97ee3dd3efcc884646",
+    "docs/research/2026/2026-12-14/portable/11-24.json": "5d0ab71c8dcc7c315ad290a33188ead4e7a798e6095ac3033997c1c8ad6451e4",
+    "docs/research/2026/2026-12-14/portable/11-25.json": "c51194d2e7f666b187fc2bb381d542b2772fe01dbdcba5f5d83c15df07b81428"
+  },
+  "publication": {
+    "path": "docs/research/2026/2026-12-14/publication.json",
+    "sha256": "0270be259a33f51a514739c18037510122be066ac641297801936858609c4cf8"
+  },
+  "schema": "ae06/public-replay-dependencies/1.0.0",
+  "source_revision": "5f983160bb76d0ff75474ff47bc9c6229534d93d",
+  "studies": {
+    "cooling-switch-v1": {
+      "audit_sha256": "def033b438840d6459ff459fcb989f6eef7ea6f5f908a02ac5a95910ef5da9d8",
+      "freeze_sha256": "af8a2487008d817f166fc7da15337ebfd4e6868eee3cc0fbd717081cde84255a",
+      "source_binding_sha256": "eb429ccadec277cd48b9d7b5870a545abbd04022a390d7c388efb1de2d433277",
+      "study_sha256": "d03522d45f7cf3957863701e7994a832a7c88bdb42c880a7abe0187400047ccb"
+    },
+    "dual-heating-v1": {
+      "audit_sha256": "ed11cd7a9d1293426029d7ee5660a7c240cdaf95c4e2b7f29c614fe9859668fc",
+      "freeze_sha256": "684e966fb6f51f29017f02d9c1f5125e7b7f7ce417988cd60f8dba348d09467b",
+      "source_binding_sha256": "8cb48c525f714420b1b491d47cafad2162d2f6037a7781bf7b189bc2f5b580c6",
+      "study_sha256": "01d97c5675b3790befd14a5523baf6a175be48e1400804aae50b4916c55c95c4"
+    },
+    "excitation-obstruction-v1": {
+      "audit_sha256": "4d049b49c827b6b23fdbcebcfa28ff50df873df3498f54b2e40a0b8b5d818626",
+      "freeze_sha256": "236f78211d9f37e31caae255d490780b6e8d0761421ff5b0a2bf3dcb44f598e5",
+      "source_binding_sha256": "467a81a33eafc7bec3a1954450a6d4cd1f4016c586971443c8db50a5e3e7f57c",
+      "study_sha256": "82a002754d4e9b2eafca19ba9edf8651670d8ed90b1fe29b178af55f5c21c074"
+    },
+    "finite-ramp-readout-v1": {
+      "audit_sha256": "aa67afe8542b94f78cd510f342d82b22496cf7b3e1e8a298b07ad02ab154b159",
+      "freeze_sha256": "52e4ad96f6ff8c33b4c9186641ad4f243e9c1f7f9408d8c68a8e6af57fa3d804",
+      "source_binding_sha256": "1bf84a306417e0c242a3eab403352151cede7e24866f7ac320e98c7a94070476",
+      "study_sha256": "a423bffa646a1221f08632da03b1aafa2b8d0f5cc446a1b81f3eaacf5f905973"
+    },
+    "finite-sensor-heat-v1": {
+      "audit_sha256": "7ade2668701f71d342c4fee105ae1a3f19a7c81e153867c767f7a7f4db1aabfb",
+      "freeze_sha256": "ff8a52037fc218314f451a56bd86ea692b79777fed86f1d6169bebb14dbec243",
+      "source_binding_sha256": "63dffc6fcd0cbfefaf898bec47710546b7ecc5198e74d2662e848b6de4d5eb4b",
+      "study_sha256": "cedc1d1b348ad1f3de4a86f5a1b3186c37d00931f154d43618e692ea743ee32c"
+    },
+    "finite-thermal-inverse-v1": {
+      "audit_sha256": "b1fb177090a3cc7433451644c629a13795051082f9866ccf22a731cd18e912c3",
+      "freeze_sha256": "5e929548030bc10a688dd39bfebf6c6f5e94600a958ccb5f664b294e22ec1e61",
+      "source_binding_sha256": "3df3a34cd749e3ef63140f5fd0ec547e5a38685fd6ec5c697ff154a433bb17db",
+      "study_sha256": "4583a033a2d696b3cfc79cdb1e21cc719b02029c4ea0d86a94c3a2eeda82b5ba"
+    },
+    "local-thermal-obstruction-v1": {
+      "audit_sha256": "035a4d3236aa3e515e9fe1bb423084edc89265d50425033bff833f2045a96564",
+      "freeze_sha256": "94d267e9544d0672e3d0872d55a5942d85eaf9039126e5fe0981fa66f841b5ae",
+      "source_binding_sha256": "038b29f3a186cc48b012f0a4ad66e2d1065d4a173819cf4cf8925912cb315d8f",
+      "study_sha256": "47d509be0ec5cd3a5e07efdad9af10dfb4c76758061b78c8f462385da6de2a85"
+    },
+    "noise-radius-v1": {
+      "audit_sha256": "669650c5d80ce44eb9e92e1a4f40699e31913892e3658faef2d1c0d48beae723",
+      "freeze_sha256": "1e7964b25180d7e40c5f45162e3eeb2798d0568557a2749429444694e884459a",
+      "source_binding_sha256": "c1adfc52c9f762a5e25fb6e09cfc441be1fa2f573cf6f6085703e7ef6bf8cdf2",
+      "study_sha256": "cd44c3ba5b33bd5f7733a4e30d1b6895b950342c40822e9886530496e4c96028"
+    },
+    "paired-cooling-v1": {
+      "audit_sha256": "490ff2e755baa0fe0f33202e099c3ba5f10a8a1f93b24d4797b6574b4553936d",
+      "freeze_sha256": "6e5a8f0fbb03546d8ff21a96d665676582908cf483a393a888abd6d53e04dc90",
+      "source_binding_sha256": "6fca1573e681d9c721c2d2667fa2f26ee8c6b2bdb398f867c766c6dba971f499",
+      "study_sha256": "026f1170313d3c743e220872295e2bd2385ca986604b0309070b4b28c6895ba3"
+    },
+    "scale-obstruction-v1": {
+      "audit_sha256": "7337161a537d1d102d90b72aec1296f138c286cf356ee908ad72f06471758e2d",
+      "freeze_sha256": "54edebc2e9bfb96d516f70448b3150f99858cd69efcd531e6a5456badac5fe2a",
+      "source_binding_sha256": "d3c4cb93909cff68d68f2ac0a351cdf870a54ca2f3c1d47ce31525d530e1d0e4",
+      "study_sha256": "9e01420ec53e733b8a63f587e6d7361243bcd405d9a23fe17566e9a1d643e719"
+    },
+    "sensor-lag-identifiability-v1": {
+      "audit_sha256": "a3a6fb48f16af34ca8631aa7297df34ad464fe381d65656165be61aad0b17dd0",
+      "freeze_sha256": "82099a516a7a664d9e92373da534c53becbb35dff5c45ddf0868ddb86b940dcc",
+      "source_binding_sha256": "0f85e9d7c2956f5f577ef9f17fab55ac4610a0666ab381f9c9d99a40318f486b",
+      "study_sha256": "9965a7b5743ab89b65501ec9d3216424966c7e58deed1ec99f06110c08f201c5"
+    },
+    "sensor-loading-v1": {
+      "audit_sha256": "1aba323064db75a3c150b9be0f520c675bd022cc167ce21194d8e34a7ad363b7",
+      "freeze_sha256": "8c22b5296cb65270db0d2f183d02f2f47d33e683850e897e70491b59508592bd",
+      "source_binding_sha256": "523a01390115676acc9f3e32749b59992fd9256444f55e871691ac3c6177f13e",
+      "study_sha256": "f1da7e07e8d1d44fcc6cdaf939322e27b4a2cbd55319062901ba5c2b736b8da3"
+    }
+  }
+}

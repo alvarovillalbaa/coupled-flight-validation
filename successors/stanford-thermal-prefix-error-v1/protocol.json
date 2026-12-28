@@ -1,0 +1,11 @@
+{
+  "study": "ae06/stanford-thermal-prefix-error/1.0.0",
+  "transfer_receipt_sha256": "8e9cfc0596ee66438e0356089054f6304e02d65b522d67deb3eb4db42e55361e",
+  "arms": ["matched", "other_conditions_mean"],
+  "modes": ["one_mode", "two_modes", "half_weight"],
+  "radius_K": ["0", "1/100", "1/20", "1/4"],
+  "underprediction_threshold_K": "1/4",
+  "expected_traces": 108,
+  "expected_cells": 18,
+  "primary_time_s": 240
+}

@@ -1,0 +1,8 @@
+{
+  "accessed_on": "2026-11-19",
+  "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-91.pdf",
+  "inspected": "Section1.4.1,printed pages14-16/PDFpages22-24 text: installed response depends on heat capacities,thermal resistances and packaging/installation;composite thermometer/comparison-block response limits separate time identification. No figure curve,typical time,temperature-specific coefficient or calibration observation digitized or imported.",
+  "application_boundary": "Cryogenic thermometer discussion motivates explicit loading/response assumptions;the new core/surface/sensor network is independently authored and is not a NIST-calibrated device model.",
+  "unused_source_attempt": {"url":"https://ntrs.nasa.gov/api/citations/19930082699/downloads/19930082699.pdf","result":"Web tool refused full24,442,408bytePDFas too large;no full text,copy or data used."},
+  "new_measurements": 0
+}

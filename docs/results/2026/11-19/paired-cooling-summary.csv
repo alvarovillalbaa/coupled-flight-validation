@@ -1,0 +1,5 @@
+cooling_ratio_exact,cases,EXACT_MODEL_UNIQUE,INSUFFICIENT_DISTINCT_COOLING,PAIR_OUTSIDE_MODEL,difference_amplification_exact
+1/2,70,14,0,56,3
+2,70,14,0,56,3
+101/100,70,14,0,56,201
+1,14,0,14,0,

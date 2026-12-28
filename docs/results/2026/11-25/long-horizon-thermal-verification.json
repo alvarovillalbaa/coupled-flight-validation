@@ -1,0 +1,52 @@
+{
+  "aircraft_thermal_qualification": false,
+  "counts": {
+    "adjacent_integer_brackets": 1328,
+    "alternatives": 2656,
+    "bath_duration_brackets": 1328,
+    "budget_decisions": 5312,
+    "cards": 1328,
+    "status_by_budget_and_direction": {
+      "1/10000000|Cc|AMBIGUOUS_AT_EVERY_HORIZON": 443,
+      "1/10000000|Cc|SEPARATION_EXISTS_AT_FINITE_HORIZON": 528,
+      "1/10000000|Cc|UNRESOLVED": 357,
+      "1/10000000|h|SEPARATION_EXISTS_AT_FINITE_HORIZON": 1328,
+      "1/10000|Cc|AMBIGUOUS_AT_EVERY_HORIZON": 1328,
+      "1/10000|h|AMBIGUOUS_AT_EVERY_HORIZON": 1328
+    }
+  },
+  "files_sha256": {
+    "coupled-flight-validation/docs/results/2026/11-25/long-horizon-thermal-analysis.json": "8c50f950e0979240a1d6aeb0312b6d18f2b394057a95cdbbf7177b9805af5dea",
+    "coupled-flight-validation/docs/results/2026/11-25/long-horizon-thermal-development-02.json": "945f4ba1f1a14e59669dc3f76e3dc60ff376366f7d9224e3c08d490a78a0ae2a",
+    "coupled-flight-validation/docs/results/2026/11-25/long-horizon-thermal-development.json": "2f14674adae3fea26597974c3db90b0bfe63df9274df1e87cdd138812f60850d",
+    "coupled-flight-validation/docs/results/2026/11-25/long-horizon-thermal-findings.md": "d857e1e1d8f66ca4b6fb820c7720e9e8676f6601eef529741bf7302989101d35",
+    "coupled-flight-validation/docs/results/2026/11-25/long-horizon-thermal-first.json": "bcac400ffe75eca73757734ba310465292ea7a7419e7ba410359549bdcfa15a0",
+    "coupled-flight-validation/docs/results/2026/11-25/long-horizon-thermal-native.json": "c3351b691a59b5a50a91bff64b5c654ee6bae9ead49f65b8f2dd7954b0017ae2",
+    "coupled-flight-validation/docs/results/2026/11-25/long-horizon-thermal-python311.json": "60c6fe3780b4bab120965b182c4ace620bf0239f7f4e06f9074cccbd2370b56b",
+    "coupled-flight-validation/docs/results/2026/11-25/long-horizon-thermal-python312.json": "2deb1fdeb1f5c0e5c1dc1f743a5f42df2f0c2136d20231268bd4939bc41b2692",
+    "coupled-flight-validation/docs/results/2026/11-25/long-horizon-thermal-workspace.json": "8866460bcb311946ad93450860a69c1db5ed35d8df6dd3995de0f3756f670afd",
+    "coupled-flight-validation/successors/long-horizon-thermal-v1/README.md": "d936f034c14cfe205e36955994952036f9015a96ee74d164e1d92779ba18d0fe",
+    "coupled-flight-validation/successors/long-horizon-thermal-v1/check_long_horizon.py": "71f102cd89399ba34d110e963d5071bc68da1d9ac1212f48e6f60d1db8a1fd34",
+    "coupled-flight-validation/successors/long-horizon-thermal-v1/freeze.json": "9231b523af761d47b761a600eba5a130f2058a37e0a8054009a60202619f150b",
+    "coupled-flight-validation/successors/long-horizon-thermal-v1/inputs.py": "0b07bb5aedcab3cbd6b0c25a4251b61ce0d446555f46d6bd0e2c232593cf88cb",
+    "coupled-flight-validation/successors/long-horizon-thermal-v1/positive_step.py": "7bab53b4ef744f715bc1ce0aad76f0f59c601b6c9876579ae6bb18bbd314fb4a",
+    "coupled-flight-validation/successors/long-horizon-thermal-v1/protocol.json": "7f86c028cbbc43edac08cfd31b9409b2aac3b1aee2b9ba6e68d5f23e92812505",
+    "coupled-flight-validation/successors/long-horizon-thermal-v1/results/audit.json": "f537ad0d3c081c97e35a8c7d8625ff061c29942682e9fa6c5f2e9abfa89000ec",
+    "coupled-flight-validation/successors/long-horizon-thermal-v1/results/first-attempt.json": "e795cab0175028cc3270fda334466c3f801df464dd12c0a3061b6b8021e3fc86",
+    "coupled-flight-validation/successors/long-horizon-thermal-v1/results/study.json": "5cfc7df391d279b3c103fb5ccf615845cb4cdc1d372028395aaf832faff51c35",
+    "coupled-flight-validation/successors/long-horizon-thermal-v1/run.py": "d8d5e75632f62a3061d9b56bcaa9e879171225fa41adba6afb4073bba8854e59",
+    "coupled-flight-validation/successors/long-horizon-thermal-v1/study.py": "4dbb17e064f9f4195fb979a4e19799f1dd7a0b869f5243665fa8224115748f01",
+    "coupled-flight-validation/successors/long-horizon-thermal-v1/tests/test_long_horizon.py": "41c5d625df7bcdcbaa463ef9afc34bce8f2dc40b78bcad5a9e5b813224d264af"
+  },
+  "freeze_sha256": "9231b523af761d47b761a600eba5a130f2058a37e0a8054009a60202619f150b",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 569,
+  "scientific_sha256": {
+    "audit": "f537ad0d3c081c97e35a8c7d8625ff061c29942682e9fa6c5f2e9abfa89000ec",
+    "study": "5cfc7df391d279b3c103fb5ccf615845cb4cdc1d372028395aaf832faff51c35"
+  },
+  "status": "PASS"
+}

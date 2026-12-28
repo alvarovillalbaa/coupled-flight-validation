@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "successors/surface-identifiability-v1/tests"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "...................\n----------------------------------------------------------------------\nRan 19 tests in 0.055s\n\nOK\n",
+      "elapsed_s": 0.2977897499949904
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "successors/surface-identifiability-v1/study.py",
+        "replay-study"
+      ],
+      "returncode": 0,
+      "stdout": "{\"mode\": \"replay-study\", \"sha256\": \"8ddec2ac4c470008b8c573ae6c42c7b6403ee06186bb52e49f682e58d886ccf8\", \"status\": \"PASS\", \"summary\": {\"balance_relative\": 2.2168933355715126e-15, \"coarse_fine_sample_K\": 8.602618395414652e-09, \"core_slope_budget_counts\": {\"DISJOINT\": 60, \"OVERLAP\": 8, \"SAME_PARAMETERS\": 8}, \"distinct_parameter_pairs\": 17, \"first_h_surface_pair_K\": 1.2434497875801753e-14, \"fold_controls\": 2, \"parameter_cards\": 19, \"second_h_B_budget_counts\": {\"DISJOINT\": 56, \"OVERLAP\": 12, \"SAME_PARAMETERS\": 8}, \"surface_coefficient_box_counts\": {\"ALL_TWO_POSITIVE\": 56, \"MIXED_REAL_ROOT_SUPPORT\": 18, \"TANGENT_SINGLE\": 2}, \"trajectory_solves\": 684}}\n",
+      "stderr": "",
+      "elapsed_s": 3.4395847089908784
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "successors/surface-identifiability-v1/study.py",
+        "replay-audit"
+      ],
+      "returncode": 0,
+      "stdout": "{\"mode\": \"replay-audit\", \"sha256\": \"6098761acece1ef6b21ccf9b8dc4f7872c5ebbb814fa0d6f93ba8c3ebae9ee58\", \"status\": \"PASS\", \"summary\": {\"Decimal80_sample_comparisons\": 27588, \"exact_rational_grouped_checks\": 2227, \"full_coupled_equivalence_claimed\": false, \"maximum_all_step_sample_absolute_K\": \"9.1676348976876414628208366713689113435485994250765906586935020151517287E-9\", \"maximum_fine_rejected_energy_relative\": \"1.6251085498599416101677303295024488542922795386455003582692226953685722222222222E-13\", \"maximum_fine_sample_absolute_K\": \"3.50666405013061041103427789376521882751619250765906586935020151517287E-11\", \"maximum_fine_stored_energy_relative\": \"3.5201541204207454924508727480461321518187044052528741851015863498611111111111111E-14\", \"maximum_native_RHS_absolute_K_s\": 2.220446049250313e-16, \"native_thermal_RHS_comparisons\": 304, \"parameter_cards\": 19, \"physical_validation\": false, \"primary_modules_imported\": false, \"shared_written_topology\": true, \"status\": \"PASS\", \"study_sha256\": \"8ddec2ac4c470008b8c573ae6c42c7b6403ee06186bb52e49f682e58d886ccf8\", \"trajectory_solves_checked\": 684}}\n",
+      "stderr": "",
+      "elapsed_s": 0.6837560419953661
+    }
+  ]
+}

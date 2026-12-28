@@ -1,0 +1,103 @@
+{
+  "commands": [
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit"
+      ],
+      "exit_code": 0,
+      "stderr": "...............\n----------------------------------------------------------------------\nRan 15 tests in 0.045s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "command": [
+        "python",
+        "scripts/study.py",
+        "replay",
+        "pilot"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "replay pilot 84 slots\n"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/study.py",
+        "replay",
+        "main"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "replay main 672 slots\n"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/analyze.py",
+        "pilot",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "pilot {'scheduled': 84, 'attempted': 84, 'valid': 84, 'failed': 0, 'unattempted': 0} refinement 0.00018953313624291862\n"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/analyze.py",
+        "main",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "main {'scheduled': 672, 'attempted': 672, 'valid': 672, 'failed': 0, 'unattempted': 0} refinement 0.00019085578347709093\n"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/export.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "FND-01 envelopes reproduced\n"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/verify.py"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"analytic\": {\n    \"electrical_balance_relative\": 4.7369515717340015e-17,\n    \"motion_exact_relative\": 1.5925957870484953e-15,\n    \"RC_exact_relative\": 1.8803472454075184e-15,\n    \"maximum_relative_error\": 1.8803472454075184e-15,\n    \"threshold\": 0.001,\n    \"frame_roundtrip\": \"PASS\",\n    \"mass_balance\": \"fixed mass, no mass flow\"\n  },\n  \"pilot\": {\n    \"scenarios\": 28,\n    \"slots\": 84,\n    \"independent_world_blocks\": 1,\n    \"Decimal_intervals\": 720,\n    \"maximum_normalized_balance_residual\": 7.962660511169392e-14,\n    \"dispositions\": {\n      \"indeterminate\": 26,\n      \"passed\": 31,\n      \"failed\": 6\n    },\n    \"physical_validation\": false,\n    \"maximum_primary_refinement_relative\": 0.00018953313624291862,\n    \"maximum_cross_code_energy_relative\": 3.115129131345828e-07\n  },\n  \"main\": {\n    \"scenarios\": 224,\n    \"slots\": 672,\n    \"independent_world_blocks\": 8,\n    \"Decimal_intervals\": 720,\n    \"maximum_normalized_balance_residual\": 8.684159034033836e-14,\n    \"dispositions\": {\n      \"indeterminate\": 27,\n      \"passed\": 30,\n      \"failed\": 6\n    },\n    \"physical_validation\": false,\n    \"maximum_primary_refinement_relative\": 0.00019085578347709093,\n    \"maximum_cross_code_energy_relative\": 3.1036599524919675e-07\n  },\n  \"pilot_main_disjoint\": true,\n  \"physical_validation\": false\n}\n"
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "coupled_flight",
+        "compare",
+        "--prediction",
+        "examples/prediction.json",
+        "--observation",
+        "examples/observation.json",
+        "--allowed-error-m",
+        "0.3"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"alignment_uncertainty_s\": 0.3,\n  \"campaign_id\": \"authored-evaluation\",\n  \"discrepancies_m\": [\n    0.0,\n    0.0\n  ],\n  \"disposition\": \"indeterminate\",\n  \"error_interval_m\": [\n    0,\n    0.4\n  ],\n  \"evidence_class\": \"synthetic_fixture\",\n  \"measurement_uncertainty_m\": 0.1,\n  \"offset_s\": 1,\n  \"physical_validation\": false,\n  \"rmse_m\": 0.0\n}\n"
+    }
+  ],
+  "external_schema_validator_in_export": false,
+  "fresh_installation": false,
+  "network_denial_probe": "PASS",
+  "source_tree_gitless": true,
+  "temporary_export_removed": true,
+  "verified_at": "2026-11-25T00:06:34.500713+00:00"
+}

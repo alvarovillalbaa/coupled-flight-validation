@@ -1,0 +1,12 @@
+{
+  "source_total_core_surface_capacity_J_K": "1800",
+  "source_base_cooling_W_K": "28/5",
+  "core_fractions": ["1/4", "1/2", "3/5", "3/4"],
+  "core_surface_conductance_W_K": ["6", "12", "24"],
+  "sensor_to_core_capacity_ratios": ["1/100", "1/10", "1"],
+  "sensor_to_core_branch_time_ratios": ["1/2", "1", "101/100", "2"],
+  "second_cooling_ratios": ["1/2", "2", "101/100", "1"],
+  "continuum_witness_core_fractions_of_endpoint_sum": ["1/4", "1/2", "3/4"],
+  "interpretation": "The12 unique source core/surface cards are crossed with new authored positive sensor capacity/coupling. New sensor heat capacity adds storage;source Cc+Cs stays1800 in the generator. Source truth,split and total are not inverse inputs. Two old nonloading collision controls duplicate source plant cards and are not new physical loading conditions.",
+  "known_sensor_facts": "Conditional exact branch time Cm/g,or Cm,or both Cm and g are separately supplied as hypothetical independently characterized facts. Cm/g is not the observed63%step time of the loaded assembly or a transferable vendor time constant."
+}

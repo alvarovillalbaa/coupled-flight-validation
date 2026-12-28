@@ -1,0 +1,448 @@
+{
+  "scope": "Local source comparison. No assertion of physical validation or a complete independent historical replay.",
+  "remote_base": "901336c6a5ba56715f5db0155bb5194d8a68bb1c",
+  "local_parent": "e79303ce3f38028ac6e113e954c04da86ec5965f",
+  "review": "Retain authored methods, protocols and evidence. External source bodies require documented reuse. Exclude machine-specific content. Keep failed attempts. Original frozen receipts remain at their historical paths.",
+  "omissions": {
+    "docs/results/2026/11-05/source-export.json": {
+      "sha256": "524e82f09feec1223b76acf14add55ab35c111c079d782a5d884b8d30c6151d3",
+      "reason": "preserve original committed receipt, separately filed rerun"
+    },
+    "docs/results/2026/11-18/surface-identifiability-development-controls.json": {
+      "sha256": "d627afe95aaaa5985fdd959cadf7f47eb9ccbc912ea355110988ea2a9836873a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/surface-identifiability-final-commands.json": {
+      "sha256": "75a6e7268d7429f66434e197d6c94b06e4c5798beccdb73eadd025452753cf1c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/surface-identifiability-first-phases.json": {
+      "sha256": "03853f8ac3f1850a49baf0f06ffe0fbb59d43583f9c45794b061ecb0af8e4dd4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/surface-identifiability-native-baseline.json": {
+      "sha256": "24b7bd212ce7b9ad24f2f2d16d802d70fd7ed68f14000c1ee975cb9d906c2d4d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/surface-identifiability-replay-python312.json": {
+      "sha256": "6481761b3e2808ab1af8e0985f85272215c595e5302896b5bb6a654a82991e2c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/surface-identifiability-verification.json": {
+      "sha256": "c56414616bd9d048f9964f0cc7271ec5293db4d831d6b478ad5e19b87532a8e3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cooling-switch-development-controls.json": {
+      "sha256": "190681e7d3ad7f8eb0625ddf036fe84d4b690b72dcca911cecd0e3bde9962957",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cooling-switch-first-phases.json": {
+      "sha256": "06c42f64b2833d4340ec603951dde15c137f1bdd8f347c5d7a0f8ae099c3cca6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cooling-switch-native.json": {
+      "sha256": "1bbe7613138e5fd065f2699bc660392e8aacbe69222ca3d82e30cd5387a5c0f0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cooling-switch-replay-python311.json": {
+      "sha256": "43d23f024983aceb8ed5d79c8e30a546eb46bcac2176ac6328bd668d21cd2408",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cooling-switch-replay-python312.json": {
+      "sha256": "3b0d596ef7a76aab74815f7acfed44ce069afa548111441678af413146edd878",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cooling-switch-runtime-readbacks.json": {
+      "sha256": "3453fb6c1a317fce35ef53afc14dce71ac71178703d933322dbd51512def15ff",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cooling-switch-verification.json": {
+      "sha256": "776f8fbd006f040ff69a5ae3fd302ba948306549790889b09c257fcd9863f37b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/paired-cooling-development-controls.json": {
+      "sha256": "bfedf0afc079acc7a740b732ef8023570d7844b8460a89a3dc0686cd5bdf8ccb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/paired-cooling-first-phases.json": {
+      "sha256": "10e6817cbadf823d132de04de62adb41c328c78d54d479ac1e3064365349b2e6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/paired-cooling-native-baseline.json": {
+      "sha256": "08f4259834ac6d843b03a986ff6190371eb8e213826979782f153425326bc988",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/paired-cooling-replay-python311.json": {
+      "sha256": "397c8d4ac086b7314ecfaf0257e783afa643a29455ef1314da5dfaf3e314bd32",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/paired-cooling-replay-python312.json": {
+      "sha256": "f49c63f2c3b58cf0ac487ce93748840d1d4a5b0b66870d4d5b545fea3ace1f6f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/paired-cooling-runtime-readbacks.json": {
+      "sha256": "e642b323a7f0ba7e79541c71a0d8d06ad4be13ddebac7b9b986167a1fae57907",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/ramp-readout-development.json": {
+      "sha256": "9e42c30e482baff7b5e5fa6bda59a01eaccb9383da43ee1237be473540fd0eee",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/ramp-readout-first.json": {
+      "sha256": "c201465343d13567359e8cb208859d8a221d681b8260eb1f79cf3b59c0cbdd6a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/ramp-readout-native.json": {
+      "sha256": "892d08f8ae71a3be3d9704f46e41437607dd7d94807cec9561b6b5f8e76f9d03",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/ramp-readout-python311.json": {
+      "sha256": "00f27eaabb09c3906bc05a9035dc602de78a244388d0f8f678f58378230faa17",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/ramp-readout-python312.json": {
+      "sha256": "85ca78f38a2797b0d1a5d9808b6adcc5f9e8a90e778e827f63125079e1ce419b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/ramp-readout-readbacks.json": {
+      "sha256": "833eb820cebc3a1db0987f87bbb010dc8505fc3c5582ac00165e319ee787d226",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/ramp-readout-verification.json": {
+      "sha256": "808fd5bd7415122e93a61373c9c56e4358f81fcb93c13e230b2149cb26fddcfe",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/sensor-lag-development-controls.json": {
+      "sha256": "2e26fa740d1bcbce003f8519fd06e156349b9f15c520698d9dd69210560ec6ec",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/sensor-lag-first-phases.json": {
+      "sha256": "8d4d17b18318f533367b84cd8d38a4f1fa173eadc660c3fd4c76490178628b5e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/sensor-lag-native-baseline.json": {
+      "sha256": "210d541fe2f0e7adbc616f201462fb67af7381e612e32796836b5583aa13a3e0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/sensor-lag-replay-python311.json": {
+      "sha256": "12137fd2934bbb396ae402fe94e46c431783baa0286f49f147fd04c336dfae46",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/sensor-lag-replay-python312.json": {
+      "sha256": "bf57774efd1e2f17cfa99401004e7bbd6e5c48315a4f4c2d5bb55c81a0a85324",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/sensor-lag-runtime-readbacks.json": {
+      "sha256": "9a9cc2bcd777d2616296ed3515dace0b9d937dc5f5dd3d76daaca1b9eda301a3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/sensor-loading-development-controls.json": {
+      "sha256": "0ccbb08ee893d38bdddd88df85f4d0d650a6399ceb94887840319c679944ffbd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/sensor-loading-first-phases.json": {
+      "sha256": "3d2e682e0f8cf71eeda2b00a046054d028d0ded4f0a7f25c4ec058b723ea9b8f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/sensor-loading-native.json": {
+      "sha256": "4cf0256100230213331d1b0e3cb86e80122c179870b2bcd1a1718b00827effb8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/sensor-loading-replay-python311.json": {
+      "sha256": "f5701e072f13753fa23da6c305f6efbda24478f6126a7d67d32e5cc556c366eb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/sensor-loading-replay-python312.json": {
+      "sha256": "de80f4b9103523b714ea03c8c443723c31651158e0a6c4602f915a4d0e65a67e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/sensor-loading-runtime-readbacks.json": {
+      "sha256": "7a155b94afdf2f5ce90ca9095f4ac140b4d9af09852a0085d047838bcf1f2e50",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/sensor-loading-verification.json": {
+      "sha256": "8d2411ef22e88fd8006c304f1b38d66dfe2ef6c893faab698aa326d652a476db",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/dual-heating-development.json": {
+      "sha256": "84b77deceb8a3c3bc123fb2358bfdaeed8c6d74f136c3a5a76254ecc078b7265",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/dual-heating-first.json": {
+      "sha256": "eb2d088c9ee568bf0c4257fc3b4d71ee09f0b50d76113f763016d1c390fee5c4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/dual-heating-native.json": {
+      "sha256": "cb305af1ea3b2039fd4231a1d5f5f1bfb19173e8398a1ef574dee7dda11e9317",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/dual-heating-python311.json": {
+      "sha256": "f635a36c719595552abbe7aae6b0b9c914f37ef83f978f49b25ad10869d606c7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/dual-heating-python312.json": {
+      "sha256": "3c3acbd3010d3a651351ccde4e9742bcc23055fe88d03ccd4e4a7e4b13324f4f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/dual-heating-readbacks.json": {
+      "sha256": "db0572d5b81ab34ba4524a5f22fe0592b0c8929e107cfb802ec078f6d1b93bfe",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/dual-heating-verification.json": {
+      "sha256": "20e10a02a2fec011946ff0859058d751e48e9f83fcf62a862755aaf02ff304de",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/finite-sensor-heat-development.json": {
+      "sha256": "e7c335df4a85837da482dbe27ab20b1a7f0089ebe6c20c3bc858c1b0f0dc98c6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/finite-sensor-heat-first.json": {
+      "sha256": "fd74506b0efec0b13d7dd521498e5ccfe4a744a7bc68335cd432f088f67cf9ef",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/finite-sensor-heat-native.json": {
+      "sha256": "a93b95ddb185b6fd88746bf8090f4ccc2266f9b3fa33dc824e1c0414141ef1cb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/finite-sensor-heat-python311.json": {
+      "sha256": "ea370cb3c3de9bbd85de7b68fa054d7b0077b4cf7c8ca97194cdca0871348842",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/finite-sensor-heat-python312.json": {
+      "sha256": "aa8318bdf3c52520bb42e1251b9f62e6817a6a80475aab835b381f15ae5df510",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/finite-sensor-heat-readbacks.json": {
+      "sha256": "27dbfe496042108e8751d1786bfbd28799906fb52aa03b91c8d073630254e436",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/finite-sensor-heat-verification.json": {
+      "sha256": "87ca6b053f305ef611ab346ef59d7073de2860bd9ba06c349a1367877001e3ee",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-thermal-inverse-development.json": {
+      "sha256": "497448d56de14d5ab5f9a73920dde2c5e7379e6cd665a7427a15b22205ed6292",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-thermal-inverse-exact-readback.json": {
+      "sha256": "002e495214efd3a1a75843caccbe9f18e9d309757fdd920d3a31263db07f32d2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-thermal-inverse-first.json": {
+      "sha256": "a810371592dc68a8cf0d5121fe724c92212de16289455352028badce1e6e74b8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-thermal-inverse-native.json": {
+      "sha256": "e3fe9cb77f6fee374e32e21b20288c1b9e4d22d4fca2da99faf3650f0aabe4ca",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-thermal-inverse-python311-audit.py.log": {
+      "sha256": "908ef975e9266894f5c2343b75b0e7ac9a9eb774a2b8792e18177f4fa6e28574",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-21/finite-thermal-inverse-python311-study.py.log": {
+      "sha256": "16e4d19d844c9500b98c7d21332ef276926664680618d7edebe51c83386e905f",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-21/finite-thermal-inverse-python311.json": {
+      "sha256": "1e4112963c171ddc0af532ed7a00d111de763e49302dbfefae95716e23331ec4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-thermal-inverse-python312-audit.py.log": {
+      "sha256": "908ef975e9266894f5c2343b75b0e7ac9a9eb774a2b8792e18177f4fa6e28574",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-21/finite-thermal-inverse-python312-study.py.log": {
+      "sha256": "16e4d19d844c9500b98c7d21332ef276926664680618d7edebe51c83386e905f",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-21/finite-thermal-inverse-python312.json": {
+      "sha256": "86e54a074d21d4eb71499a53b8b63a36ad8890ba8d02e4bcd10d117f6ffb3ed0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-thermal-inverse-readbacks.json": {
+      "sha256": "4e21bb9171de3f69063960806cd4bc8eb32f49fc29cbd73f9bd10c607f9850a9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-thermal-inverse-supporting.json": {
+      "sha256": "62b49d7a1082dd8983b83ae2520574d04562b0a33aee96fa1b84f8ba41beeaea",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-thermal-inverse-verification.json": {
+      "sha256": "feddc4bbe07adb1a7cedd93aca00562d5a252be41d477672daa0d9f6ff31e320",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/noise-radius-development.json": {
+      "sha256": "475f5d8a30f8953b76f8ed478e2530ddbf9678b1ed01f46a5b22acde018965a0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/noise-radius-exact-readback.json": {
+      "sha256": "19e76852e8b2865b393cee0f106e0c4af4b8385c4546d720510c97e2950957d8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/noise-radius-first.json": {
+      "sha256": "d8828d3aa22c1798032be9e88fa417c05e2a9ca984a3cdb996d73b3ae57e254b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/noise-radius-native.json": {
+      "sha256": "6bb7c9d9c794c7bd00454331ca34be3ca943fd9fc00cce264582a6ce9841b3bf",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/noise-radius-parallel311.json": {
+      "sha256": "72bbc617a04fde71da8e664d37a38bd0e8982d0c09432441104bd8005839a6f3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/noise-radius-parallel312.json": {
+      "sha256": "e43e4edc1d4f0ad8d042275da6b9717373bc4749eb54b5b994b9e32cef9c9fc7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/noise-radius-readbacks.json": {
+      "sha256": "3df2935b9e1cd5408fa3a9a6912e60ed3c2718e0bac8bece445ae0ff2f2e899c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/noise-radius-supporting.json": {
+      "sha256": "46bbf8ff192c037200ce9902d78339ad4774ce0b8dcf7448cb01a7e486b023eb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/noise-radius-verification.json": {
+      "sha256": "b5bd6dce14794647f3e3d3f88e1906e791eafae60770211477891eec36f7ca65",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/scale-obstruction-development-01.json": {
+      "sha256": "663a34890b45460b501da901c14b7c04fcc731af79ab71d9de4cb6738631fbb5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/scale-obstruction-development-02.json": {
+      "sha256": "17c3f18f55aeb644ed47fd927e347dadbdb64d7474220b2b961e6b0a0b758801",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/scale-obstruction-exact-readback.json": {
+      "sha256": "5e288365ff2fafde61bf00a9857f53eee7c4ebd8404e19b19d73c3972053f91b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/scale-obstruction-first.json": {
+      "sha256": "113a7c64886e13f47fc74095438f24007a3eb7b39853bed1be1747e5c35aacb4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/scale-obstruction-native.json": {
+      "sha256": "d7ea75015c3af989466382c1480908e68a4eee6ef6134b7b808f35a79db665e6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/scale-obstruction-python311.json": {
+      "sha256": "01f521f11ccab7e45ca79eb395e8568e66b22667b6fbb0bfc5ff9b089d1cea07",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/scale-obstruction-python312.json": {
+      "sha256": "9b5e73418526fd746087c1157a702be841e17ad84e53e33f8d478717a53d85b3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/scale-obstruction-readbacks.json": {
+      "sha256": "2c9696c42f842391dcd7dfa32416634fa0103cdd6c05c012fb7ec92d8b58c964",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/scale-obstruction-supporting.json": {
+      "sha256": "c0906fc91c59b567e34dcf4606abc11590a0fc3f30c2de38048e936d2ed8f3b9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/scale-obstruction-verification.json": {
+      "sha256": "614a11f9cf992926f43f2618895572eb81570db0d9a325f1cb872f889798f2f8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/excitation-obstruction-development.json": {
+      "sha256": "9b9ba64ba5a64be891f2dbbe18b965a831a388439cce80253d2de85291c4fc4e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/excitation-obstruction-first.json": {
+      "sha256": "d4d211fd41df53d08ad9cdf0e4e003d06db42d7fce8bea158ec15d9bf69b4489",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/excitation-obstruction-native.json": {
+      "sha256": "3fa0073f0eb1d28d6c739a6d7febe293d44b7bf4825701d701bb46f916e2af2d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/excitation-obstruction-python311.json": {
+      "sha256": "dea2f11541bffa925606f9acf0c430603ef52a8d6e7b1a2f04f6f3b482bdb88d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/excitation-obstruction-python312.json": {
+      "sha256": "1cf596b807a8432fc353c65c3c47fa7d919fc4383d2358e3973394ce1b8c6b91",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/excitation-obstruction-verification.json": {
+      "sha256": "988624e1ed493ec0de27993ffbfd30135aba2e6ed2ae1be5d04b474f821ec1d6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/local-thermal-obstruction-development-01.json": {
+      "sha256": "351ceaa9f38914264401e47a53ce7eac584674957bfd742abaa319367ab593dd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/local-thermal-obstruction-first.json": {
+      "sha256": "dc999ec7aae0aa7abc832a6b656d56aca34011dd4ea48f78c4f1c769842dc752",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/local-thermal-obstruction-native.json": {
+      "sha256": "d506a72476654699f06b10074188cbfd3a3d41508d211e4637e989f3ebc27551",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/local-thermal-obstruction-python311.json": {
+      "sha256": "affc3f0e14e6468a6b5b11ef73cafbd83899b70179e7ac7ba13ecd41d55a2673",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/local-thermal-obstruction-python312.json": {
+      "sha256": "831c95dd635d71de503f9eaab848ae46027f948899b50d2a8a5a52a85907d043",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/local-thermal-obstruction-verification.json": {
+      "sha256": "3c3b0592b41bbdc85b66e8cf9fcb919b5d22427cd352b93e708aa44cf4f7a9fb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/core-capacity-peak-development.json": {
+      "sha256": "ecc45ff1c6d2236495005762817d4cdbb0850ff369dcdeee5400c8bcf10bc475",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/core-capacity-peak-first.json": {
+      "sha256": "c2c3fdce59f0d86b536b6ec5fee485f6ba9213f40d22d25cb3bec59a118bae14",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/core-capacity-peak-native.json": {
+      "sha256": "59a60e91b946d3f164a12e1cb5629f25a90de3942da77435a6b046a42b7c7268",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/core-capacity-peak-python311.json": {
+      "sha256": "2348e5ae9ef490f124d4c179ac8d37aee79b8d51e0bcdfec8be9c670747e8eff",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/core-capacity-peak-python312.json": {
+      "sha256": "19079697303fe55f74780850231e040132311cb425724a70bd093b60919e5ad4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/core-capacity-peak-source-export-run.json": {
+      "sha256": "78e9c0e0650edc388738d36270df6116a44ec09dd58f540cb2427e83c0b89096",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/long-horizon-thermal-development-02.json": {
+      "sha256": "945f4ba1f1a14e59669dc3f76e3dc60ff376366f7d9224e3c08d490a78a0ae2a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/long-horizon-thermal-development.json": {
+      "sha256": "2f14674adae3fea26597974c3db90b0bfe63df9274df1e87cdd138812f60850d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/long-horizon-thermal-first.json": {
+      "sha256": "bcac400ffe75eca73757734ba310465292ea7a7419e7ba410359549bdcfa15a0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/long-horizon-thermal-native.json": {
+      "sha256": "c3351b691a59b5a50a91bff64b5c654ee6bae9ead49f65b8f2dd7954b0017ae2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/long-horizon-thermal-python311.json": {
+      "sha256": "60c6fe3780b4bab120965b182c4ace620bf0239f7f4e06f9074cccbd2370b56b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/long-horizon-thermal-python312.json": {
+      "sha256": "2deb1fdeb1f5c0e5c1dc1f743a5f42df2f0c2136d20231268bd4939bc41b2692",
+      "reason": "host or secret pattern"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "version": "ae06/finite-ramp-readout/1.0.0",
+  "question": "For all exposed endpoint-twin cases,how much separation remains in a fixed finite temperature-readout vector when the ideal cooling jump is replaced by a finite linear ramp,and which authored point-error boxes overlap?",
+  "registration": "Freeze before6912ramp slots and27648error views. Reuse all576source cases/2304parent slots;no new observations or independent physical validation.",
+  "physics": "Unchanged prescribed-heat network:Cc Tc'=q-k(Tc-Ts),Cs Ts'=k(Tc-Ts)-g(Ts-Tm)-h(t)Ts,Cm Tm'=g(Ts-Tm). All temperatures are ambient-subtracted. Start each direction/heat slot at its own exact h_before steady state. h varies linearly from h_before to h_after over R*reference_seconds,then stays constant. No extra electronic lag,clock error,feedback,self-heating or coefficient drift is introduced.",
+  "clock": "Reference_seconds=1/max over all declared candidates of {(2k+h_before)/Cc,(2(k+g)+max(h_before,h_after))/Cs,2g/Cm}. This makes the infinity norm of the normalized four-state affine network at most1. It uses the entire predeclared candidate set,not the source identity or future readout. It is an authored design clock,not a measured response time. Read at ticks1/2/4/8/16times reference/8;no continuous maximum or optimal timing is claimed.",
+  "primary": "Integrate normalized temperatures with directed Decimal60Taylor32 at step1/8reference. On every affine segment,the augmented B0has norm<=1 and slope B1norm<=4. Entire complex-time growth on the unit disc is<=M*exp(3)<21M. Cauchy coefficient bounds give whole-step Taylor remainder<=21M*d^(33)/(1-d)=24M/8^33. Add this outward at every step;round sample differences outward on2^-60Klattice. Exact coefficient identities check energy-exchange cancellation,not an integrated physical heat ledger.",
+  "audit": "Import neither new state model,numeric nor study. Independently normalize the candidate clock and eliminate states to the time-varying scalar cubic,including h_prime terms. Propagate z,z_prime,z_second with Decimal100Taylor40half steps,matching these continuous quantities at the ramp end. Check each of9720stored pair-difference enclosures and all finite-vector gap/noise decisions. Source lineage,written network and analytic recurrence rule are shared;the audit is separate higher-order scalar arithmetic,not a formal independent-library proof or physical observation.",
+  "controls": "Repeated-cooling source cases have one self-only view and remain NO_PAIR_REPEAT. Zero heat with steady zero initialization stays exactly zero. The parent's equal-time open continuum has the same full time-varying scalar equation and consistent initial output,so its arbitrary-ramp alias is retained analytically,not inferred from finite numerical coincidence. Only positive-heat distinct endpoint twins require two numerical trajectories.",
+  "noise_views": "For a finite pair define Delta=max over the five selected samples of absolute readout difference. Independent equal-width absolute-error boxes around their full vectors are disjoint iff Delta>2epsilon;they overlap iff Delta<=2epsilon. Use outer Delta bounds:lower>2epsilon certifies DISJOINT,upper<=2epsilon certifies OVERLAP,otherwise UNRESOLVED_ARITHMETIC. Analytic aliases have zero gap;self-only cases are NO_PAIR. Overlap means existence in the full pointwise box,not compatibility with physically correlated errors. All0/1e-8/1e-6/1e-4Kbudgets are authored sensitivities,not instrument accuracy or required hardware resolution.",
+  "failure_policy": "Exclusive first outputs;preserve all slots and unresolved decisions. No post-outcome timing,ramp,budget,order or model tuning. Frozen science changes require a successor/deviation.",
+  "phase_wall_seconds": 600,
+  "maximum_report_bytes": 4194304,
+  "new_measurements": 0,
+  "physical_parameters_identified": false,
+  "physical_noise_or_actuator_bandwidth_identified": false,
+  "physical_validation": false,
+  "native_model_changed_or_admitted": false,
+  "full_electrothermal_motion_equivalence": false,
+  "operating_authority": "none",
+  "resources": "Existing offline stdlib runtimes,bounded in-place evidence,no new source,copy,environment,dependency,provider,hardware or publication. Export/fresh installation remain storage-gated."
+}

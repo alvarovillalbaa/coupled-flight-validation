@@ -1,0 +1,22 @@
+{
+  "new_measurements": 0,
+  "owner_files": {
+    "AGENTS.md": "55f77b31b279ca97fd5715c151aa78ac37027fb52dbf3450d1ef7c589add62c8",
+    "docs/references/model.md": "147546994985439f5a1febb8c38f7328e03a8e6bbd2ce43b5a10a9feee46df33",
+    "experiments/main-protocol.json": "b6a5f66ad15ef05e86dea880094dc6e595d52dd9509e799b8841bc35ace032b5",
+    "successors/sensor-lag-identifiability-v1/freeze.json": "82099a516a7a664d9e92373da534c53becbb35dff5c45ddf0868ddb86b940dcc",
+    "successors/sensor-lag-identifiability-v1/model.py": "c7bcdac4db8d33489218b1ac5eebc2325df6e7536954e370af44d92f3d67c56e",
+    "successors/sensor-lag-identifiability-v1/protocol.json": "a5c2a896b0fdee71858443aa36d830508dd232a960a6346545268499abcf7ed4",
+    "successors/sensor-lag-identifiability-v1/reference.md": "e1cc3c784af4bd4f47d909afaf536cb2a3cdf15255c760414b8d2703081a19d6",
+    "successors/sensor-lag-identifiability-v1/results/audit.json": "a3a6fb48f16af34ca8631aa7297df34ad464fe381d65656165be61aad0b17dd0",
+    "successors/sensor-lag-identifiability-v1/results/study.json": "9965a7b5743ab89b65501ec9d3216424966c7e58deed1ec99f06110c08f201c5",
+    "successors/surface-identifiability-v1/freeze.json": "46f36a59cdad584e6cd436b7156a69250a446cdaec82ec3fdecbee2d8b8eb43d",
+    "successors/surface-identifiability-v1/protocol.json": "ac87f27a7080f09f92a8427516ea4885fdcf84ca61a450a8644938a0be7d52d4",
+    "successors/surface-identifiability-v1/reference.md": "db97c656357e0472c937f222f5daa683c56e6ce906d6abb908b74906ac68b334",
+    "successors/surface-identifiability-v1/results/study.json": "8ddec2ac4c470008b8c573ae6c42c7b6403ee06186bb52e49f682e58d886ccf8",
+    "successors/surface-identifiability-v1/thermal.py": "4136dd1d29ba5673a65b0453d3aae72a89d7a73c2ec5f1220a8a1f0f6b8679a2"
+  },
+  "parent_single_condition_outcomes_changed": false,
+  "scope": "Exposed thermal/sensor models and authored parameter levels. New combinations and paired-condition transfers are not physical calibration data.",
+  "version": "ae06/paired-cooling/1.0.0"
+}

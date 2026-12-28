@@ -1,0 +1,33 @@
+{
+  "version": "ae06/sensor-lag-identifiability/1.0.0",
+  "question": "Can an unknown nonloading first-order sensor lag multiply the two-node surface-temperature inverse ambiguity, even with exact prescribed heat and perfect noise-free output?",
+  "stage": "Prospective mathematical verification on three authored transfer functions; no observations or fit.",
+  "core_fraction_exact": "3/5",
+  "known_convection_W_K_exact": "5",
+  "pole_triads_s_inv_exact": [
+    {"id": "separated", "poles": ["1/1000", "1/100", "1/10"]},
+    {"id": "partly_close", "poles": ["1/1000", "1/500", "1/50"]},
+    {"id": "repeated", "poles": ["1/1000", "1/1000", "1/100"]}
+  ],
+  "observed_transfer": "H(p)=product(lambda_i)/(h*product(p+lambda_i)); enumerate all three pole-to-sensor assignments and both positive-capacity quadratic branches, retaining negative discriminants and duplicate parameter triples.",
+  "scheduled_inverse_slots": 18,
+  "probes": ["step", "pulse", "ramp"],
+  "probe_contract": "100W step120s;300W pulse60s then0 for60s;linear0..200W over60s then200W for60s. Same exposed probe shapes as predecessor, applied to new authored transfer functions.",
+  "steps_s": [0.5, 0.25, 0.125],
+  "readback_times_s": [0,10,20,30,40,50,60,70,80,90,100,110,120],
+  "initial_condition": "Core,surface and sensor rises exactly zero at constant known ambient. Sensor output tau*z'=surface-z adds no heat extraction,delay,noise or feedback.",
+  "known_sensor_channel": "Condition each compatible triple on its exact tau, then retain all triples with that tau. This hypothetical independent calibration removes only the sensor-pole permutation; no actual calibrated tau is supplied.",
+  "primary": "Exact rational/quadratic-surd inverse enumeration and dyadic square-root brackets; RK4 of core,surface,nonloading readout and rejected heat for each distinct compatible triple at all3probes/3steps.",
+  "independent": "No primary model/study imports. Reconstruct candidate roots using Vieta and exact field identities, verify all supports/deduplication; Decimal100 convolution from the observed three-pole transfer, including repeated-pole terms, checks readout traces. Separate Decimal two-pole response and readout derivative reconstruct physical surface/core and thermal energy.",
+  "gates": {"sqrt_bracket_width_exact": "1/1208925819614629174706176", "balance_relative": 1e-11, "refinement_sample_absolute_K": 1e-6, "fine_analytic_sample_absolute_K": 1e-7, "same_transfer_sample_absolute_K": 1e-9, "fine_analytic_energy_relative": 1e-9},
+  "stopping": "All18inverse slots,including invalid assignments and duplicate references. Solve each distinct compatible triple at all9probe/step combinations. Preserve all first failures;no outcome-based parameter,pole,probe,gate or resolution changes without a successor.",
+  "resources": {"max_phase_seconds": 120, "max_report_bytes": 2097152, "max_total_new_evidence_bytes": 8388608, "provider_calls": 0, "new_environments": 0, "source_copies": 0},
+  "limits": [
+    "Authored positive-real-pole examples,not a sampled physical population,new measurements,untouched holdout or parameter estimate.",
+    "Completeness is conditional on the fixed60/40,known-h,two-node,zero-initial,prescribed-heat,nonloading first-order-sensor model and these transfer functions.",
+    "Different physical sensor loading,multiple lags,time-varying cooling,unknown heat,noise,clock delay,initial states and electrothermal/motion feedback change the inverse problem.",
+    "Exact transfer equality holds for every admissible prescribed input under the stated model;finite trajectory agreement alone is not its proof.",
+    "No full simulator equivalence,physical validation,real sensor calibration,aircraft qualification or operating authority. No claim of a new general identification theorem.",
+    "Local freeze is not external preregistration. Source-copy export and fresh install remain unexecuted while Storage Guard fails."
+  ]
+}

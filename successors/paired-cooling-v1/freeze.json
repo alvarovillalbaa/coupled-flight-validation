@@ -1,0 +1,20 @@
+{
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "ae171c3cc90fa7050660fff7708f1ae4d910cb1316796d5acc3276de0068eb36",
+    "audit.py": "835b668c942044a378bd8518ba4b8256b706d42805c3b0c4fd516e6497bbcbf2",
+    "design.py": "99c3a88d89b64caf10055d38249b8510fa42adc518b44a97cc320f7d71179de0",
+    "inputs.json": "2c3c054e9a7532a1356653b7faa77fdaf6dded17508bf74a78293d13457c1e2f",
+    "kernel.py": "ab4b6997d8887f41e1b3259601f4b81a54d43ca65476671692700fb3e417ac5f",
+    "poly.py": "0c75aea1e56005bf62ae95223c26f993d3200821fef2cb3c4092e903ee70e352",
+    "protocol.json": "3988f41dcebe26444fef9e22eb0ad7adf7a00119f00c942fb72cda24989d3351",
+    "records.py": "0bc144a59037b891f0a62e4846cabc910d81b6417fd442e5d2101b0167a3c517",
+    "reference.md": "d24e9381de07a7e0f32fdc9f592e2b2336aa8812b941bb964fc6360842a51930",
+    "source-binding.json": "6fca1573e681d9c721c2d2667fa2f26ee8c6b2bdb398f867c766c6dba971f499",
+    "study.py": "62ed9f7e05986ae859f7bbac743601f3bd15be3388cd6493b7a750efd0c73bc4",
+    "tests/test_paired.py": "8d6ddc4fa68b60906c937920a9c2cb262e659aca33bf8fd7cfe53f1a479eea2e"
+  },
+  "local_freeze_before_first_new_matrix": true,
+  "recorded_at": "2026-11-19T02:57:17.603896+00:00",
+  "version": "ae06/paired-cooling/1.0.0"
+}

@@ -1,0 +1,29 @@
+{
+  "version": "ae06/dual-heating/1.0.0",
+  "question": "Do two calibrated heat-input transfers at one cooling setting uniquely identify the positive loaded-sensor thermal network, and what scale ambiguity remains without an independent absolute heat/thermal reference?",
+  "parent_report": "successors/sensor-loading-v1/results/study.json",
+  "registration": "Local freeze before complete576source-case/1152setting-role capture. Same144authored source networks and exposed parent outcomes. Both old cooling roles retained even when equal;duplicate roles are not independent observations. No external preregistration,physical specimen,untouched holdout or novelty-priority claim.",
+  "unknown_common_heat_gain_scales": ["1/2","2"],
+  "proof": {
+    "model": "Cc*Tc'=Qc-k(Tc-Ts);Cs*Ts'=k(Tc-Ts)-h*Ts-g(Ts-Tm);Cm*Tm'=Qm+g(Ts-Tm). All6parameters positive. Qc and Qm are separately applied calibrated actual heat at the two named nodes;unit readout gain,known time units,zero initial rises and same fixed network/cooling in both transfer observations.",
+    "observables": "At one setting,Hc=Tm/Qc=1/P(s),Hm=Tm/Qm=N(s)/P(s),P cubic,N quadratic,ascending coefficients. Absolute transfer gain is retained,not only poles or arbitrary monic coefficients. Unknown h is inferred from P0,not supplied as an independent fact. Inverse inputs are only P,N.",
+    "forward": "P is the inherited det(M)/(k*g). N0=1+h/g,N1=[Cc(k+h+g)+k*Cs]/(k*g),N2=Cc*Cs/(k*g). The second input changes the experimental topology;it is not a different interpretation of old core-only data.",
+    "inverse": "h=P0,g=h/(N0-1),Cm=P3/N2,x=(Cm*N0+g*N1-P1)/g,Cs=g*N2/x,Cc=g*N1-Cs-x*(h+g),k=Cc/x. Require positive recovered parameters, P2=Cm*N1+g*N2 and complete P,N reconstruction. Every positive real network is uniquely determined by these formulas;exact implementation accepts rational coefficients and refuses incompatible exact model data,without classifying noisy physical systems.",
+    "division_identity": "P(s)-(Cm*s+g)N(s)=-g-g*(Cc/k)*s. Independent polynomial long division recovers quotient[g,Cm]and remainder[-g,-g*x],then reconstructs capacities/conductances. Matrix/cofactor determinants independently generate both channels.",
+    "old_aliases": "Keep every parent finite/continuum witness. A nontrivial old core-input alias cannot share full sensor-input N under the positive inverse theorem. On a repeated-root family Cc=c,Cm=S-c,g=(S-c)/t, N0=1+h*t/(S-c) has strictly positive derivative h*t/(S-c)^2 on0<c<S;this distinguishes the whole continuum,not merely its retained witnesses.",
+    "gain_alias": "If no independent absolute cooling or other thermal scale is supplied and actual heat equals unknown common eta times both nominal commands,scale all capacities and all conductances including h by alpha>0 and eta by alpha. Then P scales by alpha,N stays fixed,and both command-to-readout transfers remain identical. The whole state matrix and command-input matrix are invariant;energy and absolute heat scale by alpha. Independent known h or another absolute thermal reference would exclude this scaling family.",
+    "energy": "Stored energy rate Cc*Tc'+Cs*Ts'+Cm*Tm'=Qc+Qm-h*Ts. Internal k/g exchanges cancel. These are authored-network identities;unmetered heat cannot identify an absolute energy scale from temperature trajectories alone."
+  },
+  "unit_roles": {"temperature_rise":"K","actual_heat_input":"W","capacity":"J/K","conductance":"W/K","time":"s","P0":"W/K","P1":"J/K","P2":"J*s/K","P3":"J*s^2/K","N0":"1","N1":"s","N2":"s^2","nominal_command_heat_gain":"1"},
+  "limits": [
+    "Same576authored source cases/144networks and two setting roles per case. Conditional exact transfers,not new measured data,independent specimens or physical parameter identification.",
+    "New independently applied heat input at sensor node. Actual delivered heat,node placement,clock,ambient/readout gain,matched initial conditions and unchanged network parameters must be independently justified in an experiment.",
+    "Single-setting positive-model uniqueness uses complete absolutely normalized transfers. It establishes no finite-duration,finite-bandwidth,noise-tolerant estimator,confidence interval or practical actuator/sensor specification.",
+    "Unknown-common-heat-gain scale aliases also scale h and assume no independently supplied absolute cooling/thermal reference. They do not establish nonidentifiability when such a reference is known.",
+    "No surface-reaction,extra electronic/lead modes,temperature-dependent properties,nonlinear feedback,full electrothermal/motion equivalence,hardware,publication or operating authority.",
+    "Primary and audit share source cases,written network and Fraction library. Separate state/cofactor determinants and polynomial division are not a formal proof checker or independent physical validation.",
+    "All older twin/continuum/repeated-cooling labels,finite-ramp noise conclusions,native failed/indeterminate claims and frozen sources remain unchanged. No acquisition,installation or recovered-laptop merge;source export/fresh installation storage-gated."
+  ],
+  "maximum_new_evidence_bytes": 16777216,
+  "failure_policy": "Exclusive first outcomes;retain every source case,setting role,witness and registered gain scale. Scientific corrections after complete capture require a successor/deviation."
+}

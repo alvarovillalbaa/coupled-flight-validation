@@ -1,0 +1,30 @@
+{
+  "version": "ae06/core-capacity-peak/1.0.0",
+  "question": "Can the exact signed-input separation envelope resolve all remaining core heat-capacity pairs and bound their first separating horizons?",
+  "registration": "Exploratory successor frozen after the prior analytic classifications and before the complete peak and duration matrix.",
+  "source_files_sha256": {
+    "successors/long-horizon-thermal-v1/freeze.json": "9231b523af761d47b761a600eba5a130f2058a37e0a8054009a60202619f150b",
+    "successors/long-horizon-thermal-v1/protocol.json": "7f86c028cbbc43edac08cfd31b9409b2aac3b1aee2b9ba6e68d5f23e92812505",
+    "successors/long-horizon-thermal-v1/inputs.py": "0b07bb5aedcab3cbd6b0c25a4251b61ce0d446555f46d6bd0e2c232593cf88cb",
+    "successors/long-horizon-thermal-v1/positive_step.py": "7bab53b4ef744f715bc1ce0aad76f0f59c601b6c9876579ae6bb18bbd314fb4a",
+    "successors/long-horizon-thermal-v1/check_long_horizon.py": "71f102cd89399ba34d110e963d5071bc68da1d9ac1212f48e6f60d1db8a1fd34",
+    "successors/long-horizon-thermal-v1/results/study.json": "5cfc7df391d279b3c103fb5ccf615845cb4cdc1d372028395aaf832faff51c35",
+    "successors/long-horizon-thermal-v1/results/audit.json": "f537ad0d3c081c97e35a8c7d8625ff061c29942682e9fa6c5f2e9abfa89000ec"
+  },
+  "source_cards": 1328,
+  "source_unresolved_lower_error": 357,
+  "scale": "10101/10000",
+  "relative_diameter": "1/100",
+  "reference_peak_W": "1/1000",
+  "error_budgets_K": ["1/10000000", "1/10000"],
+  "mode_time_bits": 4,
+  "refined_mode_time_bits": 18,
+  "maximum_horizon_s": 1048576,
+  "primary_bits": 80,
+  "primary_degree": 16,
+  "independent_bits": 96,
+  "independent_degree": 16,
+  "smallest_reported_interval_bits": 68,
+  "scope": "Same positive grounded thermal chain, zero initial rise and sensor-only heat input and readout as the parent. Signed heat with bounded peak and no cumulative heat cap. Deterministic pointwise bounded errors, including any finite adaptive reading schedule.",
+  "evidence_boundary": "Test only the retained 1.01% single-coordinate core-capacity alternatives. Peak and duration bounds do not qualify physical hardware, identify all parameters, or authorize any operation."
+}

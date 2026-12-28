@@ -1,0 +1,8 @@
+{
+  "accessed_on": "2026-11-19",
+  "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-91.pdf",
+  "inspected": "Section1.4.1,pages14-15/PDF22-23:installed thermometer response depends on sensor/package/installation and can combine several time constants. Read extracted text for methodological context;no table,figure,calibration value or response-time parameter is imported.",
+  "own_derivation": "The new time-varying three-node elimination,commutator term,curvature jump and equal-time continuum argument are derived for the pinned authored parent network. NIST is not cited as proving those results or qualifying this experiment.",
+  "representation": "Web PDF extraction only;no original publisher-body acquisition or independent scientific assessor claimed.",
+  "new_measurements": 0
+}

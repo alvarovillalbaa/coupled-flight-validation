@@ -1,0 +1,13 @@
+{
+  "current_interpretation": "Audited invariant groups, combining rational identities, metadata/cardinality and numeric checks; not a count of solely exact-rational predicates.",
+  "frozen_code_and_outcomes_unchanged": true,
+  "included_Decimal_surface_pair_groups": 57,
+  "included_float_primary_balance_groups": 684,
+  "original_artifact": "successors/surface-identifiability-v1/results/audit.json",
+  "original_field": "exact_rational_grouped_checks",
+  "remaining_mixed_algebra_metadata_cardinality_groups": 1486,
+  "reported_value": 2227,
+  "schema_version": "surface-identifiability-counter-scope/1.0.0",
+  "scientific_gate_or_result_changed": false,
+  "status": "CLARIFICATION"
+}

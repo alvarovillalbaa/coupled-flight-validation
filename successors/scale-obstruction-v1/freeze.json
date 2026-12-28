@@ -1,0 +1,17 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "a00ad4a788a8c1509ecc8c50189dd1aa0d47c44422d3424b29212d7778712149",
+    "kernel.py": "e04ada21153c8d244c7d3a040e41a421f150879d2fd34d158387704841ee65fb",
+    "protocol.json": "8838e8804b0572e82105b4dca7384679a46b91394e42bd62318f980ce2a2abd2",
+    "record.py": "f6ff10dc49ba41e05422fa56c61346e2c5353998ecbe38bd098954b19146790d",
+    "reference.md": "2fc28f127556bfcfa84cdef8a0f38b9ebf856b696443b265629c042099f7db73",
+    "source-binding.json": "d3c4cb93909cff68d68f2ac0a351cdf870a54ca2f3c1d47ce31525d530e1d0e4",
+    "study.py": "87dba94b1724dbbde4d7667bd7d79a01284828a5e0ddeeffda7418e2f42a93d6",
+    "tests/unit/test_scale_obstruction.py": "478a55d8161b488ca4989a5534c5393ec3ea0ba4e3a4ff1f672f4c547a78a851"
+  },
+  "recorded_at": "2026-11-22T01:01:16.458541+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae06/scale-obstruction/1.0.0"
+}

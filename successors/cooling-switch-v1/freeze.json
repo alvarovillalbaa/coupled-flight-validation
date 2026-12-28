@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "2c8d2223aa04660adca1b3bfd28dbd0733366ca7c4ca0f1d52bf857a36eef6d1",
+    "audit.py": "15ce21ab5e710e0258149af711bed6686ca9146cd01a8954c3ff30c764ed2502",
+    "inputs.json": "c1f3804657cde4e91004289e7ea807ad5b30ee9057b57d3ce9b670a0e3b10fc4",
+    "model.py": "e9483630e203b776c104a05524f378d8f82c39d2997ed13345b36bca678526aa",
+    "protocol.json": "4858f3058fcd5e078e9c39fe7d29a095e22ecddc2b6ba7c08ccf7e59529dffba",
+    "record.py": "10c846a8cc0b3928c6413e142d8132c3128c941e39096c4523b19e4ffbf6a7e3",
+    "reference.md": "69846a4243ea6bc4a46713fb531172f026bfac6fc5fe7f75d16cd8c6c9013594",
+    "source-binding.json": "eb429ccadec277cd48b9d7b5870a545abbd04022a390d7c388efb1de2d433277",
+    "source-review.json": "f819c47eb98d4150ed8cefe585b768ad93a12847433c59a49ed74bc52694e2cb",
+    "study.py": "a65e7827c9ff888057f7ac26b4db424edcf11467b925b57904cbe9e324686039",
+    "tests/test_switch.py": "3fcdf7df362a7c69f1563c50aca9b20a87dcdf30f3067316482356ff90d7ab60"
+  },
+  "recorded_at": "2026-11-19T10:42:49.684566+00:00",
+  "version": "ae06/cooling-switch/1.0.0"
+}

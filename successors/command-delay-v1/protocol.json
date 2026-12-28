@@ -1,0 +1,14 @@
+{
+  "study": "ae06/command-delay/1.0.0",
+  "main_freeze_sha256": "22cf3d2cb789bcd104d4119d5caf84d3da479ba5140791cc1fd37af105b8c61a",
+  "main_result_sha256": "3a7361560f14388e147989f7aa8878afc964395fe217c66825e6fcdce442879b",
+  "native_verification_sha256": "78f9a722188bb5e6ba0173124548d82313d3175c1cb7d922edb16dd285fda3d9",
+  "transport_delay_s": [0, 1, 4, 8],
+  "positive_delay_policies": ["fifo", "local_neutral"],
+  "physics_step_s": [0.25, 0.125],
+  "cross_code_step_s": 0.125,
+  "controller_sample_s": 0.5,
+  "scenarios": 224,
+  "primary": "Matched changes in native completion and altitude error over all frozen worlds, families and factorial cells",
+  "scope": "A pure transport delay on an authored climb command, with the original sensor, controller, physical battery caps and one-node coupling. Offline and synthetic."
+}

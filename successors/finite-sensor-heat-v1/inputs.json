@@ -1,0 +1,16 @@
+{
+ "sample_times_s":["0","1","100","10000"],
+ "sensor_heat_steps_W":["1/1000","1/100"],
+ "point_error_halfwidths_K":["0","1/10000","1/1000"],
+ "protocols":[
+  {"id":"INITIAL_ONLY","distance_slots":[0]},
+  {"id":"AT_1S","distance_slots":[1]},
+  {"id":"AT_100S","distance_slots":[2]},
+  {"id":"AT_10000S","distance_slots":[3]},
+  {"id":"THREE_FINITE_READINGS","distance_slots":[1,2,3]},
+  {"id":"STEADY_STATE_LIMIT","distance_slots":[4]}
+ ],
+ "distance_slot_times_s":["0","1","100","10000",null],
+ "status_codes":{"OVERLAPPING_BOXES":0,"DISJOINT_BOXES":1,"UNRESOLVED_ARITHMETIC":2},
+ "parent_alias_statuses":["DISTINGUISHED_BY_SENSOR_HEAT","SOURCE_NETWORK_REPLAY"]
+}
