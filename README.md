@@ -10,6 +10,9 @@
 
 Last updated: 2026-12-03
 
+Use the [portable export launcher](tools/README.md) to replay archived
+verification commands on systems with a different temporary directory.
+
 A bounded slope from four early readings lowers the matched-condition
 240 s mean worst-case error from 0.480 to 0.453 K under independent
 ±0.05 K issue errors. Its possible underprediction count beyond 0.25 K
