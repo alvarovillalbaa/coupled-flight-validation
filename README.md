@@ -155,7 +155,7 @@ conductance by 1.01 % suffices independently, with the other five parameters
 fixed. Both directions cover the 480 cards previously unrefuted by common
 scaling. The [findings](docs/results/2026/11-24/local-thermal-obstruction-findings.md)
 give the exact witness construction and its scope. The
-[verification receipt](docs/results/2026/11-24/local-thermal-obstruction-verification.json)
+[verification receipt](SOURCES.md#local-thermal-obstruction-verification)
 records the full replays and source lineage.
 
 The [finite-error obstruction study](successors/scale-obstruction-v1/README.md)
@@ -167,7 +167,7 @@ out a uniform 1 % relative parameter-box diameter for 848/1,328 cards at
 uniqueness. The bound is necessary in one parameter direction, without a
 point-estimation or maximal-noise-tolerance claim. Both complete runtime
 replays, separate audits and original checks pass. The
-[owner receipt](docs/results/2026/11-22/scale-obstruction-verification.json)
+[owner receipt](SOURCES.md#scale-obstruction-verification)
 records the boundary; physical calibration remains open.
 
 The [positive-noise inverse](successors/noise-radius-v1/README.md) has passed
@@ -177,7 +177,7 @@ The [findings](docs/results/2026/11-21/noise-radius-findings.md) distinguish the
 conservative certificates from physical sensor requirements. Both authored
 fixed-error comparisons still refuse every card. Complete cross-runtime replays,
 their independent audits and artifact/readback checks pass. The
-[verification receipt](docs/results/2026/11-21/noise-radius-verification.json)
+[verification receipt](SOURCES.md#noise-radius-verification)
 records the numerical and preservation boundary; physical calibration and
 source export/fresh installation remain open.
 
@@ -335,3 +335,5 @@ versioned files; no sibling package or service is required.
 No redistribution license is assigned. Authored fixtures permit private
 research/replay; external rights remain with their sources. There is no hosted
 service, hardware integration, flight control or certification credit.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
