@@ -2,14 +2,14 @@
 
 ## Study inputs
 
-The [original specification](docs/provenance/AE-06-coupled-flight-validation.md) records the proposed scope. Use the [current research unit](docs/research/coupled-flight-validation/README.md) to distinguish proposed questions from measured outcomes.
+The [original specification](docs/sources/AE-06-coupled-flight-validation.md) records the proposed scope. Use the [current research unit](docs/research/coupled-flight-validation/README.md) to distinguish proposed questions from measured outcomes.
 
-- [00-portfolio-architecture.md](docs/provenance/00-portfolio-architecture.md)
-- [01-research-method.md](docs/provenance/01-research-method.md)
-- [02-interface-contracts.md](docs/provenance/02-interface-contracts.md)
-- [03-execution-plan.md](docs/provenance/03-execution-plan.md)
-- [README.md](docs/provenance/README.md)
-- [zip-digests.json](docs/provenance/zip-digests.json)
+- [00-portfolio-architecture.md](docs/sources/00-portfolio-architecture.md)
+- [01-research-method.md](docs/sources/01-research-method.md)
+- [02-interface-contracts.md](docs/sources/02-interface-contracts.md)
+- [03-execution-plan.md](docs/sources/03-execution-plan.md)
+- [README.md](docs/sources/README.md)
+- [zip-digests.json](docs/sources/zip-digests.json)
 
 ## Publication evidence
 

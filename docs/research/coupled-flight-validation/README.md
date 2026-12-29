@@ -7,7 +7,7 @@
 
 ## Hypotheses
 
-Working interpretation of the [study scope](../../../docs/provenance/AE-06-coupled-flight-validation.md). Coupling can expose discrepancies that isolated checks miss.
+Working interpretation of the [study scope](../../../docs/sources/AE-06-coupled-flight-validation.md). Coupling can expose discrepancies that isolated checks miss.
 
 ## Reasoning
 

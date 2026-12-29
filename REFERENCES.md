@@ -1,6 +1,6 @@
 # Transfer from components to missions references
 
-- [Study definition](docs/provenance/AE-06-coupled-flight-validation.md)
+- [Study definition](docs/sources/AE-06-coupled-flight-validation.md)
 - [Research questions](docs/research/coupled-flight-validation/README.md)
 - [docs/references/acceptance.md](docs/references/acceptance.md)
 - [docs/references/model.md](docs/references/model.md)

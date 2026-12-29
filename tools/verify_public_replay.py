@@ -57,10 +57,6 @@ def verified_bytes(root, name, expected):
 
 def published_path(name):
     """Translate published paths only. Frozen manifests and owner receipts keep their original names."""
-    if name == 'reports/thesis.md':
-        return 'docs/provenance/thesis-original.md.txt'
-    if name.startswith('docs/sources/'):
-        return 'docs/provenance/' + name.removeprefix('docs/sources/')
     if name.startswith('docs/research/2026/2026-12-14/'):
         return 'docs/results/2026/12-14/' + name.removeprefix('docs/research/2026/2026-12-14/')
     return name
@@ -101,14 +97,9 @@ def check_study(name, pins, projected, originals, cache):
     for path, digest in binding['owner_files'].items():
         entry = (path, digest)
         if entry not in cache:
-            published = published_path(path)
-            local = confined(ROOT, published)
+            local = confined(ROOT, path)
             if local.exists():
-                data = verified_bytes(ROOT, published, digest)
-                if path == 'reports/thesis.md':
-                    expected = data.replace(b'../docs/sources/', b'../docs/provenance/')
-                    if confined(ROOT, path).read_bytes() != expected:
-                        raise ValueError('report differs from the frozen study beyond citation paths')
+                verified_bytes(ROOT, path, digest)
                 cache[entry] = 'exact_public_files'
             elif projected.get(path) == digest:
                 if originals is not None:

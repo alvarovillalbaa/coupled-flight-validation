@@ -17,7 +17,7 @@ published pins.
 
 ## Public research replay
 
-Run the public verifier from a clean checkout with Python 3. It resolves the historical path names through the [replay guide](../docs/runbooks/frozen-replay.md) mapping. It checks the original thesis bytes and rejects changes in the reading edition beyond the citation paths. It checks the
+Run the public verifier from a clean checkout with Python 3. It resolves the historical path names through the [replay guide](../docs/runbooks/frozen-replay.md) mapping. It verifies the original thesis and its source files at their registered paths. It checks the
 [versioned dependency manifest](../docs/results/2026/12-14/replay-dependencies-v1.json),
 all 12 archived study bindings, and the published path-redacted records.
 
