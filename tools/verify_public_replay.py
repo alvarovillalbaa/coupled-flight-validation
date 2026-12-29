@@ -11,7 +11,7 @@ import sys
 
 
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = 'docs/research/2026/2026-12-14/replay-dependencies-v1.json'
+MANIFEST = 'docs/results/2026/12-14/replay-dependencies-v1.json'
 REPLAYS = ('dual-heating-v1', 'sensor-lag-identifiability-v1', 'excitation-obstruction-v1')
 
 
@@ -55,12 +55,24 @@ def verified_bytes(root, name, expected):
     return data
 
 
+def published_path(name):
+    """Translate published paths only. Frozen manifests and owner receipts keep their original names."""
+    if name == 'reports/thesis.md':
+        return 'docs/provenance/thesis-original.md.txt'
+    if name.startswith('docs/sources/'):
+        return 'docs/provenance/' + name.removeprefix('docs/sources/')
+    if name.startswith('docs/research/2026/2026-12-14/'):
+        return 'docs/results/2026/12-14/' + name.removeprefix('docs/research/2026/2026-12-14/')
+    return name
+
+
 def projections(manifest):
     publication = manifest['publication']
-    omissions = decode(verified_bytes(ROOT, publication['path'], publication['sha256']))['omissions']
+    path = published_path(publication['path'])
+    omissions = decode(verified_bytes(ROOT, path, publication['sha256']))['omissions']
     indexed = {}
     for name, digest in manifest['projection_groups'].items():
-        for item in decode(verified_bytes(ROOT, name, digest)):
+        for item in decode(verified_bytes(ROOT, published_path(name), digest)):
             source = item['source']
             confined(ROOT, source)
             if source in indexed or 'content' not in item:
@@ -89,9 +101,14 @@ def check_study(name, pins, projected, originals, cache):
     for path, digest in binding['owner_files'].items():
         entry = (path, digest)
         if entry not in cache:
-            local = confined(ROOT, path)
+            published = published_path(path)
+            local = confined(ROOT, published)
             if local.exists():
-                verified_bytes(ROOT, path, digest)
+                data = verified_bytes(ROOT, published, digest)
+                if path == 'reports/thesis.md':
+                    expected = data.replace(b'../docs/sources/', b'../docs/provenance/')
+                    if confined(ROOT, path).read_bytes() != expected:
+                        raise ValueError('report differs from the frozen study beyond citation paths')
                 cache[entry] = 'exact_public_files'
             elif projected.get(path) == digest:
                 if originals is not None:

@@ -4,6 +4,8 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
 <!-- project-family:end -->
 
+For commands that read frozen paths, use the [archived replay procedure](docs/runbooks/frozen-replay.md). The [source register](SOURCES.md) locates the same inputs in the current layout.
+
 ## Field studies
 
 - [AE-06 · Does the aircraft mass result transfer?](studies/AE-06/README.md)
@@ -301,7 +303,7 @@ Read [model and signal semantics](docs/references/model.md), the
 and [release status](docs/release-status.json). Full run ledgers retain all
 attempts; reports preserve failed and indeterminate comparisons.
 
-Reproduce from this source tree:
+Use the [public replay tool](tools/README.md#public-research-replay) in a current checkout. For the original pilot and main commands below, first [export the frozen revision](docs/runbooks/frozen-replay.md). Run Git checks in a checkout.
 
 ```sh
 PYTHONPATH=src python3.12 -m unittest discover -s tests/unit
