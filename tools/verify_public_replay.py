@@ -11,7 +11,7 @@ import sys
 
 
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = 'docs/research/2026/2026-12-14/replay-dependencies-v1.json'
+MANIFEST = 'docs/results/2026/12-14/replay-dependencies-v1.json'
 REPLAYS = ('dual-heating-v1', 'sensor-lag-identifiability-v1', 'excitation-obstruction-v1')
 
 
@@ -55,12 +55,22 @@ def verified_bytes(root, name, expected):
     return data
 
 
+def published_path(name):
+    """Preserve historical binding keys and verify the corresponding published bytes."""
+    confined(ROOT, name)
+    folder = confined(ROOT, 'successors/source-layout-v2')
+    pins = decode(confined(folder, 'freeze.json').read_bytes())['sha256']
+    locations = decode(verified_bytes(folder, 'bindings.json', pins['bindings.json']))['locations']
+    return locations.get(name, name)
+
+
 def projections(manifest):
     publication = manifest['publication']
-    omissions = decode(verified_bytes(ROOT, publication['path'], publication['sha256']))['omissions']
+    path = published_path(publication['path'])
+    omissions = decode(verified_bytes(ROOT, path, publication['sha256']))['omissions']
     indexed = {}
     for name, digest in manifest['projection_groups'].items():
-        for item in decode(verified_bytes(ROOT, name, digest)):
+        for item in decode(verified_bytes(ROOT, published_path(name), digest)):
             source = item['source']
             confined(ROOT, source)
             if source in indexed or 'content' not in item:
@@ -89,9 +99,10 @@ def check_study(name, pins, projected, originals, cache):
     for path, digest in binding['owner_files'].items():
         entry = (path, digest)
         if entry not in cache:
-            local = confined(ROOT, path)
+            current = published_path(path)
+            local = confined(ROOT, current)
             if local.exists():
-                verified_bytes(ROOT, path, digest)
+                verified_bytes(ROOT, current, digest)
                 cache[entry] = 'exact_public_files'
             elif projected.get(path) == digest:
                 if originals is not None:
