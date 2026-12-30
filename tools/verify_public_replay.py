@@ -56,10 +56,12 @@ def verified_bytes(root, name, expected):
 
 
 def published_path(name):
-    """Translate published paths only. Frozen manifests and owner receipts keep their original names."""
-    if name.startswith('docs/research/2026/2026-12-14/'):
-        return 'docs/results/2026/12-14/' + name.removeprefix('docs/research/2026/2026-12-14/')
-    return name
+    """Preserve historical binding keys and verify the corresponding published bytes."""
+    confined(ROOT, name)
+    folder = confined(ROOT, 'successors/source-layout-v2')
+    pins = decode(confined(folder, 'freeze.json').read_bytes())['sha256']
+    locations = decode(verified_bytes(folder, 'bindings.json', pins['bindings.json']))['locations']
+    return locations.get(name, name)
 
 
 def projections(manifest):
@@ -97,9 +99,10 @@ def check_study(name, pins, projected, originals, cache):
     for path, digest in binding['owner_files'].items():
         entry = (path, digest)
         if entry not in cache:
-            local = confined(ROOT, path)
+            current = published_path(path)
+            local = confined(ROOT, current)
             if local.exists():
-                verified_bytes(ROOT, path, digest)
+                verified_bytes(ROOT, current, digest)
                 cache[entry] = 'exact_public_files'
             elif projected.get(path) == digest:
                 if originals is not None:

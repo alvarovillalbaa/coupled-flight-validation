@@ -12,3 +12,6 @@ Required numerical checks: T2 unit fixtures, analytic verification, pilot/main
 replay, analysis --check, FND-01 interchange checks, gitless network-denied source
 export, and git diff --check. Reuse existing interpreters; no installs or large
 builds while Storage Guard fails. Canonical evidence lives in docs/results/.
+
+For frozen commands, follow the [replay guide](docs/runbooks/frozen-replay.md).
+Preserve the [source-layout-v2 freeze](successors/source-layout-v2/freeze.json) and prior evidence.

@@ -1,6 +1,6 @@
 # Transfer from components to missions references
 
-- [Study definition](docs/sources/AE-06-coupled-flight-validation.md)
+- [Study definition](docs/provenance/AE-06-coupled-flight-validation.md)
 - [Research questions](docs/research/coupled-flight-validation/README.md)
 - [docs/references/acceptance.md](docs/references/acceptance.md)
 - [docs/references/model.md](docs/references/model.md)
@@ -10,3 +10,5 @@
 - [Source records](SOURCES.md)
 - [Evidence limits](GAPS.md)
 - [Frozen replay and original paths](docs/runbooks/frozen-replay.md)
+- [Published source replay v2](successors/source-layout-v2/README.md)
+- [30 December replay verification](docs/results/2026/12-30/source-layout-v2.md)

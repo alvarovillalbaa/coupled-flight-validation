@@ -11,8 +11,8 @@ The explicit physical conclusion is **verified/cross-compared but not physically
 validated**. The independent product is the reusable contract/runner/comparison /
 credibility pipeline, including its negative and indeterminate outcomes.
 
-The [source AE-06 spec](../docs/sources/AE-06-coupled-flight-validation.md) and
-[method](../docs/sources/01-research-method.md) define the research contract.
+The [source AE-06 spec](../docs/provenance/AE-06-coupled-flight-validation.md) and
+[method](../docs/provenance/01-research-method.md) define the research contract.
 The [model reference](../docs/references/model.md) defines equations, causal
 information, numerical methods and all assumptions. NASA-STD-7009B informs
 intended-use credibility records; no compliance or certification is claimed.

@@ -1,6 +1,6 @@
 # Export verification
 
-Use the portable launcher to run an original verifier from this directory.
+For historical exports, [stage the publication](../docs/runbooks/frozen-replay.md) first. Use the portable launcher in that export.
 Pass the original command's script name and arguments to the launcher. Each
 verifier keeps its original source bytes, input pins and replay checks.
 
@@ -17,7 +17,7 @@ published pins.
 
 ## Public research replay
 
-Run the public verifier from a clean checkout with Python 3. It resolves the historical path names through the [replay guide](../docs/runbooks/frozen-replay.md) mapping. It verifies the original thesis and its source files at their registered paths. It checks the
+Run the public verifier from a clean checkout with Python 3. It resolves the historical path names through the [replay guide](../docs/runbooks/frozen-replay.md) mapping. It verifies the original thesis and its source files at the locations bound by the v2 inventory. It checks the
 [versioned dependency manifest](../docs/results/2026/12-14/replay-dependencies-v1.json),
 all 12 archived study bindings, and the published path-redacted records.
 
